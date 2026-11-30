@@ -1,11 +1,11 @@
 # Montagem do fluxo de edição
 
-Fase atual: 4 (plano do fluxo) · Atualizado em 2026-11-25
+Fase atual: 4 (plano do fluxo) · Atualizado em 2026-11-30
 
 ## Ambiente
 - Sistema: Linux (sessão na nuvem, temporária) · Python: 3.13 · FFmpeg: 6.1 · Node.js: 22 · Git: 2.43 · GPU: não
 - Instalado nesta montagem: Piper (voz grátis pt-BR), faster-whisper (transcrição local), OpenCV, onnxruntime + LaMa (remoção de legenda queimada), fonte Anton
-- Rede liberada no ambiente `repositoryteste`: Higgsfield (download/upload), Hugging Face (modelos)
+- Rede liberada no ambiente `repositoryteste`: Higgsfield (download/upload), Hugging Face (modelos), TikTok (baixar o vídeo de exemplo pelo link, com yt-dlp), ElevenLabs (baixar a narração gerada)
 
 ## Decisões (confirmadas na prática, em 4 vídeos)
 - Revisão: **vídeo pronto (MP4)**, ajustes pelo chat
@@ -19,7 +19,7 @@ Fase atual: 4 (plano do fluxo) · Atualizado em 2026-11-25
 - Vídeo de exemplo de outro criador (sem borrão): o card mostra **só a área nítida** da gameplay, cortando a faixa borrada de cima (a borda é medida em cada trecho) e a área das legendas antigas. A IA entra só nos textos que ficam dentro dessa área (seta, marca do TikTok, falas no alto), com máscara justa e em resolução nativa. Os trechos com transição borrada do original ficam de fora.
 - Exportação: **4K (2160×3840)**. O render é feito em 1080×1920, a gameplay é extraída a 1,5× com nitidez, e a ampliação final usa lanczos + nitidez adaptativa (cas). H.264 com teto de 11 Mb/s, para ficar abaixo de 100 MB (limite do GitHub).
 - Animação: estilo "cidade neon" (perfil abaixo), renderizado em Python/PIL + FFmpeg
-- Som: trilha própria (batida 120 BPM com ducking), whoosh nos cortes, riser antes do clímax, impacto na revelação, moedas; **−14 LUFS**
+- Som: trilha própria (batida 120 BPM com ducking), whoosh nos cortes, riser antes do clímax, impacto na revelação, moedas; **−14 LUFS**. A voz é estendida com silêncio até o fim do vídeo antes do ducking e a mixagem termina com um fade de 0,8 s, para o som não cortar nos últimos segundos.
 - Entregas por vídeo: MP4 + capa 1080×1920 + descrição (TikTok/Reels/Shorts) + comentário para fixar
 - Marca: COLFTER (avatar e logo em `marca/`); **sem marca d'água nos vídeos** (pedido da pessoa)
 - Nomes: prefixo <a definir>; skill mestra /<a definir>
@@ -42,6 +42,9 @@ Fase atual: 4 (plano do fluxo) · Atualizado em 2026-11-25
 - Boato do NPC do Jon Vlogs (4K): contado como **boato**, não como fato. Mesma edição. A narração foi gerada pelo Claude direto na ElevenLabs (voz Jhony Tygas, eleven_v4, com tags de emoção). As legendas do exemplo ficavam em cima das pessoas, e a IA deixava mancha cinza, então o card mostra só a parte acima da legenda. Ficaram de fora a imagem de IA da Ana Castela e o vídeo do Speed. Tem cards novos: a frase do Jon, o menu de interação, "Ana Castela no mapa?", "A verdade" e o carimbo "SÓ BOATO".
 - Relógio arco-íris (4K): mesma edição do Hulk. O exemplo tinha a tela dividida (rosto do criador e legenda em cima, gameplay embaixo), então o card usa só a gameplay abaixo da legenda, sem IA nenhuma. Tem cards novos: o caminho "pelos fundos", a planta do andar de cima e o relógio que "some".
 - 61 códigos de trapaça (4K): mesma edição do Hulk. As cenas do exemplo tinham texto na tela toda, então os cards usam a gameplay da própria pessoa + cards animados (setas do código acendendo com a voz, contador de dinheiro, controle PS5/Xbox, cadeado, bêbado, salvar/troféus).
+
+- Eles me deram o GTA 6 (4K): o vídeo de exemplo com o rosto do rapaz trocado pelo da pessoa (troca de rosto + formato do rosto + cabelo), dublado em português com vozes da ElevenLabs e sem a marca do Instagram. Tem uma capa de curiosidade ("ELES ME DERAM ISSO...").
+- Bunker secreto (4K, 70 s): mesma edição. O vídeo de exemplo veio por link do TikTok. O card mostra só a faixa nítida da gameplay acima da legenda, sem IA, e ficam de fora os trechos com seta vermelha, "LOCALIZAÇÃO" e "SENHA" do criador. A narração foi gerada pelo Claude na ElevenLabs. Tem cards novos: o checklist "SALVA ESSE VÍDEO", a senha no chão (CLEAVES digitando) e o teclado do cofre acendendo número por número (0072 e 0212). A capa segue a fórmula da capa de curiosidade: "TEM ISSO?!" com seta e círculo no caranguejo.
 
 ## Fluxo aprovado
 <proposto em 2026-11-25, aguardando aprovação>
