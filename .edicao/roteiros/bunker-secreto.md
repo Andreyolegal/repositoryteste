@@ -12,3 +12,6 @@ Está em `bunker-secreto-texto-voz.txt`. A voz foi gerada direto na ElevenLabs: 
 
 ## Cenas (gameplay do exemplo, só a área sem legenda)
 O exemplo tem a gameplay no meio, com faixas borradas em cima e embaixo e uma legenda de uma palavra por vez em cerca de 70% da altura da tela. O card mostra só a gameplay entre o topo da área nítida e logo acima da legenda, então nada é apagado com IA. Ficam de fora os trechos com seta vermelha, "LOCALIZAÇÃO: VALE PELICAN" e "SENHA: CLEAVER".
+
+## Gameplay aproveitada
+Todas as cenas do vídeo são da gameplay do exemplo, na ordem do caminho: a casa, o barco até o Vale Pelican, o gerador, a palavra no chão, o computador, o caranguejo, o cofre (teclado, dinheiro e o papel com a outra senha), a trilha até o galpão, o teclado do galpão, a mercadoria e o fuzil. O tiro com o fuzil no rio, que não tinha entrado na primeira versão, agora aparece no gancho. Assim, nenhuma cena do final se repete no começo. Os cards animados (checklist, senha no chão, teclado com 0072 e 0212, "COMENTA BUNKER") ficam por cima da cidade neon, como nos outros vídeos.
