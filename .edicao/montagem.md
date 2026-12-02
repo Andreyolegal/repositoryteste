@@ -1,6 +1,6 @@
 # Montagem do fluxo de edição
 
-Fase atual: 4 (plano do fluxo) · Atualizado em 2026-12-01
+Fase atual: 4 (plano do fluxo) · Atualizado em 2026-12-02
 
 ## Ambiente
 - Sistema: Linux (sessão na nuvem, temporária) · Python: 3.13 · FFmpeg: 6.1 · Node.js: 22 · Git: 2.43 · GPU: não
@@ -46,6 +46,8 @@ Fase atual: 4 (plano do fluxo) · Atualizado em 2026-12-01
 - Eles me deram o GTA 6 (4K): o vídeo de exemplo com o rosto do rapaz trocado pelo da pessoa (troca de rosto + formato do rosto + cabelo), dublado em português com vozes da ElevenLabs e sem a marca do Instagram. Tem uma capa de curiosidade ("ELES ME DERAM ISSO...").
 - Bunker secreto (4K, 70 s): mesma edição. O vídeo de exemplo veio por link do TikTok. O card mostra só a faixa nítida da gameplay acima da legenda, sem IA, e ficam de fora os trechos com seta vermelha, "LOCALIZAÇÃO" e "SENHA" do criador. A narração foi gerada pelo Claude na ElevenLabs. Tem cards novos: o checklist "SALVA ESSE VÍDEO", a senha no chão (CLEAVES digitando) e o teclado do cofre acendendo número por número (0072 e 0212). A capa segue a fórmula da capa de curiosidade: "TEM ISSO?!" com seta e círculo no caranguejo.
 - Portal secreto pro Vice City (4K, 61 s): o primeiro vídeo feito a partir de uma pesquisa de segredos novos, sem vídeo de exemplo da pessoa. A gameplay vem de streamers no X (o guia do descobridor e um clipe do @Pirat_Nation). O YouTube dá erro 403 para download a partir da nuvem, então não serve. Os créditos da ElevenLabs estavam no fim (840), e a pessoa escolheu a versão curta: 46 s de narração mais a fala do Kent Paul e o card "A ORDEM CERTA", sem narração. Tem cards novos: "AS LETRAS FORMAM" (a frase digitando com a voz) e as 12 peças com letra, tecla e botão do PS2.
+- O final do GTA 6 (quadrado, 30 s, só música): no formato do vídeo de exemplo, a pedido da pessoa. Tem recorte sem marcas, câmera lenta, textos contando a história, trilha própria, zoom e clarões nas batidas, e a pergunta no final.
+- O advogado da lixeira (4K, 63 s): mesma edição dos outros vídeos, com a estrutura do reel de exemplo (gancho, início, meio e fim). A narração é a voz grátis, porque a ElevenLabs estava sem créditos. O corte muda em cada trecho para fugir do logo, dos títulos e das legendas do criador, e no mapa o pino dele fica coberto pelo nosso.
 
 ## Fluxo aprovado
 <proposto em 2026-11-25, aguardando aprovação>
