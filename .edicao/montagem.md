@@ -1,6 +1,6 @@
 # Montagem do fluxo de edição
 
-Fase atual: 4 (plano do fluxo) · Atualizado em 2026-12-03
+Fase atual: 4 (plano do fluxo) · Atualizado em 2026-12-04
 
 ## Ambiente
 - Sistema: Linux (sessão na nuvem, temporária) · Python: 3.13 · FFmpeg: 6.1 · Node.js: 22 · Git: 2.43 · GPU: não
@@ -17,6 +17,7 @@ Fase atual: 4 (plano do fluxo) · Atualizado em 2026-12-03
 - Gameplay: da própria pessoa (gravada sem legenda) ou do vídeo de exemplo com as legendas antigas apagadas
 - Limpeza de legendas queimadas: máscara só das letras + preenchimento com quadros vizinhos alinhados; LaMa (IA) quando há fundo claro ou movimento
 - Vídeo de exemplo de outro criador (sem borrão): o card mostra **só a área nítida** da gameplay, cortando a faixa borrada de cima (a borda é medida em cada trecho) e a área das legendas antigas. A IA entra só nos textos que ficam dentro dessa área (seta, marca do TikTok, falas no alto), com máscara justa e em resolução nativa. Os trechos com transição borrada do original ficam de fora.
+- Trechos de gameplay de um vídeo de exemplo: cada trecho termina **antes do próximo corte do original**. Os cortes são achados pela diferença entre quadros vizinhos, para não piscar por alguns quadros uma cena que não tem a ver com a narração (no vídeo da garagem, o fim da cena do portão mostrava o carro branco com a etiqueta "Porsche rosa").
 - Exportação: **4K (2160×3840)**. O render é feito em 1080×1920, a gameplay é extraída a 1,5× com nitidez, e a ampliação final usa lanczos + nitidez adaptativa (cas). H.264 com teto de 11 Mb/s, para ficar abaixo de 100 MB (limite do GitHub).
 - Animação: estilo "cidade neon" (perfil abaixo), renderizado em Python/PIL + FFmpeg
 - Som: trilha própria (batida 120 BPM com ducking), whoosh nos cortes, riser antes do clímax, impacto na revelação, moedas; **−14 LUFS**. A voz é estendida com silêncio até o fim do vídeo antes do ducking e a mixagem termina com um fade de 0,8 s, para o som não cortar nos últimos segundos.
@@ -49,6 +50,7 @@ Fase atual: 4 (plano do fluxo) · Atualizado em 2026-12-03
 - O final do GTA 6 (quadrado, 30 s, só música): no formato do vídeo de exemplo, a pedido da pessoa. Tem recorte sem marcas, câmera lenta, textos contando a história, trilha própria, zoom e clarões nas batidas, e a pergunta no final.
 - O advogado da lixeira (4K, 63 s): mesma edição dos outros vídeos, com a estrutura do reel de exemplo (gancho, início, meio e fim). A narração é a voz grátis, porque a ElevenLabs estava sem créditos. O corte muda em cada trecho para fugir do logo, dos títulos e das legendas do criador, e no mapa o pino dele fica coberto pelo nosso.
 - Não termine o capítulo 3 (4K, 66 s): mesma edição, com a estrutura do exemplo (@muriloczz): gancho e 3 itens que você perde pra sempre (Halifax, garagem com Porsche, corridas). A narração é a voz grátis. Os trechos borrados das transições do criador foram achados medindo a nitidez de cada quadro.
+- Série "Antes do fim do capítulo 3" (4K, um vídeo para cada item do vídeo acima, com o roteiro em `.edicao/roteiros/serie-capitulo3.md`): parte 1, a missão do Halifax (67 s); parte 2, a garagem com a Porsche (65 s); parte 3, a corrida do Yago (61 s). O final de cada parte chama a próxima. A narração é a voz grátis.
 
 ## Fluxo aprovado
 <proposto em 2026-11-25, aguardando aprovação>
