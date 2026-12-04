@@ -1,0 +1,1406 @@
+{
+ "frases": [
+  {
+   "i": 0,
+   "legenda": "Esse garoto vazou o GTA 6 usando a TV de um quarto de hotel.",
+   "ini": 0,
+   "fim": 3.413
+  },
+  {
+   "i": 1,
+   "legenda": "E 4 dias depois do jogo lançar, ele pegou 7 anos de prisão... e saiu no mesmo dia.",
+   "ini": 3.533,
+   "fim": 8.212
+  },
+  {
+   "i": 2,
+   "legenda": "Setembro de 2022. Ele tinha 17 anos e já respondia na justiça por outros ataques hacker.",
+   "ini": 8.682,
+   "fim": 14.986
+  },
+  {
+   "i": 3,
+   "legenda": "Por isso, a polícia colocou ele num hotel, sem o computador dele.",
+   "ini": 15.106,
+   "fim": 18.485
+  },
+  {
+   "i": 4,
+   "legenda": "Mesmo assim, ele ligou um Fire Stick na TV do quarto, comprou um celular, um teclado e um mouse...",
+   "ini": 18.605,
+   "fim": 23.748
+  },
+  {
+   "i": 5,
+   "legenda": "e invadiu a Rockstar.",
+   "ini": 23.868,
+   "fim": 25.366
+  },
+  {
+   "i": 6,
+   "legenda": "Aí escreveu no chat interno da empresa:",
+   "ini": 25.786,
+   "fim": 28.003
+  },
+  {
+   "i": 7,
+   "legenda": "\"Se a Rockstar não falar comigo no Telegram em 24 horas, eu começo a vazar o código do jogo.\"",
+   "ini": 28.123,
+   "fim": 33.487
+  },
+  {
+   "i": 8,
+   "legenda": "E não parou aí: postou 90 vídeos do GTA 6 num fórum.",
+   "ini": 33.957,
+   "fim": 37.324
+  },
+  {
+   "i": 9,
+   "legenda": "A Rockstar disse que o ataque custou 5 milhões de dólares e milhares de horas de trabalho.",
+   "ini": 37.444,
+   "fim": 42.076
+  },
+  {
+   "i": 10,
+   "legenda": "Em 2023, a justiça mandou ele ficar detido, sem data pra sair.",
+   "ini": 42.446,
+   "fim": 46.765
+  },
+  {
+   "i": 11,
+   "legenda": "Agora, ele confessou tudo e, em novembro, pegou 7 anos.",
+   "ini": 46.885,
+   "fim": 50.577
+  },
+  {
+   "i": 12,
+   "legenda": "Só que o juiz contou o tempo que ele já tinha ficado detido... e ele saiu no mesmo dia.",
+   "ini": 50.697,
+   "fim": 54.888
+  },
+  {
+   "i": 13,
+   "legenda": "Mas o juiz avisou: se aprontar de novo, volta pra cadeia.",
+   "ini": 55.008,
+   "fim": 58.41
+  },
+  {
+   "i": 14,
+   "legenda": "E o primeiro trailer? Também vazou, um dia antes da estreia.",
+   "ini": 58.88,
+   "fim": 62.34
+  },
+  {
+   "i": 15,
+   "legenda": "Mesmo assim, bateu o recorde do MrBeast: uns 90 milhões de views em 24 horas.",
+   "ini": 62.46,
+   "fim": 67.684
+  },
+  {
+   "i": 16,
+   "legenda": "Comenta: 7 anos foi pouco ou muito? E segue pra mais curiosidades do GTA 6!",
+   "ini": 68.054,
+   "fim": 73.43
+  }
+ ],
+ "transcricao_com_tempos": [
+  {
+   "ini": 0.0,
+   "fim": 3.1,
+   "texto": "e se dar outubas ao GTA 6 usando a TV de um quarto de hotel",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 0.0,
+     "fim": 0.32
+    },
+    {
+     "w": "se",
+     "ini": 0.32,
+     "fim": 0.4
+    },
+    {
+     "w": "dar",
+     "ini": 0.4,
+     "fim": 0.52
+    },
+    {
+     "w": "outubas",
+     "ini": 0.52,
+     "fim": 0.88
+    },
+    {
+     "w": "ao",
+     "ini": 0.88,
+     "fim": 1.02
+    },
+    {
+     "w": "GTA",
+     "ini": 1.02,
+     "fim": 1.24
+    },
+    {
+     "w": "6",
+     "ini": 1.24,
+     "fim": 1.6
+    },
+    {
+     "w": "usando",
+     "ini": 1.6,
+     "fim": 1.86
+    },
+    {
+     "w": "a",
+     "ini": 1.86,
+     "fim": 2.02
+    },
+    {
+     "w": "TV",
+     "ini": 2.02,
+     "fim": 2.14
+    },
+    {
+     "w": "de",
+     "ini": 2.14,
+     "fim": 2.28
+    },
+    {
+     "w": "um",
+     "ini": 2.28,
+     "fim": 2.36
+    },
+    {
+     "w": "quarto",
+     "ini": 2.36,
+     "fim": 2.6
+    },
+    {
+     "w": "de",
+     "ini": 2.6,
+     "fim": 2.78
+    },
+    {
+     "w": "hotel",
+     "ini": 2.78,
+     "fim": 3.1
+    }
+   ]
+  },
+  {
+   "ini": 3.1,
+   "fim": 7.88,
+   "texto": "e quatro dias depois do jogo lançar, ele pegou sete anos de prisão e saiu no mesmo dia",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 3.1,
+     "fim": 3.8
+    },
+    {
+     "w": "quatro",
+     "ini": 3.8,
+     "fim": 4.06
+    },
+    {
+     "w": "dias",
+     "ini": 4.06,
+     "fim": 4.32
+    },
+    {
+     "w": "depois",
+     "ini": 4.32,
+     "fim": 4.6
+    },
+    {
+     "w": "do",
+     "ini": 4.6,
+     "fim": 4.8
+    },
+    {
+     "w": "jogo",
+     "ini": 4.8,
+     "fim": 5.0
+    },
+    {
+     "w": "lançar,",
+     "ini": 5.0,
+     "fim": 5.36
+    },
+    {
+     "w": "ele",
+     "ini": 5.58,
+     "fim": 5.68
+    },
+    {
+     "w": "pegou",
+     "ini": 5.68,
+     "fim": 5.94
+    },
+    {
+     "w": "sete",
+     "ini": 5.94,
+     "fim": 6.26
+    },
+    {
+     "w": "anos",
+     "ini": 6.26,
+     "fim": 6.4
+    },
+    {
+     "w": "de",
+     "ini": 6.4,
+     "fim": 6.54
+    },
+    {
+     "w": "prisão",
+     "ini": 6.54,
+     "fim": 6.86
+    },
+    {
+     "w": "e",
+     "ini": 6.86,
+     "fim": 6.96
+    },
+    {
+     "w": "saiu",
+     "ini": 6.96,
+     "fim": 7.18
+    },
+    {
+     "w": "no",
+     "ini": 7.18,
+     "fim": 7.3
+    },
+    {
+     "w": "mesmo",
+     "ini": 7.3,
+     "fim": 7.46
+    },
+    {
+     "w": "dia",
+     "ini": 7.46,
+     "fim": 7.88
+    }
+   ]
+  },
+  {
+   "ini": 8.720000000000002,
+   "fim": 9.9,
+   "texto": "setembro de 2022",
+   "palavras": [
+    {
+     "w": "setembro",
+     "ini": 8.720000000000002,
+     "fim": 9.2
+    },
+    {
+     "w": "de",
+     "ini": 9.2,
+     "fim": 9.36
+    },
+    {
+     "w": "2022",
+     "ini": 9.36,
+     "fim": 9.9
+    }
+   ]
+  },
+  {
+   "ini": 10.480000000000004,
+   "fim": 14.62,
+   "texto": "ele tinha 17 anos e já respondia na justiça por outros ataques hacker",
+   "palavras": [
+    {
+     "w": "ele",
+     "ini": 10.480000000000004,
+     "fim": 10.96
+    },
+    {
+     "w": "tinha",
+     "ini": 10.96,
+     "fim": 11.18
+    },
+    {
+     "w": "17",
+     "ini": 11.18,
+     "fim": 11.6
+    },
+    {
+     "w": "anos",
+     "ini": 11.6,
+     "fim": 12.0
+    },
+    {
+     "w": "e",
+     "ini": 12.0,
+     "fim": 12.28
+    },
+    {
+     "w": "já",
+     "ini": 12.28,
+     "fim": 12.4
+    },
+    {
+     "w": "respondia",
+     "ini": 12.4,
+     "fim": 12.86
+    },
+    {
+     "w": "na",
+     "ini": 12.86,
+     "fim": 12.98
+    },
+    {
+     "w": "justiça",
+     "ini": 12.98,
+     "fim": 13.46
+    },
+    {
+     "w": "por",
+     "ini": 13.46,
+     "fim": 13.66
+    },
+    {
+     "w": "outros",
+     "ini": 13.66,
+     "fim": 13.82
+    },
+    {
+     "w": "ataques",
+     "ini": 13.82,
+     "fim": 14.24
+    },
+    {
+     "w": "hacker",
+     "ini": 14.24,
+     "fim": 14.62
+    }
+   ]
+  },
+  {
+   "ini": 14.62,
+   "fim": 18.16,
+   "texto": "por isso, a polícia colocou ele num hotel sem o computador dele",
+   "palavras": [
+    {
+     "w": "por",
+     "ini": 14.62,
+     "fim": 15.42
+    },
+    {
+     "w": "isso,",
+     "ini": 15.42,
+     "fim": 15.64
+    },
+    {
+     "w": "a",
+     "ini": 15.8,
+     "fim": 15.92
+    },
+    {
+     "w": "polícia",
+     "ini": 15.92,
+     "fim": 16.18
+    },
+    {
+     "w": "colocou",
+     "ini": 16.18,
+     "fim": 16.56
+    },
+    {
+     "w": "ele",
+     "ini": 16.56,
+     "fim": 16.68
+    },
+    {
+     "w": "num",
+     "ini": 16.68,
+     "fim": 16.8
+    },
+    {
+     "w": "hotel",
+     "ini": 16.8,
+     "fim": 17.1
+    },
+    {
+     "w": "sem",
+     "ini": 17.1,
+     "fim": 17.38
+    },
+    {
+     "w": "o",
+     "ini": 17.38,
+     "fim": 17.46
+    },
+    {
+     "w": "computador",
+     "ini": 17.46,
+     "fim": 17.9
+    },
+    {
+     "w": "dele",
+     "ini": 17.9,
+     "fim": 18.16
+    }
+   ]
+  },
+  {
+   "ini": 18.16,
+   "fim": 23.4,
+   "texto": "mesmo assim, ele ligou um Fire Stick na TV do quarto, comprou um celular, um teclado e um mouse",
+   "palavras": [
+    {
+     "w": "mesmo",
+     "ini": 18.16,
+     "fim": 18.96
+    },
+    {
+     "w": "assim,",
+     "ini": 18.96,
+     "fim": 19.28
+    },
+    {
+     "w": "ele",
+     "ini": 19.46,
+     "fim": 19.58
+    },
+    {
+     "w": "ligou",
+     "ini": 19.58,
+     "fim": 19.8
+    },
+    {
+     "w": "um",
+     "ini": 19.8,
+     "fim": 19.9
+    },
+    {
+     "w": "Fire",
+     "ini": 19.9,
+     "fim": 20.08
+    },
+    {
+     "w": "Stick",
+     "ini": 20.08,
+     "fim": 20.34
+    },
+    {
+     "w": "na",
+     "ini": 20.34,
+     "fim": 20.58
+    },
+    {
+     "w": "TV",
+     "ini": 20.58,
+     "fim": 20.76
+    },
+    {
+     "w": "do",
+     "ini": 20.76,
+     "fim": 20.92
+    },
+    {
+     "w": "quarto,",
+     "ini": 20.92,
+     "fim": 21.2
+    },
+    {
+     "w": "comprou",
+     "ini": 21.34,
+     "fim": 21.58
+    },
+    {
+     "w": "um",
+     "ini": 21.58,
+     "fim": 21.7
+    },
+    {
+     "w": "celular,",
+     "ini": 21.7,
+     "fim": 22.04
+    },
+    {
+     "w": "um",
+     "ini": 22.34,
+     "fim": 22.38
+    },
+    {
+     "w": "teclado",
+     "ini": 22.38,
+     "fim": 22.82
+    },
+    {
+     "w": "e",
+     "ini": 22.82,
+     "fim": 23.02
+    },
+    {
+     "w": "um",
+     "ini": 23.02,
+     "fim": 23.12
+    },
+    {
+     "w": "mouse",
+     "ini": 23.12,
+     "fim": 23.4
+    }
+   ]
+  },
+  {
+   "ini": 24.020000000000003,
+   "fim": 25.02,
+   "texto": "invadiu a Rockstar",
+   "palavras": [
+    {
+     "w": "invadiu",
+     "ini": 24.020000000000003,
+     "fim": 24.5
+    },
+    {
+     "w": "a",
+     "ini": 24.5,
+     "fim": 24.54
+    },
+    {
+     "w": "Rockstar",
+     "ini": 24.54,
+     "fim": 25.02
+    }
+   ]
+  },
+  {
+   "ini": 25.660000000000004,
+   "fim": 27.54,
+   "texto": "aí escreveu no chat interno da empresa",
+   "palavras": [
+    {
+     "w": "aí",
+     "ini": 25.660000000000004,
+     "fim": 26.14
+    },
+    {
+     "w": "escreveu",
+     "ini": 26.14,
+     "fim": 26.52
+    },
+    {
+     "w": "no",
+     "ini": 26.52,
+     "fim": 26.6
+    },
+    {
+     "w": "chat",
+     "ini": 26.6,
+     "fim": 26.74
+    },
+    {
+     "w": "interno",
+     "ini": 26.74,
+     "fim": 27.16
+    },
+    {
+     "w": "da",
+     "ini": 27.16,
+     "fim": 27.28
+    },
+    {
+     "w": "empresa",
+     "ini": 27.28,
+     "fim": 27.54
+    }
+   ]
+  },
+  {
+   "ini": 27.54,
+   "fim": 33.14,
+   "texto": "Se a Rockstar não falar comigo no Telegram em 24 horas, eu começo a vazar o código do jogo.",
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 27.54,
+     "fim": 28.44
+    },
+    {
+     "w": "a",
+     "ini": 28.44,
+     "fim": 28.56
+    },
+    {
+     "w": "Rockstar",
+     "ini": 28.56,
+     "fim": 28.92
+    },
+    {
+     "w": "não",
+     "ini": 28.92,
+     "fim": 29.1
+    },
+    {
+     "w": "falar",
+     "ini": 29.1,
+     "fim": 29.32
+    },
+    {
+     "w": "comigo",
+     "ini": 29.32,
+     "fim": 29.68
+    },
+    {
+     "w": "no",
+     "ini": 29.68,
+     "fim": 29.88
+    },
+    {
+     "w": "Telegram",
+     "ini": 29.88,
+     "fim": 30.28
+    },
+    {
+     "w": "em",
+     "ini": 30.28,
+     "fim": 30.42
+    },
+    {
+     "w": "24",
+     "ini": 30.42,
+     "fim": 30.92
+    },
+    {
+     "w": "horas,",
+     "ini": 30.92,
+     "fim": 31.3
+    },
+    {
+     "w": "eu",
+     "ini": 31.54,
+     "fim": 31.6
+    },
+    {
+     "w": "começo",
+     "ini": 31.6,
+     "fim": 31.86
+    },
+    {
+     "w": "a",
+     "ini": 31.86,
+     "fim": 32.04
+    },
+    {
+     "w": "vazar",
+     "ini": 32.04,
+     "fim": 32.24
+    },
+    {
+     "w": "o",
+     "ini": 32.24,
+     "fim": 32.4
+    },
+    {
+     "w": "código",
+     "ini": 32.4,
+     "fim": 32.66
+    },
+    {
+     "w": "do",
+     "ini": 32.66,
+     "fim": 32.84
+    },
+    {
+     "w": "jogo.",
+     "ini": 32.84,
+     "fim": 33.14
+    }
+   ]
+  },
+  {
+   "ini": 33.760000000000005,
+   "fim": 36.94,
+   "texto": "E não parou aí, postou 90 vídeos do GTA 6 num follow.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 33.760000000000005,
+     "fim": 34.24
+    },
+    {
+     "w": "não",
+     "ini": 34.24,
+     "fim": 34.34
+    },
+    {
+     "w": "parou",
+     "ini": 34.34,
+     "fim": 34.64
+    },
+    {
+     "w": "aí,",
+     "ini": 34.64,
+     "fim": 34.82
+    },
+    {
+     "w": "postou",
+     "ini": 35.02,
+     "fim": 35.24
+    },
+    {
+     "w": "90",
+     "ini": 35.24,
+     "fim": 35.52
+    },
+    {
+     "w": "vídeos",
+     "ini": 35.52,
+     "fim": 35.86
+    },
+    {
+     "w": "do",
+     "ini": 35.86,
+     "fim": 35.98
+    },
+    {
+     "w": "GTA",
+     "ini": 35.98,
+     "fim": 36.16
+    },
+    {
+     "w": "6",
+     "ini": 36.16,
+     "fim": 36.48
+    },
+    {
+     "w": "num",
+     "ini": 36.48,
+     "fim": 36.66
+    },
+    {
+     "w": "follow.",
+     "ini": 36.66,
+     "fim": 36.94
+    }
+   ]
+  },
+  {
+   "ini": 37.56,
+   "fim": 41.72,
+   "texto": "A Rockstar disse que o ataque custou 5 milhões de dólares e milhares de horas de trabalho.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 37.56,
+     "fim": 37.74
+    },
+    {
+     "w": "Rockstar",
+     "ini": 37.74,
+     "fim": 38.1
+    },
+    {
+     "w": "disse",
+     "ini": 38.1,
+     "fim": 38.34
+    },
+    {
+     "w": "que",
+     "ini": 38.34,
+     "fim": 38.52
+    },
+    {
+     "w": "o",
+     "ini": 38.52,
+     "fim": 38.56
+    },
+    {
+     "w": "ataque",
+     "ini": 38.56,
+     "fim": 38.76
+    },
+    {
+     "w": "custou",
+     "ini": 38.76,
+     "fim": 39.2
+    },
+    {
+     "w": "5",
+     "ini": 39.2,
+     "fim": 39.46
+    },
+    {
+     "w": "milhões",
+     "ini": 39.46,
+     "fim": 39.78
+    },
+    {
+     "w": "de",
+     "ini": 39.78,
+     "fim": 39.94
+    },
+    {
+     "w": "dólares",
+     "ini": 39.94,
+     "fim": 40.26
+    },
+    {
+     "w": "e",
+     "ini": 40.26,
+     "fim": 40.52
+    },
+    {
+     "w": "milhares",
+     "ini": 40.52,
+     "fim": 40.84
+    },
+    {
+     "w": "de",
+     "ini": 40.84,
+     "fim": 40.96
+    },
+    {
+     "w": "horas",
+     "ini": 40.96,
+     "fim": 41.08
+    },
+    {
+     "w": "de",
+     "ini": 41.08,
+     "fim": 41.26
+    },
+    {
+     "w": "trabalho.",
+     "ini": 41.26,
+     "fim": 41.72
+    }
+   ]
+  },
+  {
+   "ini": 42.52,
+   "fim": 46.4,
+   "texto": "Em 2023, a Justiça mandou ele ficar detido, sem data para sair.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 42.52,
+     "fim": 42.78
+    },
+    {
+     "w": "2023,",
+     "ini": 42.78,
+     "fim": 43.32
+    },
+    {
+     "w": "a",
+     "ini": 43.78,
+     "fim": 43.88
+    },
+    {
+     "w": "Justiça",
+     "ini": 43.88,
+     "fim": 44.26
+    },
+    {
+     "w": "mandou",
+     "ini": 44.26,
+     "fim": 44.5
+    },
+    {
+     "w": "ele",
+     "ini": 44.5,
+     "fim": 44.66
+    },
+    {
+     "w": "ficar",
+     "ini": 44.66,
+     "fim": 44.92
+    },
+    {
+     "w": "detido,",
+     "ini": 44.92,
+     "fim": 45.44
+    },
+    {
+     "w": "sem",
+     "ini": 45.56,
+     "fim": 45.68
+    },
+    {
+     "w": "data",
+     "ini": 45.68,
+     "fim": 45.88
+    },
+    {
+     "w": "para",
+     "ini": 45.88,
+     "fim": 46.08
+    },
+    {
+     "w": "sair.",
+     "ini": 46.08,
+     "fim": 46.4
+    }
+   ]
+  },
+  {
+   "ini": 47.04,
+   "fim": 50.1,
+   "texto": "Agora, ele confessou tudo e, em novembro, pegou 7 anos.",
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 47.04,
+     "fim": 47.36
+    },
+    {
+     "w": "ele",
+     "ini": 47.52,
+     "fim": 47.66
+    },
+    {
+     "w": "confessou",
+     "ini": 47.66,
+     "fim": 48.06
+    },
+    {
+     "w": "tudo",
+     "ini": 48.06,
+     "fim": 48.28
+    },
+    {
+     "w": "e,",
+     "ini": 48.28,
+     "fim": 48.58
+    },
+    {
+     "w": "em",
+     "ini": 48.7,
+     "fim": 48.74
+    },
+    {
+     "w": "novembro,",
+     "ini": 48.74,
+     "fim": 49.1
+    },
+    {
+     "w": "pegou",
+     "ini": 49.28,
+     "fim": 49.52
+    },
+    {
+     "w": "7",
+     "ini": 49.52,
+     "fim": 49.78
+    },
+    {
+     "w": "anos.",
+     "ini": 49.78,
+     "fim": 50.1
+    }
+   ]
+  },
+  {
+   "ini": 50.8,
+   "fim": 54.52,
+   "texto": "Só que o juiz contou o tempo que ele já tinha ficado detido e ele saiu no mesmo dia.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 50.8,
+     "fim": 51.04
+    },
+    {
+     "w": "que",
+     "ini": 51.04,
+     "fim": 51.16
+    },
+    {
+     "w": "o",
+     "ini": 51.16,
+     "fim": 51.26
+    },
+    {
+     "w": "juiz",
+     "ini": 51.26,
+     "fim": 51.46
+    },
+    {
+     "w": "contou",
+     "ini": 51.46,
+     "fim": 51.8
+    },
+    {
+     "w": "o",
+     "ini": 51.8,
+     "fim": 51.88
+    },
+    {
+     "w": "tempo",
+     "ini": 51.88,
+     "fim": 52.08
+    },
+    {
+     "w": "que",
+     "ini": 52.08,
+     "fim": 52.26
+    },
+    {
+     "w": "ele",
+     "ini": 52.26,
+     "fim": 52.34
+    },
+    {
+     "w": "já",
+     "ini": 52.34,
+     "fim": 52.52
+    },
+    {
+     "w": "tinha",
+     "ini": 52.52,
+     "fim": 52.68
+    },
+    {
+     "w": "ficado",
+     "ini": 52.68,
+     "fim": 53.04
+    },
+    {
+     "w": "detido",
+     "ini": 53.04,
+     "fim": 53.46
+    },
+    {
+     "w": "e",
+     "ini": 53.46,
+     "fim": 53.54
+    },
+    {
+     "w": "ele",
+     "ini": 53.54,
+     "fim": 53.64
+    },
+    {
+     "w": "saiu",
+     "ini": 53.64,
+     "fim": 53.92
+    },
+    {
+     "w": "no",
+     "ini": 53.92,
+     "fim": 54.0
+    },
+    {
+     "w": "mesmo",
+     "ini": 54.0,
+     "fim": 54.2
+    },
+    {
+     "w": "dia.",
+     "ini": 54.2,
+     "fim": 54.52
+    }
+   ]
+  },
+  {
+   "ini": 54.52,
+   "fim": 58.14,
+   "texto": "mas o juiz avisou se aprontar de novo, volta pra cadeia.",
+   "palavras": [
+    {
+     "w": "mas",
+     "ini": 54.52,
+     "fim": 55.3
+    },
+    {
+     "w": "o",
+     "ini": 55.3,
+     "fim": 55.44
+    },
+    {
+     "w": "juiz",
+     "ini": 55.44,
+     "fim": 55.66
+    },
+    {
+     "w": "avisou",
+     "ini": 55.66,
+     "fim": 56.0
+    },
+    {
+     "w": "se",
+     "ini": 56.0,
+     "fim": 56.26
+    },
+    {
+     "w": "aprontar",
+     "ini": 56.26,
+     "fim": 56.66
+    },
+    {
+     "w": "de",
+     "ini": 56.66,
+     "fim": 56.76
+    },
+    {
+     "w": "novo,",
+     "ini": 56.76,
+     "fim": 57.0
+    },
+    {
+     "w": "volta",
+     "ini": 57.32,
+     "fim": 57.44
+    },
+    {
+     "w": "pra",
+     "ini": 57.44,
+     "fim": 57.66
+    },
+    {
+     "w": "cadeia.",
+     "ini": 57.66,
+     "fim": 58.14
+    }
+   ]
+  },
+  {
+   "ini": 58.94,
+   "fim": 62.06,
+   "texto": "E o primeiro trailer também vazou um dia antes da estreia.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 58.94,
+     "fim": 59.16
+    },
+    {
+     "w": "o",
+     "ini": 59.16,
+     "fim": 59.2
+    },
+    {
+     "w": "primeiro",
+     "ini": 59.2,
+     "fim": 59.44
+    },
+    {
+     "w": "trailer",
+     "ini": 59.44,
+     "fim": 59.86
+    },
+    {
+     "w": "também",
+     "ini": 59.86,
+     "fim": 60.6
+    },
+    {
+     "w": "vazou",
+     "ini": 60.6,
+     "fim": 60.98
+    },
+    {
+     "w": "um",
+     "ini": 60.98,
+     "fim": 61.16
+    },
+    {
+     "w": "dia",
+     "ini": 61.16,
+     "fim": 61.32
+    },
+    {
+     "w": "antes",
+     "ini": 61.32,
+     "fim": 61.52
+    },
+    {
+     "w": "da",
+     "ini": 61.52,
+     "fim": 61.66
+    },
+    {
+     "w": "estreia.",
+     "ini": 61.66,
+     "fim": 62.06
+    }
+   ]
+  },
+  {
+   "ini": 62.66,
+   "fim": 67.18,
+   "texto": "Mesmo assim, bateu o recorde do Mr. Beast com uns 90 milhões de vios em 24 horas.",
+   "palavras": [
+    {
+     "w": "Mesmo",
+     "ini": 62.66,
+     "fim": 62.92
+    },
+    {
+     "w": "assim,",
+     "ini": 62.92,
+     "fim": 63.12
+    },
+    {
+     "w": "bateu",
+     "ini": 63.38,
+     "fim": 63.66
+    },
+    {
+     "w": "o",
+     "ini": 63.66,
+     "fim": 63.68
+    },
+    {
+     "w": "recorde",
+     "ini": 63.68,
+     "fim": 64.1
+    },
+    {
+     "w": "do",
+     "ini": 64.1,
+     "fim": 64.16
+    },
+    {
+     "w": "Mr.",
+     "ini": 64.16,
+     "fim": 64.36
+    },
+    {
+     "w": "Beast",
+     "ini": 64.52,
+     "fim": 64.74
+    },
+    {
+     "w": "com",
+     "ini": 64.74,
+     "fim": 64.98
+    },
+    {
+     "w": "uns",
+     "ini": 64.98,
+     "fim": 65.08
+    },
+    {
+     "w": "90",
+     "ini": 65.08,
+     "fim": 65.36
+    },
+    {
+     "w": "milhões",
+     "ini": 65.36,
+     "fim": 65.6
+    },
+    {
+     "w": "de",
+     "ini": 65.6,
+     "fim": 65.82
+    },
+    {
+     "w": "vios",
+     "ini": 65.82,
+     "fim": 66.02
+    },
+    {
+     "w": "em",
+     "ini": 66.02,
+     "fim": 66.14
+    },
+    {
+     "w": "24",
+     "ini": 66.14,
+     "fim": 66.8
+    },
+    {
+     "w": "horas.",
+     "ini": 66.8,
+     "fim": 67.18
+    }
+   ]
+  },
+  {
+   "ini": 68.1,
+   "fim": 70.28,
+   "texto": "Comenta, 7 anos foi pouco ou muito.",
+   "palavras": [
+    {
+     "w": "Comenta,",
+     "ini": 68.1,
+     "fim": 68.58
+    },
+    {
+     "w": "7",
+     "ini": 68.8,
+     "fim": 69.04
+    },
+    {
+     "w": "anos",
+     "ini": 69.04,
+     "fim": 69.22
+    },
+    {
+     "w": "foi",
+     "ini": 69.22,
+     "fim": 69.4
+    },
+    {
+     "w": "pouco",
+     "ini": 69.4,
+     "fim": 69.72
+    },
+    {
+     "w": "ou",
+     "ini": 69.72,
+     "fim": 69.94
+    },
+    {
+     "w": "muito.",
+     "ini": 69.94,
+     "fim": 70.28
+    }
+   ]
+  },
+  {
+   "ini": 70.86,
+   "fim": 72.92,
+   "texto": "E segue pra mais curiosidades do GTA VI.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 70.86,
+     "fim": 70.98
+    },
+    {
+     "w": "segue",
+     "ini": 70.98,
+     "fim": 71.14
+    },
+    {
+     "w": "pra",
+     "ini": 71.14,
+     "fim": 71.38
+    },
+    {
+     "w": "mais",
+     "ini": 71.38,
+     "fim": 71.58
+    },
+    {
+     "w": "curiosidades",
+     "ini": 71.58,
+     "fim": 72.14
+    },
+    {
+     "w": "do",
+     "ini": 72.14,
+     "fim": 72.32
+    },
+    {
+     "w": "GTA",
+     "ini": 72.32,
+     "fim": 72.52
+    },
+    {
+     "w": "VI.",
+     "ini": 72.52,
+     "fim": 72.92
+    }
+   ]
+  }
+ ]
+}
