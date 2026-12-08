@@ -1,6 +1,8 @@
 # Montagem do fluxo de edição
 
-Fase atual: 4 (plano do fluxo) · Atualizado em 2026-12-04
+Fase atual: 6 (teste do fluxo num vídeo de verdade) · Atualizado em 2026-12-08
+
+**Para editar um vídeo: digite `/editar`** (com o link do vídeo de exemplo, ou sozinho para ver onde cada vídeo parou).
 
 ## Ambiente
 - Sistema: Linux (sessão na nuvem, temporária) · Python: 3.13 · FFmpeg: 6.1 · Node.js: 22 · Git: 2.43 · GPU: não
@@ -10,7 +12,12 @@ Fase atual: 4 (plano do fluxo) · Atualizado em 2026-12-04
 ## Decisões (confirmadas na prática, em 4 vídeos)
 - Revisão: **vídeo pronto (MP4)**, ajustes pelo chat
 - Tipo e formato: Reels/TikTok/Shorts de curiosidades, dicas e easter eggs de GTA 6, vertical 9:16, 30 fps, **mais de 60 s** (regra do Creator Rewards)
-- Pastas: ferramentas `.edicao/` neste repositório; roteiros em `.edicao/roteiros/`; marca em `marca/`
+- Pastas: ferramentas `.edicao/` neste repositório; roteiros em `.edicao/roteiros/`; marca em `marca/`. Desde 08/12/2026 também há:
+  - `.edicao/scripts/`: scripts testados, com o motor cidade neon e um índice no README;
+  - `.edicao/perfis/cidade-neon/`: o perfil;
+  - `.edicao/videos/<slug>/`: o estado de cada vídeo;
+  - `.edicao/aprendizados.md`: o caderno de aprendizados;
+  - `.edicao/fontes/`: a fonte Anton.
 - Roteiro: **Claude escreve** a partir de um vídeo de exemplo (inspiração, sem copiar) → a pessoa aprova
 - Narração: **ElevenLabs**, gerada pela pessoa no site (sem chave de API) e enviada em MP3; Piper como voz provisória
 - Transcrição: faster-whisper `small` local, com tempo por palavra, **alinhada ao texto do roteiro** (corrige nomes como Hellspawn e Port Gellhorn)
@@ -23,19 +30,18 @@ Fase atual: 4 (plano do fluxo) · Atualizado em 2026-12-04
 - Som: trilha própria (batida 120 BPM com ducking), whoosh nos cortes, riser antes do clímax, impacto na revelação, moedas; **−14 LUFS**. A voz é estendida com silêncio até o fim do vídeo antes do ducking e a mixagem termina com um fade de 0,8 s, para o som não cortar nos últimos segundos.
 - Entregas por vídeo: MP4 + capa 1080×1920 + descrição (TikTok/Reels/Shorts) + comentário para fixar
 - Marca: COLFTER (avatar e logo em `marca/`); **sem marca d'água nos vídeos** (pedido da pessoa)
-- Nomes: prefixo <a definir>; skill mestra /<a definir>
+- Nomes: **sem prefixo** (o comando é o próprio nome da etapa, como `/engenhariareversa`); a skill mestra é **/editar** (definido em 08/12/2026)
+- Imagens de IA (só quando o vídeo pede): `/flux3-klein-stills` (grátis, precisa de ComfyUI com placa de vídeo, como o Colab) ou o Higgsfield (pago), sempre com o custo aprovado antes
 
-## Perfil: estilo "cidade neon" (referência 02)
-- Cenário contínuo: cidade 3D vista de cima, horizonte curvo, céu roxo, torre rosa em degraus; a câmera flutua e mergulha com rastros de velocidade nas trocas de passo.
-- Conteúdo em cards no outdoor do topo da torre (haste + feixe de luz), com entrada "quadrado rosa → conteúdo", pop elástico de ~0,3 s e troca a cada ~1,4 s.
-- Título gigante neon no primeiro segundo (gancho visual).
-- Cards brancos de passo ("AJUSTE 1", "PASSO 2"), com o valor antigo riscado e o novo em verde; etiquetas em pílula rosa sincronizadas com a voz.
-- Leque de cenas nas recompensas, mapa como planeta com rota laranja, chamadas com linhas, moedas, brilhos "+" e mascote próprio (controle neon).
-- Legenda embaixo (~73% da altura), Inter Bold, acumulando palavra por palavra, palavra-chave em rosa sublinhada.
-- Card final de CTA ("COMENTA ...").
-
-## Perfil: referência 01 (Porsche)
-- Estrutura: gancho com promessa → passos numerados → recompensa → "salva esse vídeo" + "comenta X".
+## Perfil
+- **cidade-neon**, em `.edicao/perfis/cidade-neon/`. Os arquivos foram separados em 08/12/2026 a partir do que estava aqui, com os números do motor:
+  - `identidade.md`: cores, fontes, material, marca e o que nunca usar;
+  - `estilo-motion.md`: velocidades, câmera da cidade, legenda e cards;
+  - `estilo-som.md`: voz, trilha, efeitos e níveis;
+  - `estilo-roteiro.md`: a estrutura da referência 01, a duração, o gancho, o CTA, os fatos e a escrita para a voz;
+  - `estilo-entrega.md`: a capa de curiosidade e o formato das descrições;
+  - `catalogo.md`: os cards que já funcionaram.
+- **Falta:** medir as curvas das referências com números (hoje só existem os números do motor). Isso pode ser feito quando a pessoa quiser revisar o estilo.
 
 ## Vídeos já feitos
 - Porsche grátis (v7h), Satanás (v3 limpo), 4 ajustes (v1), cada um com capa e descrição.
@@ -52,12 +58,34 @@ Fase atual: 4 (plano do fluxo) · Atualizado em 2026-12-04
 - Não termine o capítulo 3 (4K, 66 s): mesma edição, com a estrutura do exemplo (@muriloczz): gancho e 3 itens que você perde pra sempre (Halifax, garagem com Porsche, corridas). A narração é a voz grátis. Os trechos borrados das transições do criador foram achados medindo a nitidez de cada quadro.
 - Série "Antes do fim do capítulo 3" (4K, um vídeo para cada item do vídeo acima, com o roteiro em `.edicao/roteiros/serie-capitulo3.md`): parte 1, a missão do Halifax (67 s); parte 2, a garagem com a Porsche (65 s); parte 3, a corrida do Yago (61 s). O final de cada parte chama a próxima. A narração é a voz grátis.
 
-## Fluxo aprovado
-<proposto em 2026-11-25, aguardando aprovação>
+## Em andamento
+- O garoto que vazou o GTA 6 (vídeo animado por IA, estilo Pixar): o roteiro, a narração (voz grátis, 73,5 s), os tempos e o plano de cenas com os prompts estão prontos em `.edicao/roteiros/hacker-gta6*`. Falta gerar as cenas no Higgsfield, que espera os créditos (a pessoa avisa com "comprei").
 
-## Skills escritas
-- [ ] regras comuns
-- [ ] skill mestra
+## Fluxo aprovado (08/12/2026)
+1. `/editar` (mestra): começa um vídeo novo ou mostra onde o vídeo parou e abre a etapa certa.
+2. `/engenhariareversa`: baixa e destrincha o vídeo de exemplo (cortes, área nítida, legendas queimadas, estrutura e fatos) e entrega a ficha. Sem exemplo, faz a pesquisa.
+3. `/roteiro`: texto novo a partir da ficha, com os fatos conferidos e as fontes, e a versão para a voz.
+4. `/narracao`: ElevenLabs ou Piper, com teste de pronúncia e o tempo de cada palavra alinhado ao roteiro.
+5. `/imagens` (só quando precisa): imagens de IA pelo `/flux3-klein-stills` ou pelo Higgsfield, com o custo aprovado.
+6. `/cenas`: a gameplay limpa (área nítida, sem legenda antiga, sem piscar outro corte) ou as cenas animadas.
+7. `/montar`: o mapa dos cards, depois o render cidade neon em 1080 para revisar e em 4K depois de aprovado.
+8. `/som`: trilha própria, efeitos, ducking e −14 LUFS no vídeo final.
+9. `/entrega`: conferência final, capa, descrições, comentário para fixar, respostas, commit e envio.
+
+Valem para todas: as regras comuns (`.claude/skills/editar/regras-comuns.md`).
+
+## Skills escritas (em `.claude/skills/` deste repositório, para durarem entre sessões)
+- [x] regras comuns (`editar/regras-comuns.md`)
+- [x] skill mestra `/editar`
+- [x] `/engenhariareversa`
+- [x] `/roteiro`
+- [x] `/narracao`
+- [x] `/imagens`
+- [x] `/cenas`
+- [x] `/montar`
+- [x] `/som`
+- [x] `/entrega`
+- [x] scripts testados guardados em `.edicao/scripts/` (o motor passou no teste de regressão: quadros idênticos aos do vídeo da corrida do Yago)
 
 ## Próximo passo
-Aprovar o plano do fluxo e escolher o nome da skill mestra e o prefixo.
+Fase 6: rodar o fluxo inteiro pela `/editar` num vídeo de verdade (o próximo vídeo de gameplay, ou o do hacker quando os créditos chegarem). É nesse teste que nascem os scripts que faltam: o `estado.py`, os de `reversa/`, a conferência das cenas e a conferência final. Os aprendizados do teste entram nas skills.
