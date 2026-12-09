@@ -7,6 +7,7 @@ Estes são scripts que já funcionaram em vídeos de verdade. Antes, ficavam só
 ## Mapa
 | Pasta / arquivo | O que faz | Etapa |
 |---|---|---|
+| `estado.py` | Lê e muda o estado de cada vídeo (`.edicao/videos/<slug>/projeto.json`). Comandos: `lista`, `novo <slug>`, `<slug> status`, `<slug> <bloco>`, `--item`, `--set`, `--etapa`, `--pendencia`, `--resolver` e `--gravar-bloco`; `estado.py ajuda` mostra o uso. O `status` avisa quando uma etapa ficou desatualizada, quando um arquivo de trabalho sumiu e quando há pendência aberta. Nos scripts: `import estado; estado.gravar_bloco(slug, 'ficha', dados)`. Escrito e testado em 09/12/2026. | todas |
 | `motor/cidade_neon.py` | Motor do estilo cidade neon (1080×1920, 30 fps, Python/PIL). Tem a cidade 3D com a torre, a legenda acumulando palavra por palavra, os cards, o planeta-mapa, o mascote, os rastros e as funções de curva. | /montar |
 | `exemplo-corrida-yago/cena_corrida.py` | O "roteiro visual" do último vídeo da série. Lê o motor até a linha `# ---------- roteiro visual ----------`, alinha as palavras ao texto do roteiro, define as âncoras, a gameplay e as cenas, e desenha cada quadro (`frame(fi)`). | /montar (e /cenas: `BOX`, `seq`) |
 | `exemplo-corrida-yago/prev.py` | Folha de contato em tempos escolhidos (`python3 prev.py 0.5,3,12.4`). | /montar |
@@ -46,7 +47,6 @@ Estes são scripts que já funcionaram em vídeos de verdade. Antes, ficavam só
 - A fonte Anton fica em `.edicao/fontes/`.
 
 ## Scripts que ainda faltam (escrever na primeira vez que a etapa rodar)
-- `estado.py`: lê e muda o estado do vídeo (interface nas regras comuns da skill `/editar`).
 - `reversa/`: cortes do original por diferença entre quadros, nitidez por quadro e folha de contato por trecho.
 - Conferência de cenas: nenhuma cena atravessa um corte do original.
 - Conferência final: resolução, duração, loudness, tamanho, quadros pretos ou congelados.
