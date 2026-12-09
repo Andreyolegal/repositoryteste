@@ -1,6 +1,6 @@
 # Montagem do fluxo de edição
 
-Fase atual: 6 (teste do fluxo num vídeo de verdade) · Atualizado em 2026-12-08
+Fase atual: 6 (teste do fluxo num vídeo de verdade) · Atualizado em 2026-12-09
 
 **Para editar um vídeo: digite `/editar`** (com o link do vídeo de exemplo, ou sozinho para ver onde cada vídeo parou).
 
@@ -59,6 +59,7 @@ Fase atual: 6 (teste do fluxo num vídeo de verdade) · Atualizado em 2026-12-08
 - Série "Antes do fim do capítulo 3" (4K, um vídeo para cada item do vídeo acima, com o roteiro em `.edicao/roteiros/serie-capitulo3.md`): parte 1, a missão do Halifax (67 s); parte 2, a garagem com a Porsche (65 s); parte 3, a corrida do Yago (61 s). O final de cada parte chama a próxima. A narração é a voz grátis.
 
 ## Em andamento
+- **panela_pressao** (primeiro vídeo pelo `/editar`, 09/12): a `/engenhariareversa` está pronta e aguarda aprovação (ficha em `.edicao/videos/panela_pressao/ficha.md`). O exemplo é uma música infantil animada do canal Animadinhos, não gameplay, então a animação não pode ser aproveitada. Antes do `/roteiro`, a pessoa decide a imagem (animação nossa no código ou IA), a voz cantada e um perfil infantil.
 - O garoto que vazou o GTA 6 (vídeo animado por IA, estilo Pixar): o roteiro, a narração (voz grátis, 73,5 s), os tempos e o plano de cenas com os prompts estão prontos em `.edicao/roteiros/hacker-gta6*`. Falta gerar as cenas no Higgsfield, que espera os créditos (a pessoa avisa com "comprei").
 
 ## Fluxo aprovado (08/12/2026)
@@ -88,4 +89,4 @@ Valem para todas: as regras comuns (`.claude/skills/editar/regras-comuns.md`).
 - [x] scripts testados guardados em `.edicao/scripts/` (o motor passou no teste de regressão: quadros idênticos aos do vídeo da corrida do Yago)
 
 ## Próximo passo
-Fase 6: rodar o fluxo inteiro pela `/editar` num vídeo de verdade (o próximo vídeo de gameplay, ou o do hacker quando os créditos chegarem). É nesse teste que nascem os scripts que faltam: o `estado.py`, os de `reversa/`, a conferência das cenas e a conferência final. Os aprendizados do teste entram nas skills.
+Fase 6: rodar o fluxo inteiro pela `/editar` num vídeo de verdade (o próximo vídeo de gameplay, ou o do hacker quando os créditos chegarem). É nesse teste que nascem os scripts que faltam. Já existem o `estado.py` e os de `reversa/` (09/12, testados no vídeo da panela). Faltam a conferência das cenas e a conferência final. Os aprendizados do teste entram nas skills.

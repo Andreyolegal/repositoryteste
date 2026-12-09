@@ -1,0 +1,1647 @@
+{
+ "projeto": "panela_pressao",
+ "perfil": "cidade-neon",
+ "criado": "2026-12-09",
+ "origem": {
+  "exemplo": "/root/.claude/uploads/03509a63-df58-5237-aac4-1e19e7fca250/516476da-youtdownloader.com_PANELA_DE_PRESS_O_-_Animadinhos_M_sica_Infantil_720P.mp4",
+  "tema": "Panela de Pressão (música infantil do canal Animadinhos, YouTube zc_bf3IV6JY)",
+  "imagem": "exemplo"
+ },
+ "etapas": {
+  "engenhariareversa": "aguardando_aprovacao",
+  "roteiro": "pendente",
+  "narracao": "pendente",
+  "imagens": "nao_precisa",
+  "cenas": "pendente",
+  "montar": "pendente",
+  "som": "pendente",
+  "entrega": "pendente"
+ },
+ "pendencias": [
+  {
+   "id": "p01",
+   "etapa": "cenas",
+   "texto": "A imagem do exemplo é a animação do canal Animadinhos (personagens e arte deles), não gameplay: decidir de onde vem a imagem do vídeo novo antes das /cenas",
+   "criada": "2026-12-09T19:45:57"
+  }
+ ],
+ "ficha": {
+  "exemplo": {
+   "arquivo": "/root/.claude/uploads/03509a63-df58-5237-aac4-1e19e7fca250/516476da-youtdownloader.com_PANELA_DE_PRESS_O_-_Animadinhos_M_sica_Infantil_720P.mp4",
+   "link": "https://youtu.be/zc_bf3IV6JY",
+   "canal": "Animadinhos (YouTube)",
+   "duracao": 132.03,
+   "formato": "1280x720 (16:9, horizontal), 30 fps fixos, AAC 44,1 kHz estéreo",
+   "idioma": "pt-BR, cantado"
+  },
+  "tipo": "música infantil em animação 2D (não é gameplay)",
+  "musica": {
+   "bpm": 120,
+   "primeira_palavra_cantada": 17.97,
+   "bloco_repetido": {
+    "de": [
+     17.67,
+     58.73
+    ],
+    "repete_em": [
+     69.8,
+     110.8
+    ],
+    "deslocamento_s": 52.13
+   }
+  },
+  "estrutura": [
+   {
+    "parte": "abertura do canal",
+    "ini": 0.0,
+    "fim": 6.2
+   },
+   {
+    "parte": "cozinha (instrumental)",
+    "ini": 6.2,
+    "fim": 17.43
+   },
+   {
+    "parte": "refrão 1 (chamada, refrão com o nome ×2, gestos, fecho com caretas)",
+    "ini": 17.67,
+    "fim": 37.4
+   },
+   {
+    "parte": "pausa para dançar (TIC-TIC-TIC, pares dançando)",
+    "ini": 37.4,
+    "fim": 58.73
+   },
+   {
+    "parte": "cozinha + grito do título",
+    "ini": 58.73,
+    "fim": 69.57
+   },
+   {
+    "parte": "refrão 2 + pausa (repetição exata)",
+    "ini": 69.8,
+    "fim": 110.77
+   },
+   {
+    "parte": "cozinha (instrumental, gritos)",
+    "ini": 110.8,
+    "fim": 121.97
+   },
+   {
+    "parte": "CTA: inscreva-se",
+    "ini": 122.03,
+    "fim": 127.03
+   },
+   {
+    "parte": "cartão final",
+    "ini": 127.03,
+    "fim": 132.03
+   }
+  ],
+  "cortes": [
+   {
+    "q": 14,
+    "t": 0.467,
+    "tipo": "abertura",
+    "transicao": [
+     11,
+     13
+    ]
+   },
+   {
+    "q": 35,
+    "t": 1.167,
+    "tipo": "abertura",
+    "transicao": [
+     32,
+     34
+    ]
+   },
+   {
+    "q": 56,
+    "t": 1.867,
+    "tipo": "abertura",
+    "transicao": [
+     53,
+     55
+    ]
+   },
+   {
+    "q": 140,
+    "t": 4.667,
+    "tipo": "cena"
+   },
+   {
+    "q": 187,
+    "t": 6.233,
+    "tipo": "cena",
+    "transicao": [
+     186,
+     186
+    ]
+   },
+   {
+    "q": 530,
+    "t": 17.667,
+    "tipo": "cena",
+    "transicao": [
+     523,
+     529
+    ]
+   },
+   {
+    "q": 604,
+    "t": 20.133,
+    "tipo": "cena"
+   },
+   {
+    "q": 687,
+    "t": 22.9,
+    "tipo": "cena",
+    "transicao": [
+     684,
+     686
+    ]
+   },
+   {
+    "q": 764,
+    "t": 25.467,
+    "tipo": "cena",
+    "transicao": [
+     762,
+     763
+    ]
+   },
+   {
+    "q": 840,
+    "t": 28.0,
+    "tipo": "cena",
+    "transicao": [
+     832,
+     839
+    ]
+   },
+   {
+    "q": 1022,
+    "t": 34.067,
+    "tipo": "cena",
+    "transicao": [
+     1013,
+     1021
+    ]
+   },
+   {
+    "q": 1033,
+    "t": 34.433,
+    "tipo": "careta",
+    "transicao": [
+     1031,
+     1032
+    ]
+   },
+   {
+    "q": 1043,
+    "t": 34.767,
+    "tipo": "careta",
+    "transicao": [
+     1041,
+     1042
+    ]
+   },
+   {
+    "q": 1054,
+    "t": 35.133,
+    "tipo": "careta",
+    "transicao": [
+     1051,
+     1053
+    ]
+   },
+   {
+    "q": 1064,
+    "t": 35.467,
+    "tipo": "careta",
+    "transicao": [
+     1061,
+     1063
+    ]
+   },
+   {
+    "q": 1074,
+    "t": 35.8,
+    "tipo": "careta",
+    "transicao": [
+     1071,
+     1073
+    ]
+   },
+   {
+    "q": 1084,
+    "t": 36.133,
+    "tipo": "careta",
+    "transicao": [
+     1082,
+     1083
+    ]
+   },
+   {
+    "q": 1095,
+    "t": 36.5,
+    "tipo": "careta",
+    "transicao": [
+     1092,
+     1094
+    ]
+   },
+   {
+    "q": 1103,
+    "t": 36.767,
+    "tipo": "careta",
+    "transicao": [
+     1102,
+     1102
+    ]
+   },
+   {
+    "q": 1122,
+    "t": 37.4,
+    "tipo": "cena",
+    "transicao": [
+     1119,
+     1121
+    ]
+   },
+   {
+    "q": 1200,
+    "t": 40.0,
+    "tipo": "pose"
+   },
+   {
+    "q": 1281,
+    "t": 42.7,
+    "tipo": "cena",
+    "transicao": [
+     1279,
+     1280
+    ]
+   },
+   {
+    "q": 1360,
+    "t": 45.333,
+    "tipo": "pose"
+   },
+   {
+    "q": 1441,
+    "t": 48.033,
+    "tipo": "cena",
+    "transicao": [
+     1438,
+     1440
+    ]
+   },
+   {
+    "q": 1601,
+    "t": 53.367,
+    "tipo": "cena",
+    "transicao": [
+     1600,
+     1600
+    ]
+   },
+   {
+    "q": 1680,
+    "t": 56.0,
+    "tipo": "pose"
+   },
+   {
+    "q": 1742,
+    "t": 58.067,
+    "tipo": "zoom",
+    "transicao": [
+     1739,
+     1741
+    ]
+   },
+   {
+    "q": 1750,
+    "t": 58.333,
+    "tipo": "zoom"
+   },
+   {
+    "q": 1762,
+    "t": 58.733,
+    "tipo": "cena",
+    "transicao": [
+     1761,
+     1761
+    ]
+   },
+   {
+    "q": 2094,
+    "t": 69.8,
+    "tipo": "cena",
+    "transicao": [
+     2087,
+     2093
+    ]
+   },
+   {
+    "q": 2168,
+    "t": 72.267,
+    "tipo": "cena"
+   },
+   {
+    "q": 2251,
+    "t": 75.033,
+    "tipo": "cena",
+    "transicao": [
+     2248,
+     2250
+    ]
+   },
+   {
+    "q": 2328,
+    "t": 77.6,
+    "tipo": "cena",
+    "transicao": [
+     2326,
+     2327
+    ]
+   },
+   {
+    "q": 2403,
+    "t": 80.1,
+    "tipo": "cena",
+    "transicao": [
+     2396,
+     2402
+    ]
+   },
+   {
+    "q": 2586,
+    "t": 86.2,
+    "tipo": "cena",
+    "transicao": [
+     2577,
+     2585
+    ]
+   },
+   {
+    "q": 2597,
+    "t": 86.567,
+    "tipo": "careta",
+    "transicao": [
+     2595,
+     2596
+    ]
+   },
+   {
+    "q": 2607,
+    "t": 86.9,
+    "tipo": "careta",
+    "transicao": [
+     2605,
+     2606
+    ]
+   },
+   {
+    "q": 2618,
+    "t": 87.267,
+    "tipo": "careta",
+    "transicao": [
+     2615,
+     2617
+    ]
+   },
+   {
+    "q": 2628,
+    "t": 87.6,
+    "tipo": "careta",
+    "transicao": [
+     2625,
+     2627
+    ]
+   },
+   {
+    "q": 2638,
+    "t": 87.933,
+    "tipo": "careta",
+    "transicao": [
+     2635,
+     2637
+    ]
+   },
+   {
+    "q": 2648,
+    "t": 88.267,
+    "tipo": "careta",
+    "transicao": [
+     2646,
+     2647
+    ]
+   },
+   {
+    "q": 2659,
+    "t": 88.633,
+    "tipo": "careta",
+    "transicao": [
+     2656,
+     2658
+    ]
+   },
+   {
+    "q": 2667,
+    "t": 88.9,
+    "tipo": "careta",
+    "transicao": [
+     2666,
+     2666
+    ]
+   },
+   {
+    "q": 2685,
+    "t": 89.5,
+    "tipo": "cena",
+    "transicao": [
+     2681,
+     2684
+    ]
+   },
+   {
+    "q": 2843,
+    "t": 94.767,
+    "tipo": "cena",
+    "transicao": [
+     2841,
+     2842
+    ]
+   },
+   {
+    "q": 2922,
+    "t": 97.4,
+    "tipo": "pose"
+   },
+   {
+    "q": 3003,
+    "t": 100.1,
+    "tipo": "cena",
+    "transicao": [
+     3000,
+     3002
+    ]
+   },
+   {
+    "q": 3163,
+    "t": 105.433,
+    "tipo": "cena",
+    "transicao": [
+     3162,
+     3162
+    ]
+   },
+   {
+    "q": 3242,
+    "t": 108.067,
+    "tipo": "pose"
+   },
+   {
+    "q": 3304,
+    "t": 110.133,
+    "tipo": "zoom",
+    "transicao": [
+     3301,
+     3303
+    ]
+   },
+   {
+    "q": 3312,
+    "t": 110.4,
+    "tipo": "zoom"
+   },
+   {
+    "q": 3324,
+    "t": 110.8,
+    "tipo": "cena",
+    "transicao": [
+     3323,
+     3323
+    ]
+   },
+   {
+    "q": 3661,
+    "t": 122.033,
+    "tipo": "cena",
+    "transicao": [
+     3659,
+     3660
+    ]
+   },
+   {
+    "q": 3811,
+    "t": 127.033,
+    "tipo": "cena"
+   }
+  ],
+  "resumo_cortes": {
+   "cena": 26,
+   "careta": 16,
+   "pose": 5,
+   "zoom": 4,
+   "abertura": 3
+  },
+  "trechos": [
+   {
+    "id": "t01",
+    "ini": 0.0,
+    "fim": 0.367,
+    "q0": 0,
+    "q1": 10,
+    "mostra": "abertura: cabeças das crianças trocando",
+    "legenda": "não",
+    "logo": false,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t02",
+    "ini": 0.467,
+    "fim": 1.067,
+    "q0": 14,
+    "q1": 31,
+    "mostra": "abertura: cabeças das crianças trocando",
+    "legenda": "não",
+    "logo": false,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t03",
+    "ini": 1.167,
+    "fim": 1.767,
+    "q0": 35,
+    "q1": 52,
+    "mostra": "abertura: cabeças trocando, brinquedos entrando",
+    "legenda": "não",
+    "logo": false,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t04",
+    "ini": 1.867,
+    "fim": 4.667,
+    "q0": 56,
+    "q1": 139,
+    "mostra": "abertura: cabeças e brinquedos",
+    "legenda": "não",
+    "logo": false,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t05",
+    "ini": 4.667,
+    "fim": 6.2,
+    "q0": 140,
+    "q1": 185,
+    "mostra": "logo do canal (ANIMA DINHOS)",
+    "legenda": "não",
+    "logo": false,
+    "quadros_borrados": 6,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t06",
+    "ini": 6.233,
+    "fim": 17.433,
+    "q0": 187,
+    "q1": 522,
+    "mostra": "cozinha roxa: panela com rosto no fogão, crianças espiando, a panela pula",
+    "legenda": "não",
+    "logo": true,
+    "quadros_borrados": 10,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t07",
+    "ini": 17.667,
+    "fim": 20.133,
+    "q0": 530,
+    "q1": 603,
+    "mostra": "professor no quadro-negro \"atenção\"",
+    "legenda": "chamada",
+    "logo": true,
+    "quadros_borrados": 8,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t08",
+    "ini": 20.133,
+    "fim": 22.8,
+    "q0": 604,
+    "q1": 683,
+    "mostra": "panela dançando, fundo de bolinhas azul-claro",
+    "legenda": "refrão",
+    "logo": true,
+    "quadros_borrados": 8,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t09",
+    "ini": 22.9,
+    "fim": 25.4,
+    "q0": 687,
+    "q1": 761,
+    "mostra": "placa ATENÇÃO com duas crianças na rua",
+    "legenda": "chamada",
+    "logo": true,
+    "quadros_borrados": 5,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t10",
+    "ini": 25.467,
+    "fim": 27.733,
+    "q0": 764,
+    "q1": 831,
+    "mostra": "panela dançando, fundo de bolinhas bege",
+    "legenda": "refrão",
+    "logo": true,
+    "quadros_borrados": 7,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t11",
+    "ini": 28.0,
+    "fim": 33.767,
+    "q0": 840,
+    "q1": 1012,
+    "mostra": "menino no fundo espiral azul, fazendo o gesto",
+    "legenda": "gesto",
+    "logo": true,
+    "quadros_borrados": 3,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t12",
+    "ini": 34.067,
+    "fim": 34.367,
+    "q0": 1022,
+    "q1": 1030,
+    "mostra": "panela no fundo de raios laranja: uma careta por sílaba",
+    "legenda": "fecho",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t13",
+    "ini": 34.433,
+    "fim": 34.7,
+    "q0": 1033,
+    "q1": 1040,
+    "mostra": "panela no fundo de raios laranja: uma careta por sílaba",
+    "legenda": "fecho",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t14",
+    "ini": 34.767,
+    "fim": 35.033,
+    "q0": 1043,
+    "q1": 1050,
+    "mostra": "panela no fundo de raios laranja: uma careta por sílaba",
+    "legenda": "fecho",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t15",
+    "ini": 35.133,
+    "fim": 35.367,
+    "q0": 1054,
+    "q1": 1060,
+    "mostra": "panela no fundo de raios laranja: uma careta por sílaba",
+    "legenda": "fecho",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t16",
+    "ini": 35.467,
+    "fim": 35.7,
+    "q0": 1064,
+    "q1": 1070,
+    "mostra": "panela no fundo de raios laranja: uma careta por sílaba",
+    "legenda": "fecho",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t17",
+    "ini": 35.8,
+    "fim": 36.067,
+    "q0": 1074,
+    "q1": 1081,
+    "mostra": "panela no fundo de raios laranja: uma careta por sílaba",
+    "legenda": "fecho",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t18",
+    "ini": 36.133,
+    "fim": 36.4,
+    "q0": 1084,
+    "q1": 1091,
+    "mostra": "panela no fundo de raios laranja: uma careta por sílaba",
+    "legenda": "fecho",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t19",
+    "ini": 36.5,
+    "fim": 36.733,
+    "q0": 1095,
+    "q1": 1101,
+    "mostra": "panela no fundo de raios laranja: uma careta por sílaba",
+    "legenda": "fecho",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t20",
+    "ini": 36.767,
+    "fim": 37.3,
+    "q0": 1103,
+    "q1": 1118,
+    "mostra": "panela no fundo de raios laranja: uma careta por sílaba",
+    "legenda": "fecho",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t21",
+    "ini": 37.4,
+    "fim": 40.0,
+    "q0": 1122,
+    "q1": 1199,
+    "mostra": "menina e menino dançando, fundo verde com grade",
+    "legenda": "TIC-TIC-TIC",
+    "logo": true,
+    "quadros_borrados": 7,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t22",
+    "ini": 40.0,
+    "fim": 42.633,
+    "q0": 1200,
+    "q1": 1278,
+    "mostra": "mesma cena, troca de pose",
+    "legenda": "TIC-TIC-TIC",
+    "logo": true,
+    "quadros_borrados": 2,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t23",
+    "ini": 42.7,
+    "fim": 45.333,
+    "q0": 1281,
+    "q1": 1359,
+    "mostra": "menina ruiva e menino dançando, fundo azul com grade",
+    "legenda": "TIC-TIC-TIC",
+    "logo": true,
+    "quadros_borrados": 7,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t24",
+    "ini": 45.333,
+    "fim": 47.933,
+    "q0": 1360,
+    "q1": 1437,
+    "mostra": "mesma cena, troca de pose",
+    "legenda": "TIC-TIC-TIC",
+    "logo": true,
+    "quadros_borrados": 1,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t25",
+    "ini": 48.033,
+    "fim": 53.333,
+    "q0": 1441,
+    "q1": 1599,
+    "mostra": "menina loira e menino de moicano, fundo vermelho",
+    "legenda": "TIC-TIC-TIC",
+    "logo": true,
+    "quadros_borrados": 10,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t26",
+    "ini": 53.367,
+    "fim": 56.0,
+    "q0": 1601,
+    "q1": 1679,
+    "mostra": "cachorro e menino ruivo, fundo roxo",
+    "legenda": "TIC-TIC-TIC",
+    "logo": true,
+    "quadros_borrados": 7,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t27",
+    "ini": 56.0,
+    "fim": 57.967,
+    "q0": 1680,
+    "q1": 1738,
+    "mostra": "mesma cena, troca de pose",
+    "legenda": "TIC-TIC-TIC",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t28",
+    "ini": 58.067,
+    "fim": 58.333,
+    "q0": 1742,
+    "q1": 1749,
+    "mostra": "zoom no rosto do menino (transição)",
+    "legenda": "TIC-TIC-TIC",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t29",
+    "ini": 58.333,
+    "fim": 58.7,
+    "q0": 1750,
+    "q1": 1760,
+    "mostra": "zoom borrado (transição)",
+    "legenda": "TIC-TIC-TIC",
+    "logo": true,
+    "quadros_borrados": 2,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t30",
+    "ini": 58.733,
+    "fim": 69.567,
+    "q0": 1762,
+    "q1": 2086,
+    "mostra": "cozinha (igual à t06); grito \"PANELA DE PRESSÃO!\" em 66,7 s",
+    "legenda": "não",
+    "logo": true,
+    "quadros_borrados": 3,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t31",
+    "ini": 69.8,
+    "fim": 72.267,
+    "q0": 2094,
+    "q1": 2167,
+    "mostra": "repete t07: professor no quadro-negro \"atenção\"",
+    "legenda": "chamada",
+    "logo": true,
+    "quadros_borrados": 7,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t32",
+    "ini": 72.267,
+    "fim": 74.933,
+    "q0": 2168,
+    "q1": 2247,
+    "mostra": "repete t08: panela dançando, fundo de bolinhas azul-claro",
+    "legenda": "refrão",
+    "logo": true,
+    "quadros_borrados": 8,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t33",
+    "ini": 75.033,
+    "fim": 77.533,
+    "q0": 2251,
+    "q1": 2325,
+    "mostra": "repete t09: placa ATENÇÃO com duas crianças na rua",
+    "legenda": "chamada",
+    "logo": true,
+    "quadros_borrados": 4,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t34",
+    "ini": 77.6,
+    "fim": 79.867,
+    "q0": 2328,
+    "q1": 2395,
+    "mostra": "repete t10: panela dançando, fundo de bolinhas bege",
+    "legenda": "refrão",
+    "logo": true,
+    "quadros_borrados": 7,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t35",
+    "ini": 80.1,
+    "fim": 85.9,
+    "q0": 2403,
+    "q1": 2576,
+    "mostra": "repete t11: menino no fundo espiral azul, fazendo o gesto",
+    "legenda": "gesto",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t36",
+    "ini": 86.2,
+    "fim": 86.5,
+    "q0": 2586,
+    "q1": 2594,
+    "mostra": "repete t12–t20: panela no fundo de raios laranja: uma careta por sílaba",
+    "legenda": "fecho",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t37",
+    "ini": 86.567,
+    "fim": 86.833,
+    "q0": 2597,
+    "q1": 2604,
+    "mostra": "repete t12–t20: panela no fundo de raios laranja: uma careta por sílaba",
+    "legenda": "fecho",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t38",
+    "ini": 86.9,
+    "fim": 87.167,
+    "q0": 2607,
+    "q1": 2614,
+    "mostra": "repete t12–t20: panela no fundo de raios laranja: uma careta por sílaba",
+    "legenda": "fecho",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t39",
+    "ini": 87.267,
+    "fim": 87.5,
+    "q0": 2618,
+    "q1": 2624,
+    "mostra": "repete t12–t20: panela no fundo de raios laranja: uma careta por sílaba",
+    "legenda": "fecho",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t40",
+    "ini": 87.6,
+    "fim": 87.833,
+    "q0": 2628,
+    "q1": 2634,
+    "mostra": "repete t12–t20: panela no fundo de raios laranja: uma careta por sílaba",
+    "legenda": "fecho",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t41",
+    "ini": 87.933,
+    "fim": 88.2,
+    "q0": 2638,
+    "q1": 2645,
+    "mostra": "repete t12–t20: panela no fundo de raios laranja: uma careta por sílaba",
+    "legenda": "fecho",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t42",
+    "ini": 88.267,
+    "fim": 88.533,
+    "q0": 2648,
+    "q1": 2655,
+    "mostra": "repete t12–t20: panela no fundo de raios laranja: uma careta por sílaba",
+    "legenda": "fecho",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t43",
+    "ini": 88.633,
+    "fim": 88.867,
+    "q0": 2659,
+    "q1": 2665,
+    "mostra": "repete t12–t20: panela no fundo de raios laranja: uma careta por sílaba",
+    "legenda": "fecho",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t44",
+    "ini": 88.9,
+    "fim": 89.367,
+    "q0": 2667,
+    "q1": 2680,
+    "mostra": "repete t12–t20: panela no fundo de raios laranja: uma careta por sílaba",
+    "legenda": "fecho",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t45",
+    "ini": 89.5,
+    "fim": 94.7,
+    "q0": 2685,
+    "q1": 2840,
+    "mostra": "repete t21–t22 (a troca de pose de 92,1 s ficou abaixo do limiar)",
+    "legenda": "TIC-TIC-TIC",
+    "logo": true,
+    "quadros_borrados": 10,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t46",
+    "ini": 94.767,
+    "fim": 97.4,
+    "q0": 2843,
+    "q1": 2921,
+    "mostra": "repete t23: menina ruiva e menino dançando, fundo azul com grade",
+    "legenda": "TIC-TIC-TIC",
+    "logo": true,
+    "quadros_borrados": 6,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t47",
+    "ini": 97.4,
+    "fim": 100.0,
+    "q0": 2922,
+    "q1": 2999,
+    "mostra": "repete t24",
+    "legenda": "TIC-TIC-TIC",
+    "logo": true,
+    "quadros_borrados": 3,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t48",
+    "ini": 100.1,
+    "fim": 105.4,
+    "q0": 3003,
+    "q1": 3161,
+    "mostra": "repete t25: menina loira e menino de moicano, fundo vermelho",
+    "legenda": "TIC-TIC-TIC",
+    "logo": true,
+    "quadros_borrados": 11,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t49",
+    "ini": 105.433,
+    "fim": 108.067,
+    "q0": 3163,
+    "q1": 3241,
+    "mostra": "repete t26: cachorro e menino ruivo, fundo roxo",
+    "legenda": "TIC-TIC-TIC",
+    "logo": true,
+    "quadros_borrados": 7,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t50",
+    "ini": 108.067,
+    "fim": 110.033,
+    "q0": 3242,
+    "q1": 3300,
+    "mostra": "repete t27",
+    "legenda": "TIC-TIC-TIC",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t51",
+    "ini": 110.133,
+    "fim": 110.4,
+    "q0": 3304,
+    "q1": 3311,
+    "mostra": "repete t28: zoom no rosto do menino (transição)",
+    "legenda": "TIC-TIC-TIC",
+    "logo": true,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t52",
+    "ini": 110.4,
+    "fim": 110.767,
+    "q0": 3312,
+    "q1": 3322,
+    "mostra": "repete t29: zoom borrado (transição)",
+    "legenda": "TIC-TIC-TIC",
+    "logo": true,
+    "quadros_borrados": 2,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t53",
+    "ini": 110.8,
+    "fim": 121.967,
+    "q0": 3324,
+    "q1": 3658,
+    "mostra": "cozinha (igual à t06), com gritos",
+    "legenda": "não",
+    "logo": true,
+    "quadros_borrados": 8,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t54",
+    "ini": 122.033,
+    "fim": 127.033,
+    "q0": 3661,
+    "q1": 3810,
+    "mostra": "botão INSCREVA-SE com cursor, na cozinha (voz pede a inscrição)",
+    "legenda": "não",
+    "logo": false,
+    "quadros_borrados": 20,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   },
+   {
+    "id": "t55",
+    "ini": 127.033,
+    "fim": 132.033,
+    "q0": 3811,
+    "q1": 3960,
+    "mostra": "cartão final: logo no fundo preto",
+    "legenda": "não",
+    "logo": false,
+    "quadros_borrados": 0,
+    "area_util": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "usar": "nao",
+    "motivo": "animação original do canal Animadinhos"
+   }
+  ],
+  "marcas": [
+   {
+    "o_que": "logo ANIMA DINHOS (fixo)",
+    "caixa": [
+     20,
+     22,
+     156,
+     120
+    ],
+    "trechos": 48
+   }
+  ],
+  "legendas": {
+   "faixa": [
+    0,
+    650,
+    1280,
+    718
+   ],
+   "cor": "amarela com contorno preto, karaokê",
+   "quantas": 86,
+   "quadros_com_legenda": 1954
+  },
+  "area_util": "quadro inteiro em todos os trechos (sem barras)",
+  "usar": "nenhum trecho: animação, personagens, cenários, logo, letra, melodia e áudio são do canal",
+  "fatos_a_conferir": [
+   "A música é composição do canal Animadinhos ou cantiga popular em domínio público? Até conferir: melodia nova.",
+   "Regras de conteúdo para crianças em cada plataforma (YouTube \"conteúdo para crianças\" desliga comentários; TikTok e Instagram: conferir).",
+   "Monetização de conteúdo infantil (TikTok Creator Rewards e YouTube): conferir antes de definir duração e entrega.",
+   "Se o roteiro novo falar de segurança na cozinha, conferir com fonte oficial (Sociedade Brasileira de Pediatria, Inmetro)."
+  ],
+  "decisoes_pendentes": [
+   "p01: de onde vem a imagem (animação própria no código, ou personagens por IA)",
+   "voz cantada: o Piper só fala; canto pede geração de música com voz",
+   "perfil: o cidade-neon é do GTA; vídeo infantil pede um perfil novo"
+  ],
+  "arquivos": {
+   "pasta": "/tmp/claude-0/-home-user-repositoryteste/03509a63-df58-5237-aac4-1e19e7fca250/scratchpad/panela_pressao/exemplo",
+   "quadros": "/tmp/claude-0/-home-user-repositoryteste/03509a63-df58-5237-aac4-1e19e7fca250/scratchpad/panela_pressao/exemplo/quadros",
+   "cortes": "/tmp/claude-0/-home-user-repositoryteste/03509a63-df58-5237-aac4-1e19e7fca250/scratchpad/panela_pressao/exemplo/cortes.json",
+   "nitidez": "/tmp/claude-0/-home-user-repositoryteste/03509a63-df58-5237-aac4-1e19e7fca250/scratchpad/panela_pressao/exemplo/nitidez.json",
+   "marcas": "/tmp/claude-0/-home-user-repositoryteste/03509a63-df58-5237-aac4-1e19e7fca250/scratchpad/panela_pressao/exemplo/marcas.json",
+   "legendas": "/tmp/claude-0/-home-user-repositoryteste/03509a63-df58-5237-aac4-1e19e7fca250/scratchpad/panela_pressao/exemplo/legendas.json",
+   "transcricao": "/tmp/claude-0/-home-user-repositoryteste/03509a63-df58-5237-aac4-1e19e7fca250/scratchpad/panela_pressao/exemplo/transcricao_semprompt.json",
+   "folhas": "/tmp/claude-0/-home-user-repositoryteste/03509a63-df58-5237-aac4-1e19e7fca250/scratchpad/panela_pressao/exemplo/folhas"
+  },
+  "ficha_md": ".edicao/videos/panela_pressao/ficha.md",
+  "atualizado": "2026-12-09T20:07:41"
+ }
+}

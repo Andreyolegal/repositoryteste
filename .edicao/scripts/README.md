@@ -22,12 +22,45 @@ Estes são scripts que já funcionaram em vídeos de verdade. Antes, ficavam só
 | `limpeza/limpa_aj.py` + `temporal_aj.py` | Apagam a legenda queimada com o fundo real de quadros vizinhos (alinhados por homografia). Só o que nunca aparece limpo vai para inpainting. | /cenas |
 | `limpeza/lama_clean.py` | Apaga com o LaMa (IA), sem borrão. O modelo fica em `LAMA_ONNX`. | /cenas |
 | `limpeza/limpa_hulk.py` + `limpa_hulk2.py` | Limpeza fina: máscara justa só nas letras, com o LaMa em janelas de 512 px na resolução nativa. | /cenas |
+| `reversa/transcreve.py` | Transcrição com tempo por palavra, como o `tw_v.py`, mas com `--idioma` e `--prompt` como parâmetros (o `tw_v.py` tem o português e os nomes do GTA fixos no código). Grava também a confiança de cada palavra. Escrito em 09/12/2026 (panela_pressao). | /engenhariareversa |
+| `reversa/cortes.py` | Cortes do original pela diferença entre quadros vizinhos (HSV), com limiar relativo aos vizinhos. Separa flash, corte com transição e transição gradual, e lista os "quase" para conferir. Grava `cortes.json` com os cortes, os trechos, os quadros "não usar" e o score de cada quadro. Escrito em 09/12/2026: 54 cortes conferidos na folha, nenhum corte de cena perdido. | /engenhariareversa, /cenas |
+| `reversa/folha.py` | Folhas de contato: `trechos` (o quadro do meio de cada trecho, numerado), `cortes` (antes e depois de cada corte, flashes, transições e os "quase") e `tempos` (quadros em tempos escolhidos). Escrito em 09/12/2026. | /engenhariareversa, /cenas |
+| `reversa/nitidez.py` | Nitidez de cada quadro (quadros borrados e escuros por trecho), faixa de detalhe por trecho (mesmo método do `nitido.py`, com resultado idêntico no vídeo da corrida: 0 px de diferença nos 17 trechos) e as barras de verdade (borda reta, como no `bordas.py`), com a `area_util`. Escrito em 09/12/2026. | /engenhariareversa, /cenas |
+| `reversa/textos.py` | `marcas`: logo ou marca d'água fixa (pixels iguais em cenas diferentes), com a caixa e os trechos em que aparece. `legendas`: legenda queimada numa faixa (letras da cor dada com contorno escuro), com início, fim, caixa e uma folha para o Claude ler. Escrito em 09/12/2026: achou o logo do canal e 86 legendas sem erro. | /engenhariareversa, /cenas |
 
 ## Como um vídeo novo usa isso
 1. Crie a pasta do vídeo na pasta temporária (`<scratchpad>/<slug>/`). Copie `exemplo-corrida-yago/*` para ela e `voz/*` para `<scratchpad>/<slug>/voz/`. O `narra.py` roda de dentro de `voz/` e grava o `texto.txt` na pasta de cima, que é onde o `cena_*.py` procura. O caminho da voz do Piper vai em `PIPER_VOZ`.
 2. Renomeie para `cena_<slug>.py`, `render_<slug>.py` e `capa_<slug>.py`, e troque o nome `cena_corrida.py` dentro de `render_*.py`, `prev.py` e `capa_*.py`.
 3. No `cena_<slug>.py`, troque só o que é do vídeo: `EXP`, `KEY`, as âncoras `wt('…')`, `FD` e `BOX` (a gameplay), as cenas e os cards. Os `src.replace(...)` do começo são ajustes de texto que aquele vídeo fez no motor. Mantenha ou tire conforme o vídeo, e confira o `assert`.
 4. Quando o vídeo for aprovado, guarde o `cena_<slug>.py` final em `.edicao/videos/<slug>/` (no repositório). É o que permite refazer o vídeo numa sessão nova.
+
+## Engenharia reversa (o vídeo de exemplo)
+Tudo vai para `<scratchpad>/<slug>/exemplo/` (`E` abaixo), e os scripts rodam daqui com `python3 -I`, porque o vídeo baixado é dado de fora.
+```bash
+R=.edicao/scripts/reversa
+mkdir -p $E/quadros $E/folhas
+ffmpeg -i video.mp4 -map 0:v:0 -q:v 2 -start_number 0 $E/quadros/%05d.jpg     # VFR: acrescente -vf fps=30
+ffmpeg -i video.mp4 -map 0:a:0 -ac 1 -ar 16000 -f f32le $E/audio16k.raw
+python3 -I $R/transcreve.py $E/audio16k.raw $E/transcricao.json --idioma pt    # inglês: --idioma en
+python3 -I $R/cortes.py $E/quadros $E/cortes.json --fps 30
+python3 -I $R/folha.py cortes $E/quadros $E/cortes.json $E/folhas/conf_cortes   # conferir o limiar a olho
+python3 -I $R/folha.py trechos $E/quadros $E/cortes.json $E/folhas/trechos
+python3 -I $R/nitidez.py $E/quadros $E/cortes.json $E/nitidez.json
+python3 -I $R/textos.py marcas $E/quadros $E/cortes.json $E/marcas.json
+python3 -I $R/textos.py legendas $E/quadros $E/legendas.json --faixa 650:718 --cor amarelo   # a faixa sai da folha de trechos
+```
+Tempos no vídeo da panela (132 s, 720p, 3.961 quadros):
+
+| Script | Tempo |
+|---|---|
+| `cortes.py` | 9 s |
+| `textos.py legendas` | 10 s |
+| `textos.py marcas` | 3 s |
+| `folha.py` | 1 a 2 s |
+| `nitidez.py` | 55 s |
+| transcrição | 50 s |
+
+O `nitidez.py` dá o mesmo resultado quando roda de novo.
 
 ## Armadilhas conhecidas
 - **Âncoras:** `wt('palavra')` devolve `None` quando a palavra mudou no roteiro. Um `None` quebra o tempo de um card ou o filtro de som. Confira todas depois de cada narração nova.
@@ -37,6 +70,12 @@ Estes são scripts que já funcionaram em vídeos de verdade. Antes, ficavam só
 - **Som:** a voz é estendida com silêncio (`apad`) até o fim antes do ducking, e há fade de 0,8 s no fim. Sem isso, a trilha some ou corta nos últimos segundos.
 - **Pasta:** `prev.py`, `render_*.py` e `capa_*.py` dão `exec` no `cena_*.py` da pasta atual, então rode-os de dentro da pasta do vídeo.
 - **fin.sh** grava `mix_lim.wav` e `mix_final.wav` na pasta atual.
+- **Transcrição com prompt:** só ponha no `--prompt` nomes que aparecem de verdade. Com palavras comuns ("panela, fogão"), num trecho cantado, o Whisper escreveu "fogão, fogão, fogão…" por 12 s. Sem o prompt, o trecho saiu vazio e o resto saiu certo. Em música, a letra confiável é a legenda queimada (`textos.py legendas`).
+- **Trecho só de música:** forçar a transcrição (`no_speech_threshold` alto) só gera palavras inventadas. Vazio quer dizer instrumental.
+- **Cortes:** troca de pose ou de careta no mesmo cenário fica perto do limiar. No vídeo da panela, uma pegou em 40,0 s e a mesma não pegou na repetição, em 92,1 s. Não é corte de cena, então tanto faz. Corte de cena de verdade passa com folga (razão de 3 a 18).
+- **Faixa do `nitidez.py`:** segue o detalhe, não a nitidez. Céu, estrada ou fundo chapado de desenho animado ficam de fora mesmo estando nítidos. Barra de verdade é só o que sai em `barras` / `area_util`; no desenho animado, a área útil foi o quadro inteiro.
+- **Legenda animada** (que cresce ou entra palavra por palavra) vira várias legendas seguidas, e o recorte da folha pode sair cortado. Leia a sequência inteira.
+- **Folha de trechos:** o rótulo cobre o canto de cima à esquerda, onde costuma ficar o logo. A marca fixa sai no `textos.py marcas`.
 
 ## O que precisa existir na sessão (a pasta temporária some)
 - Programas: `ffmpeg`, Python com `numpy`, `Pillow`, `opencv-python-headless`, `faster-whisper`, `onnxruntime`, `piper-tts` e `yt-dlp`. Também a fonte Inter (pacote `fonts-inter`). Reinstalar o que já foi aprovado na montagem só pede um aviso de uma linha.
@@ -47,6 +86,5 @@ Estes são scripts que já funcionaram em vídeos de verdade. Antes, ficavam só
 - A fonte Anton fica em `.edicao/fontes/`.
 
 ## Scripts que ainda faltam (escrever na primeira vez que a etapa rodar)
-- `reversa/`: cortes do original por diferença entre quadros, nitidez por quadro e folha de contato por trecho.
 - Conferência de cenas: nenhuma cena atravessa um corte do original.
 - Conferência final: resolução, duração, loudness, tamanho, quadros pretos ou congelados.
