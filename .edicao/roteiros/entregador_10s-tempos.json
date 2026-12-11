@@ -1,0 +1,153 @@
+{
+ "frases": [
+  {
+   "i": 1,
+   "quem": "exibido",
+   "legenda": "Ô, entregador! Isso aqui não é pro teu bolso.",
+   "ini": 0.0,
+   "fim": 2.526
+  },
+  {
+   "i": 2,
+   "quem": "exibido",
+   "legenda": "Pera... esse carro é teu?!",
+   "ini": 5.226,
+   "fim": 7.165
+  },
+  {
+   "i": 3,
+   "quem": "humilde",
+   "legenda": "É. Paguei à vista.",
+   "ini": 7.365,
+   "fim": 8.924
+  }
+ ],
+ "palavras": [
+  {
+   "w": "Ô,",
+   "ini": 0.0,
+   "fim": 0.278,
+   "i": 1,
+   "quem": "exibido"
+  },
+  {
+   "w": "entregador!",
+   "ini": 0.426,
+   "fim": 0.907,
+   "i": 1,
+   "quem": "exibido"
+  },
+  {
+   "w": "Isso",
+   "ini": 1.259,
+   "fim": 1.37,
+   "i": 1,
+   "quem": "exibido"
+  },
+  {
+   "w": "aqui",
+   "ini": 1.37,
+   "fim": 1.537,
+   "i": 1,
+   "quem": "exibido"
+  },
+  {
+   "w": "não",
+   "ini": 1.537,
+   "fim": 1.648,
+   "i": 1,
+   "quem": "exibido"
+  },
+  {
+   "w": "é",
+   "ini": 1.648,
+   "fim": 1.796,
+   "i": 1,
+   "quem": "exibido"
+  },
+  {
+   "w": "pro",
+   "ini": 1.796,
+   "fim": 1.944,
+   "i": 1,
+   "quem": "exibido"
+  },
+  {
+   "w": "teu",
+   "ini": 1.944,
+   "fim": 2.0,
+   "i": 1,
+   "quem": "exibido"
+  },
+  {
+   "w": "bolso.",
+   "ini": 2.0,
+   "fim": 2.426,
+   "i": 1,
+   "quem": "exibido"
+  },
+  {
+   "w": "Pera...",
+   "ini": 5.226,
+   "fim": 5.633,
+   "i": 2,
+   "quem": "exibido"
+  },
+  {
+   "w": "esse",
+   "ini": 5.837,
+   "fim": 5.966,
+   "i": 2,
+   "quem": "exibido"
+  },
+  {
+   "w": "carro",
+   "ini": 5.966,
+   "fim": 6.355,
+   "i": 2,
+   "quem": "exibido"
+  },
+  {
+   "w": "é",
+   "ini": 6.355,
+   "fim": 6.522,
+   "i": 2,
+   "quem": "exibido"
+  },
+  {
+   "w": "teu?!",
+   "ini": 6.522,
+   "fim": 6.726,
+   "i": 2,
+   "quem": "exibido"
+  },
+  {
+   "w": "É.",
+   "ini": 7.365,
+   "fim": 7.568,
+   "i": 3,
+   "quem": "humilde"
+  },
+  {
+   "w": "Paguei",
+   "ini": 7.902,
+   "fim": 8.29,
+   "i": 3,
+   "quem": "humilde"
+  },
+  {
+   "w": "à",
+   "ini": 8.29,
+   "fim": 8.346,
+   "i": 3,
+   "quem": "humilde"
+  },
+  {
+   "w": "vista.",
+   "ini": 8.346,
+   "fim": 8.679,
+   "i": 3,
+   "quem": "humilde"
+  }
+ ]
+}

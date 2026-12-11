@@ -10,7 +10,7 @@
  "etapas": {
   "engenhariareversa": "nao_precisa",
   "roteiro": "aguardando_aprovacao",
-  "narracao": "pendente",
+  "narracao": "aguardando_aprovacao",
   "imagens": "pendente",
   "cenas": "pendente",
   "montar": "pendente",
@@ -31,7 +31,7 @@
     "quem": "exibido",
     "legenda": "Ô, entregador! Isso aqui não é pro teu bolso.",
     "falado": "Ô, entregador! Isso aqui não é pro teu bolso.",
-    "pausa_depois": 2.2
+    "pausa_depois": 2.7
    },
    {
     "i": 2,
@@ -46,19 +46,19 @@
     "quem": "entregador",
     "legenda": "É. Paguei à vista.",
     "falado": "É. Paguei à vista.",
-    "pausa_depois": 1.2,
+    "pausa_depois": 1.08,
     "reusa": "humilde_exibido, fala 10"
    }
   ],
   "pausas_sem_fala": [
    {
     "depois_de": 1,
-    "s": 2.2,
+    "s": 2.7,
     "o_que": "o hipercarro acende e as portas sobem"
    },
    {
     "depois_de": 3,
-    "s": 1.2,
+    "s": 1.08,
     "o_que": "o exibido fica de boca aberta"
    }
   ],
@@ -80,6 +80,50 @@
    "maximo": 34
   },
   "fatos": [],
-  "atualizado": "2026-12-11T16:56:58"
+  "atualizado": "2026-12-11T17:06:11"
+ },
+ "narracao": {
+  "voz": {
+   "humilde": "Chatterbox, cópia da voz da pessoa (a fala 10 do humilde_exibido)",
+   "exibido": "Chatterbox, voz padrão (fala nova + a fala 9 do humilde_exibido)"
+  },
+  "velocidade": 1.08,
+  "duracao": 10.0,
+  "loudness": "−15,2 LUFS, pico −1,5 dB (a mixagem final acerta os −14)",
+  "falas": [
+   {
+    "i": 1,
+    "quem": "exibido",
+    "legenda": "Ô, entregador! Isso aqui não é pro teu bolso.",
+    "ini": 0.0,
+    "fim": 2.526
+   },
+   {
+    "i": 2,
+    "quem": "exibido",
+    "legenda": "Pera... esse carro é teu?!",
+    "ini": 5.226,
+    "fim": 7.165
+   },
+   {
+    "i": 3,
+    "quem": "humilde",
+    "legenda": "É. Paguei à vista.",
+    "ini": 7.365,
+    "fim": 8.924
+   }
+  ],
+  "ajustes": [
+   "a fala 1 saiu com 8 s de fala inventada no fim: cortada depois de \"bolso\"",
+   "faixa com exatamente 10 s, para servir de áudio de referência no Wan 2.7"
+  ],
+  "marca_dagua": "Perth (inaudível) em todas as falas",
+  "arquivos": {
+   "narracao": "/tmp/claude-0/-home-user-repositoryteste/03509a63-df58-5237-aac4-1e19e7fca250/scratchpad/entregador_10s/voz/narracao10.wav",
+   "flac": ".edicao/roteiros/entregador_10s-narracao.flac",
+   "tempos": ".edicao/roteiros/entregador_10s-tempos.json",
+   "falas": ".edicao/roteiros/entregador_10s-falas.json"
+  },
+  "atualizado": "2026-12-11T17:06:11"
  }
 }

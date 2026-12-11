@@ -8,16 +8,18 @@
   - **exibido:** a voz padrão do Chatterbox;
   - as falas 2 e 3 já existem (são as falas 9 e 10 do vídeo longo). Só a fala 1 é nova.
 - **Aviso:** com 10 s, o vídeo não passa da regra dos 60 s. Ele serve de teste e de chamada para o vídeo longo.
-- **Arquivos:** o texto falado está em `entregador_10s-texto-voz.txt`.
+- **Arquivos:**
+  - o texto falado está em `entregador_10s-texto-voz.txt`;
+  - a faixa das vozes, com 10 s e pronta para subir no Higgsfield, está em `entregador_10s-narracao.flac`, e os tempos estão em `entregador_10s-tempos.json`.
 
-## Texto e tempos (aproximados até a `/narracao`)
+## Texto e tempos (medidos na faixa das vozes)
 | Tempo | Quem | Legenda |
 |---|---|---|
-| 0,0–2,8 s | Exibido | Ô, entregador! Isso aqui não é pro teu bolso. |
-| 2,8–5,0 s | (sem fala) | Bip-bip: o hipercarro acende atrás deles e as portas sobem. |
-| 5,0–7,0 s | Exibido | Pera... esse carro é teu?! |
-| 7,2–8,8 s | Entregador | É. Paguei à vista. |
-| 8,8–10,0 s | (sem fala) | O exibido fica de boca aberta, e os óculos escorregam. |
+| 0,0–2,5 s | Exibido | Ô, entregador! Isso aqui não é pro teu bolso. |
+| 2,5–5,2 s | (sem fala) | Bip-bip: o hipercarro acende atrás deles e as portas sobem. |
+| 5,2–7,2 s | Exibido | Pera... esse carro é teu?! |
+| 7,4–8,9 s | Entregador | É. Paguei à vista. |
+| 8,9–10,0 s | (sem fala) | O exibido fica de boca aberta, e os óculos escorregam. |
 
 ## Por que funciona
 - **Gancho:** a provocação começa no primeiro segundo.
@@ -51,7 +53,7 @@
 > Same scene, same two characters, same camera, slightly closer. The matte-black hypercar now has its cyan LED headlights and cyan underglow on, and both doors are open upward. The courier stands beside the open door, holding the key fob up, with a relaxed smile. The man in the gold jacket is in the foreground with his sunglasses slid down to the tip of his nose, eyes wide and jaw dropped. 3D animated feature film still, Pixar-like stylized characters, soft global illumination, subsurface scattering skin, cinematic night lighting with pink and cyan neon accents, wet asphalt reflections, palm trees, shallow depth of field, vertical 9:16 composition, no text, no letters, no logos, no watermark.
 
 **Vídeo** (`wan2_7`, 720p, 10 s, 9:16, com o quadro inicial, o quadro final e a faixa das vozes):
-> One continuous shot with a slow push-in, Pixar-like 3D animation, expressive faces, consistent characters. 0-3 s: the man in the gold jacket leans on the red coupe and mocks the courier with a smug grin; he speaks the first line. 3-5 s: the courier calmly raises the black key fob and clicks it; behind them the matte-black hypercar lights up with cyan headlights and underglow and its doors rise upward. 5-7 s: the man in the gold jacket turns, his sunglasses slide down his nose, and he speaks in disbelief. 7-9 s: the courier answers with a calm smile and a small shrug; only the courier speaks here. 9-10 s: the man in the gold jacket freezes with his jaw dropped. No text, no logos.
+> One continuous shot with a slow push-in, Pixar-like 3D animation, expressive faces, consistent characters. 0-2.5 s: the man in the gold jacket leans on the red coupe and mocks the courier with a smug grin; he speaks the first line. 2.5-5.2 s: nobody speaks; the courier calmly raises the black key fob and clicks it; behind them the matte-black hypercar lights up with cyan headlights and underglow and its doors rise upward. 5.2-7.2 s: the man in the gold jacket turns, his sunglasses slide down his nose, and he speaks in disbelief. 7.4-8.9 s: the courier answers with a calm smile and a small shrug; only the courier speaks here. 8.9-10 s: the man in the gold jacket freezes with his jaw dropped. No text, no logos.
 
 ## Custo no Higgsfield (preços conferidos em 11/12/2026)
 | O quê | Modelo | Créditos |

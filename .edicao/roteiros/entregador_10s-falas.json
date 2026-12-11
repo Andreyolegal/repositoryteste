@@ -1,0 +1,39 @@
+{
+ "vozes": {
+  "humilde": {
+   "ref": "<gravação da voz da pessoa, ~10 s, 24 kHz mono: fica fora do repositório>",
+   "exag": 0.5,
+   "cfg": 0.5
+  },
+  "exibido": {
+   "ref": null,
+   "exag": 0.7,
+   "cfg": 0.35
+  }
+ },
+ "gap": 0.15,
+ "falas": [
+  {
+   "i": 1,
+   "quem": "exibido",
+   "legenda": "Ô, entregador! Isso aqui não é pro teu bolso.",
+   "falado": "Ô, entregador! Isso aqui não é pro teu bolso.",
+   "pausa": 2.55
+  },
+  {
+   "i": 2,
+   "quem": "exibido",
+   "legenda": "Pera... esse carro é teu?!",
+   "falado": "Pera... esse carro é teu?!",
+   "pausa": 0.05
+  },
+  {
+   "i": 3,
+   "quem": "humilde",
+   "legenda": "É. Paguei à vista.",
+   "falado": "É. Paguei à vista.",
+   "pausa": 0.926
+  }
+ ],
+ "_nota": "Config do dialogo.py. As falas 2 e 3 são as falas 9 e 10 do humilde_exibido (copiadas como f02 e f03)."
+}
