@@ -1,0 +1,827 @@
+{
+ "projeto": "humilde_exibido",
+ "perfil": "cidade-neon",
+ "criado": "2026-12-11",
+ "origem": {
+  "exemplo": "/root/.claude/uploads/03509a63-df58-5237-aac4-1e19e7fca250/ac9fe768-10e66b67603247d89761ad0f14018a5c.mp4",
+  "tema": "Animação de IA estilo Pixar (@xs.gabriel_ no Instagram): o rapaz humilde mostra a chave de um Bugatti na frente do exibido do BMW",
+  "imagem": "ia"
+ },
+ "etapas": {
+  "engenhariareversa": "concluido",
+  "roteiro": "aguardando_aprovacao",
+  "narracao": "pendente",
+  "imagens": "pendente",
+  "cenas": "pendente",
+  "montar": "pendente",
+  "som": "pendente",
+  "entrega": "pendente"
+ },
+ "pendencias": [],
+ "ficha": {
+  "exemplo": {
+   "arquivo": "/root/.claude/uploads/03509a63-df58-5237-aac4-1e19e7fca250/ac9fe768-10e66b67603247d89761ad0f14018a5c.mp4",
+   "criador": "@xs.gabriel_ (Instagram, pela marca d'água)",
+   "duracao": 26.07,
+   "formato": "720x1280 (9:16, vertical), taxa variável (média 24,9 fps; quadros extraídos a 30 fps), AAC 44,1 kHz estéreo",
+   "audio_ate": 22.06,
+   "idioma": "pt-BR, diálogo dublado"
+  },
+  "tipo": "animação 3D estilo Pixar feita por IA (não é gameplay)",
+  "estrutura": [
+   {
+    "parte": "provocação",
+    "ini": 0.0,
+    "fim": 7.2
+   },
+   {
+    "parte": "pista falsa",
+    "ini": 7.2,
+    "fim": 10.0
+   },
+   {
+    "parte": "revelação",
+    "ini": 10.0,
+    "fim": 14.93
+   },
+   {
+    "parte": "recompensa e frase devolvida",
+    "ini": 14.93,
+    "fim": 21.43
+   },
+   {
+    "parte": "fecho (volante)",
+    "ini": 21.43,
+    "fim": 22.07
+   },
+   {
+    "parte": "assinatura do criador",
+    "ini": 22.07,
+    "fim": 26.07
+   }
+  ],
+  "ritmo": {
+   "tomadas_na_historia": 15,
+   "historia_s": 22.07,
+   "media_tomada_s": 1.47,
+   "falas": 12,
+   "primeira_fala_s": 0.0
+  },
+  "falas": [
+   {
+    "ini": 0.0,
+    "fim": 1.66,
+    "quem": "exibido",
+    "texto": "Gostou? Peguei ontem."
+   },
+   {
+    "ini": 2.1,
+    "fim": 2.84,
+    "quem": "humilde",
+    "texto": "É, tá bonito."
+   },
+   {
+    "ini": 3.1,
+    "fim": 4.06,
+    "quem": "exibido",
+    "texto": "Continua juntando, mano."
+   },
+   {
+    "ini": 4.2,
+    "fim": 4.94,
+    "quem": "exibido",
+    "texto": "Um dia você chega lá."
+   },
+   {
+    "ini": 5.3,
+    "fim": 5.84,
+    "quem": "exibido",
+    "texto": "Quer carona?"
+   },
+   {
+    "ini": 6.06,
+    "fim": 6.98,
+    "quem": "exibido",
+    "texto": "Só não amassa o meu banco."
+   },
+   {
+    "ini": 7.24,
+    "fim": 8.36,
+    "quem": "humilde",
+    "texto": "Não, eu tô estacionado ali."
+   },
+   {
+    "ini": 8.64,
+    "fim": 9.86,
+    "quem": "exibido",
+    "texto": "O quê? Sua bicicleta?"
+   },
+   {
+    "ini": 15.48,
+    "fim": 17.5,
+    "quem": "exibido",
+    "texto": "Pera, essa Bugatti é sua?"
+   },
+   {
+    "ini": 17.98,
+    "fim": 19.0,
+    "quem": "exibido",
+    "texto": "Como você conseguiu isso?"
+   },
+   {
+    "ini": 19.22,
+    "fim": 20.08,
+    "quem": "humilde",
+    "texto": "Continua juntando, mano."
+   },
+   {
+    "ini": 20.32,
+    "fim": 21.02,
+    "quem": "humilde",
+    "texto": "Um dia você chega lá."
+   }
+  ],
+  "som": {
+   "fundo": "trilha ou ambiente constante, baixo (nunca silêncio)",
+   "impactos": [
+    11.5,
+    21.5
+   ],
+   "fim_sem_som": [
+    22.06,
+    26.07
+   ]
+  },
+  "cortes": [
+   {
+    "q": 55,
+    "t": 1.833
+   },
+   {
+    "q": 94,
+    "t": 3.133
+   },
+   {
+    "q": 164,
+    "t": 5.467
+   },
+   {
+    "q": 216,
+    "t": 7.2
+   },
+   {
+    "q": 255,
+    "t": 8.5
+   },
+   {
+    "q": 281,
+    "t": 9.367
+   },
+   {
+    "q": 300,
+    "t": 10.0
+   },
+   {
+    "q": 306,
+    "t": 10.2,
+    "falso": "a mão com a chave entra rápido; a tomada continua"
+   },
+   {
+    "q": 360,
+    "t": 12.0
+   },
+   {
+    "q": 410,
+    "t": 13.667
+   },
+   {
+    "q": 448,
+    "t": 14.933
+   },
+   {
+    "q": 526,
+    "t": 17.533
+   },
+   {
+    "q": 570,
+    "t": 19.0
+   },
+   {
+    "q": 621,
+    "t": 20.7
+   },
+   {
+    "q": 643,
+    "t": 21.433
+   },
+   {
+    "q": 662,
+    "t": 22.067
+   }
+  ],
+  "trechos": [
+   {
+    "id": "t01",
+    "ini": 0.0,
+    "fim": 1.83,
+    "q0": 0,
+    "q1": 54,
+    "mostra": "por cima do ombro do humilde (boné branco), andando até o grupo: o exibido, duas moças e um carro preto de porta aberta, num estacionamento ao pôr do sol",
+    "enquadramento": "plano aberto, por cima do ombro",
+    "falas": [
+     "exibido: Gostou? Peguei ontem."
+    ],
+    "usar": "nao",
+    "motivo": "animação de IA do criador (@xs.gabriel_), com a marca dele em todos os quadros"
+   },
+   {
+    "id": "t02",
+    "ini": 1.83,
+    "fim": 3.13,
+    "q0": 55,
+    "q1": 93,
+    "mostra": "o humilde sorri de olhos fechados",
+    "enquadramento": "close",
+    "falas": [
+     "humilde: É, tá bonito."
+    ],
+    "usar": "nao",
+    "motivo": "animação de IA do criador (@xs.gabriel_), com a marca dele em todos os quadros"
+   },
+   {
+    "id": "t03",
+    "ini": 3.13,
+    "fim": 5.47,
+    "q0": 94,
+    "q1": 163,
+    "mostra": "o exibido entre as moças mostra a chave do carro e ri",
+    "enquadramento": "plano médio",
+    "falas": [
+     "exibido: Continua juntando, mano.",
+     "exibido: Um dia você chega lá."
+    ],
+    "usar": "nao",
+    "motivo": "animação de IA do criador (@xs.gabriel_), com a marca dele em todos os quadros"
+   },
+   {
+    "id": "t04",
+    "ini": 5.47,
+    "fim": 7.2,
+    "q0": 164,
+    "q1": 215,
+    "mostra": "o exibido apoiado na porta do carro",
+    "enquadramento": "plano médio",
+    "falas": [
+     "exibido: Quer carona?",
+     "exibido: Só não amassa o meu banco."
+    ],
+    "usar": "nao",
+    "motivo": "animação de IA do criador (@xs.gabriel_), com a marca dele em todos os quadros"
+   },
+   {
+    "id": "t05",
+    "ini": 7.2,
+    "fim": 8.5,
+    "q0": 216,
+    "q1": 254,
+    "mostra": "o humilde de corpo inteiro aponta para trás com o polegar; o carro azul aparece pequeno ao fundo",
+    "enquadramento": "plano geral",
+    "falas": [
+     "humilde: Não, eu tô estacionado ali."
+    ],
+    "usar": "nao",
+    "motivo": "animação de IA do criador (@xs.gabriel_), com a marca dele em todos os quadros"
+   },
+   {
+    "id": "t06",
+    "ini": 8.5,
+    "fim": 9.37,
+    "q0": 255,
+    "q1": 280,
+    "mostra": "o exibido e as moças rindo",
+    "enquadramento": "plano médio",
+    "falas": [
+     "exibido: O quê? Sua bicicleta?"
+    ],
+    "usar": "nao",
+    "motivo": "animação de IA do criador (@xs.gabriel_), com a marca dele em todos os quadros"
+   },
+   {
+    "id": "t07",
+    "ini": 9.37,
+    "fim": 10.0,
+    "q0": 281,
+    "q1": 299,
+    "mostra": "a mão entrando no bolso",
+    "enquadramento": "detalhe",
+    "falas": [
+     "exibido: O quê? Sua bicicleta?"
+    ],
+    "usar": "nao",
+    "motivo": "animação de IA do criador (@xs.gabriel_), com a marca dele em todos os quadros"
+   },
+   {
+    "id": "t08",
+    "ini": 10.0,
+    "fim": 10.2,
+    "q0": 300,
+    "q1": 305,
+    "mostra": "o carro azul desfocado; a mão com a chave entra rápido em primeiro plano (corte falso: mesma tomada do t09)",
+    "enquadramento": "detalhe",
+    "falas": [],
+    "usar": "nao",
+    "motivo": "animação de IA do criador (@xs.gabriel_), com a marca dele em todos os quadros"
+   },
+   {
+    "id": "t09",
+    "ini": 10.2,
+    "fim": 12.0,
+    "q0": 306,
+    "q1": 359,
+    "mostra": "a chave na mão em primeiro plano; o clique acende os faróis e o foco passa para o carro (11,3 s)",
+    "enquadramento": "detalhe com troca de foco",
+    "falas": [],
+    "usar": "nao",
+    "motivo": "animação de IA do criador (@xs.gabriel_), com a marca dele em todos os quadros"
+   },
+   {
+    "id": "t10",
+    "ini": 12.0,
+    "fim": 13.67,
+    "q0": 360,
+    "q1": 409,
+    "mostra": "o carro azul de frente, visto de baixo, com o humilde passando ao lado",
+    "enquadramento": "plano baixo",
+    "falas": [],
+    "usar": "nao",
+    "motivo": "animação de IA do criador (@xs.gabriel_), com a marca dele em todos os quadros"
+   },
+   {
+    "id": "t11",
+    "ini": 13.67,
+    "fim": 14.93,
+    "q0": 410,
+    "q1": 447,
+    "mostra": "o exibido e as moças de boca aberta",
+    "enquadramento": "plano médio",
+    "falas": [],
+    "usar": "nao",
+    "motivo": "animação de IA do criador (@xs.gabriel_), com a marca dele em todos os quadros"
+   },
+   {
+    "id": "t12",
+    "ini": 14.93,
+    "fim": 17.53,
+    "q0": 448,
+    "q1": 525,
+    "mostra": "a porta sobe e o humilde entra no carro",
+    "enquadramento": "plano médio, de lado",
+    "falas": [
+     "exibido: Pera, essa Bugatti é sua?"
+    ],
+    "usar": "nao",
+    "motivo": "animação de IA do criador (@xs.gabriel_), com a marca dele em todos os quadros"
+   },
+   {
+    "id": "t13",
+    "ini": 17.53,
+    "fim": 19.0,
+    "q0": 526,
+    "q1": 569,
+    "mostra": "o exibido em choque",
+    "enquadramento": "close",
+    "falas": [
+     "exibido: Como você conseguiu isso?"
+    ],
+    "usar": "nao",
+    "motivo": "animação de IA do criador (@xs.gabriel_), com a marca dele em todos os quadros"
+   },
+   {
+    "id": "t14",
+    "ini": 19.0,
+    "fim": 20.7,
+    "q0": 570,
+    "q1": 620,
+    "mostra": "o humilde sentado no carro, de porta aberta",
+    "enquadramento": "plano médio",
+    "falas": [
+     "humilde: Continua juntando, mano.",
+     "humilde: Um dia você chega lá."
+    ],
+    "usar": "nao",
+    "motivo": "animação de IA do criador (@xs.gabriel_), com a marca dele em todos os quadros"
+   },
+   {
+    "id": "t15",
+    "ini": 20.7,
+    "fim": 21.43,
+    "q0": 621,
+    "q1": 642,
+    "mostra": "o grupo em choque",
+    "enquadramento": "plano médio",
+    "falas": [
+     "humilde: Um dia você chega lá."
+    ],
+    "usar": "nao",
+    "motivo": "animação de IA do criador (@xs.gabriel_), com a marca dele em todos os quadros"
+   },
+   {
+    "id": "t16",
+    "ini": 21.43,
+    "fim": 22.03,
+    "q0": 643,
+    "q1": 660,
+    "mostra": "o volante com o logo da marca do carro",
+    "enquadramento": "detalhe",
+    "falas": [],
+    "usar": "nao",
+    "motivo": "animação de IA do criador (@xs.gabriel_), com a marca dele em todos os quadros"
+   },
+   {
+    "id": "t17",
+    "ini": 22.07,
+    "fim": 26.07,
+    "q0": 662,
+    "q1": 781,
+    "mostra": "assinatura do criador: o volante escurecido com o logo do Instagram e o @",
+    "enquadramento": "detalhe",
+    "falas": [],
+    "usar": "nao",
+    "motivo": "animação de IA do criador (@xs.gabriel_), com a marca dele em todos os quadros"
+   }
+  ],
+  "marcas": [
+   {
+    "o_que": "@XS.GABRIEL_ com o ícone do Instagram, pequeno, muda de lugar entre as tomadas",
+    "trechos": 16
+   },
+   {
+    "o_que": "logos de marcas reais: boné e camiseta (Nike), carro do exibido (BMW), carro azul (Bugatti, na grade e no volante)"
+   }
+  ],
+  "personagens": {
+   "humilde": "barba curta, boné branco, camiseta branca, calça preta, tênis branco; calmo",
+   "exibido": "camisa vermelha aberta, corrente, óculos escuros, cabelo crespo alto, cavanhaque; debochado",
+   "mocas": "duas, só reagem (riem e ficam de boca aberta)"
+  },
+  "nao_usar": [
+   "nenhum quadro do exemplo (personagens, cenas e falas são do criador)",
+   "a frase devolvida do criador",
+   "logos de marcas reais na nossa animação"
+  ],
+  "atualizado": "2026-12-11T15:24:50"
+ },
+ "roteiro": {
+  "titulo": "O entregador e o hipercarro",
+  "formato": "animação 3D estilo Pixar por IA, 9:16, diálogo com legenda",
+  "vozes": {
+   "entregador": "voz da pessoa (Chatterbox, referência gravada por ela)",
+   "exibido": "voz padrão do Chatterbox, exagero 0,7"
+  },
+  "frases": [
+   {
+    "i": 1,
+    "quem": "exibido",
+    "legenda": "Ô, entregador! Demorou, hein? Cadê o meu lanche?",
+    "falado": "Ô, entregador! Demorou, hein? Cadê o meu lanche?",
+    "pausa_depois": 0
+   },
+   {
+    "i": 2,
+    "quem": "entregador",
+    "legenda": "Hoje eu não tô entregando, não. Tô de folga.",
+    "falado": "Hoje eu não tô entregando, não. Tô de folga.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 3,
+    "quem": "exibido",
+    "legenda": "Folga? Então pode olhar à vontade. Olhar é de graça.",
+    "falado": "Folga? Então pode olhar à vontade. Olhar é de graça.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 4,
+    "quem": "entregador",
+    "legenda": "Bonito, hein. Parabéns.",
+    "falado": "Bonito, hein. Parabéns.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 5,
+    "quem": "exibido",
+    "legenda": "Valeu. Mas relaxa: isso aqui não é pro teu bolso.",
+    "falado": "Valeu. Mas relaxa: isso aqui não é pro teu bolso.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 6,
+    "quem": "exibido",
+    "legenda": "Aliás, já que tá aí... estaciona pra mim, manobrista.",
+    "falado": "Aliás, já que tá aí... estaciona pra mim, manobrista.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 7,
+    "quem": "entregador",
+    "legenda": "Não dá. Eu vim buscar o meu.",
+    "falado": "Não dá. Eu vim buscar o meu.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 8,
+    "quem": "exibido",
+    "legenda": "O teu? Tá onde, no aplicativo?",
+    "falado": "O teu? Tá onde, no aplicativo?",
+    "pausa_depois": 5.5
+   },
+   {
+    "i": 9,
+    "quem": "exibido",
+    "legenda": "Pera... esse carro é teu?!",
+    "falado": "Pera... esse carro é teu?!",
+    "pausa_depois": 0
+   },
+   {
+    "i": 10,
+    "quem": "entregador",
+    "legenda": "É. Paguei à vista.",
+    "falado": "É. Paguei à vista.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 11,
+    "quem": "exibido",
+    "legenda": "Mas como? Tu é entregador!",
+    "falado": "Mas como? Tu é entregador!",
+    "pausa_depois": 0.4
+   },
+   {
+    "i": 12,
+    "quem": "entregador",
+    "legenda": "Cinco anos pedalando. Chuva, sol, madrugada.",
+    "falado": "Cinco anos pedalando. Chuva, sol, madrugada.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 13,
+    "quem": "entregador",
+    "legenda": "A cada entrega, eu guardava um pouco.",
+    "falado": "A cada entrega, eu guardava um pouco.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 14,
+    "quem": "entregador",
+    "legenda": "Estudei de noite, aprendi a investir...",
+    "falado": "Estudei de noite, aprendi a investir...",
+    "pausa_depois": 0
+   },
+   {
+    "i": 15,
+    "quem": "entregador",
+    "legenda": "e abri a minha própria hamburgueria.",
+    "falado": "e abri a minha própria hamburgueria.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 16,
+    "quem": "entregador",
+    "legenda": "Hoje são 12 lojas.",
+    "falado": "Hoje são doze lojas.",
+    "pausa_depois": 0.4
+   },
+   {
+    "i": 17,
+    "quem": "entregador",
+    "legenda": "Inclusive essa aqui.",
+    "falado": "Inclusive essa aqui.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 18,
+    "quem": "exibido",
+    "legenda": "Então... o meu lanche...",
+    "falado": "Então... o meu lanche...",
+    "pausa_depois": 0
+   },
+   {
+    "i": 19,
+    "quem": "entregador",
+    "legenda": "Já tá saindo. Por conta da casa.",
+    "falado": "Já tá saindo. Por conta da casa.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 20,
+    "quem": "entregador",
+    "legenda": "E relaxa: isso aqui não é pro teu bolso.",
+    "falado": "E relaxa: isso aqui não é pro teu bolso.",
+    "pausa_depois": 2.0
+   },
+   {
+    "i": 21,
+    "quem": "exibido",
+    "legenda": "Ô, ô! Peraí, moço! Eu devolvo amanhã, juro!",
+    "falado": "Ô, ô! Peraí, moço! Eu devolvo amanhã, juro!",
+    "pausa_depois": 0.6
+   },
+   {
+    "i": 22,
+    "quem": "entregador",
+    "legenda": "Comenta PARTE 2, que eu conto o que aconteceu com ele.",
+    "falado": "Comenta parte dois, que eu conto o que aconteceu com ele.",
+    "pausa_depois": 0
+   }
+  ],
+  "pausas_sem_fala": [
+   {
+    "depois_de": 8,
+    "s": 5.5,
+    "o_que": "revelação do hipercarro"
+   },
+   {
+    "depois_de": 20,
+    "s": 2.0,
+    "o_que": "o hipercarro vai embora"
+   }
+  ],
+  "plano_cenas": [
+   {
+    "tomada": "P01",
+    "frases": [
+     1
+    ],
+    "labial": false
+   },
+   {
+    "tomada": "P02",
+    "frases": [
+     2
+    ],
+    "labial": true
+   },
+   {
+    "tomada": "P03",
+    "frases": [
+     3
+    ],
+    "labial": true
+   },
+   {
+    "tomada": "P04",
+    "frases": [
+     4
+    ],
+    "labial": true
+   },
+   {
+    "tomada": "P05",
+    "frases": [
+     5
+    ],
+    "labial": true
+   },
+   {
+    "tomada": "P06",
+    "frases": [
+     6
+    ],
+    "labial": false
+   },
+   {
+    "tomada": "P07",
+    "frases": [
+     7
+    ],
+    "labial": true
+   },
+   {
+    "tomada": "P08",
+    "frases": [
+     8
+    ],
+    "labial": true
+   },
+   {
+    "tomada": "P09",
+    "frases": [],
+    "labial": false
+   },
+   {
+    "tomada": "P10",
+    "frases": [],
+    "labial": false
+   },
+   {
+    "tomada": "P11",
+    "frases": [],
+    "labial": false
+   },
+   {
+    "tomada": "P12",
+    "frases": [],
+    "labial": false
+   },
+   {
+    "tomada": "P13",
+    "frases": [
+     9
+    ],
+    "labial": true
+   },
+   {
+    "tomada": "P14",
+    "frases": [
+     10
+    ],
+    "labial": true
+   },
+   {
+    "tomada": "P15",
+    "frases": [
+     11
+    ],
+    "labial": true
+   },
+   {
+    "tomada": "F01",
+    "frases": [
+     12
+    ],
+    "labial": false
+   },
+   {
+    "tomada": "F02",
+    "frases": [
+     13
+    ],
+    "labial": false
+   },
+   {
+    "tomada": "F03",
+    "frases": [
+     14
+    ],
+    "labial": false
+   },
+   {
+    "tomada": "F04",
+    "frases": [
+     15
+    ],
+    "labial": false
+   },
+   {
+    "tomada": "F05",
+    "frases": [
+     16
+    ],
+    "labial": false
+   },
+   {
+    "tomada": "P16",
+    "frases": [
+     17
+    ],
+    "labial": true
+   },
+   {
+    "tomada": "P17",
+    "frases": [
+     18
+    ],
+    "labial": true
+   },
+   {
+    "tomada": "P18",
+    "frases": [
+     19,
+     20
+    ],
+    "labial": true
+   },
+   {
+    "tomada": "P19",
+    "frases": [],
+    "labial": false
+   },
+   {
+    "tomada": "P20",
+    "frases": [
+     21
+    ],
+    "labial": false
+   },
+   {
+    "tomada": "P21",
+    "frases": [
+     22
+    ],
+    "labial": false
+   }
+  ],
+  "fatos": "ficção, sem marca, preço ou pessoa real",
+  "atualizado": "2026-12-11T15:29:56"
+ }
+}
