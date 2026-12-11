@@ -1,0 +1,85 @@
+{
+ "projeto": "entregador_10s",
+ "perfil": "cidade-neon",
+ "criado": "2026-12-11",
+ "origem": {
+  "exemplo": "/root/.claude/uploads/03509a63-df58-5237-aac4-1e19e7fca250/ac9fe768-10e66b67603247d89761ad0f14018a5c.mp4",
+  "tema": "Versão de 10 s do humilde_exibido (o entregador e o hipercarro), animação estilo Pixar no Higgsfield, gastando no máximo 35 créditos",
+  "imagem": "ia"
+ },
+ "etapas": {
+  "engenhariareversa": "nao_precisa",
+  "roteiro": "aguardando_aprovacao",
+  "narracao": "pendente",
+  "imagens": "pendente",
+  "cenas": "pendente",
+  "montar": "pendente",
+  "som": "pendente",
+  "entrega": "pendente"
+ },
+ "pendencias": [],
+ "roteiro": {
+  "titulo": "O entregador e o hipercarro (10 s)",
+  "formato": "animação 3D estilo Pixar por IA, 9:16, 10 s, um plano só, diálogo com legenda",
+  "vozes": {
+   "entregador": "voz da pessoa (Chatterbox)",
+   "exibido": "voz padrão do Chatterbox, exagero 0,7"
+  },
+  "frases": [
+   {
+    "i": 1,
+    "quem": "exibido",
+    "legenda": "Ô, entregador! Isso aqui não é pro teu bolso.",
+    "falado": "Ô, entregador! Isso aqui não é pro teu bolso.",
+    "pausa_depois": 2.2
+   },
+   {
+    "i": 2,
+    "quem": "exibido",
+    "legenda": "Pera... esse carro é teu?!",
+    "falado": "Pera... esse carro é teu?!",
+    "pausa_depois": 0.2,
+    "reusa": "humilde_exibido, fala 9"
+   },
+   {
+    "i": 3,
+    "quem": "entregador",
+    "legenda": "É. Paguei à vista.",
+    "falado": "É. Paguei à vista.",
+    "pausa_depois": 1.2,
+    "reusa": "humilde_exibido, fala 10"
+   }
+  ],
+  "pausas_sem_fala": [
+   {
+    "depois_de": 1,
+    "s": 2.2,
+    "o_que": "o hipercarro acende e as portas sobem"
+   },
+   {
+    "depois_de": 3,
+    "s": 1.2,
+    "o_que": "o exibido fica de boca aberta"
+   }
+  ],
+  "plano_cenas": [
+   {
+    "tomada": "P01",
+    "frases": [
+     1,
+     2,
+     3
+    ],
+    "labial": true,
+    "modelo": "wan2_7, 720p, 10 s: quadro inicial, quadro final e a faixa das vozes"
+   }
+  ],
+  "orcamento": {
+   "limite": 35,
+   "primeira_tentativa": 19,
+   "maximo": 34
+  },
+  "fatos": [],
+  "atualizado": "2026-12-11T16:56:58"
+ }
+}
