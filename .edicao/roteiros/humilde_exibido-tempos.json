@@ -1,0 +1,1189 @@
+{
+ "frases": [
+  {
+   "i": 1,
+   "quem": "exibido",
+   "legenda": "Ô, entregador! Demorou, hein? Cadê o meu lanche?",
+   "ini": 0.0,
+   "fim": 2.767
+  },
+  {
+   "i": 2,
+   "quem": "humilde",
+   "legenda": "Hoje eu não tô entregando, não. Tô de folga.",
+   "ini": 2.917,
+   "fim": 5.995
+  },
+  {
+   "i": 3,
+   "quem": "exibido",
+   "legenda": "Folga? Então pode olhar à vontade. Olhar é de graça.",
+   "ini": 6.145,
+   "fim": 10.113
+  },
+  {
+   "i": 4,
+   "quem": "humilde",
+   "legenda": "Bonito, hein. Parabéns.",
+   "ini": 10.263,
+   "fim": 12.889
+  },
+  {
+   "i": 5,
+   "quem": "exibido",
+   "legenda": "Valeu. Mas relaxa: isso aqui não é pro teu bolso.",
+   "ini": 13.039,
+   "fim": 16.313
+  },
+  {
+   "i": 6,
+   "quem": "exibido",
+   "legenda": "Aliás, já que tá aí... estaciona pra mim, manobrista.",
+   "ini": 16.463,
+   "fim": 20.434
+  },
+  {
+   "i": 7,
+   "quem": "humilde",
+   "legenda": "Não dá. Eu vim buscar o meu.",
+   "ini": 20.584,
+   "fim": 22.703
+  },
+  {
+   "i": 8,
+   "quem": "exibido",
+   "legenda": "O teu? Tá onde, no aplicativo?",
+   "ini": 22.853,
+   "fim": 25.63
+  },
+  {
+   "i": 9,
+   "quem": "exibido",
+   "legenda": "Pera... esse carro é teu?!",
+   "ini": 31.28,
+   "fim": 33.219
+  },
+  {
+   "i": 10,
+   "quem": "humilde",
+   "legenda": "É. Paguei à vista.",
+   "ini": 33.369,
+   "fim": 34.929
+  },
+  {
+   "i": 11,
+   "quem": "exibido",
+   "legenda": "Mas como? Tu é entregador!",
+   "ini": 35.079,
+   "fim": 37.06
+  },
+  {
+   "i": 12,
+   "quem": "humilde",
+   "legenda": "Cinco anos pedalando. Chuva, sol, madrugada.",
+   "ini": 37.61,
+   "fim": 40.641
+  },
+  {
+   "i": 13,
+   "quem": "humilde",
+   "legenda": "A cada entrega, eu guardava um pouco.",
+   "ini": 40.791,
+   "fim": 43.183
+  },
+  {
+   "i": 14,
+   "quem": "humilde",
+   "legenda": "Estudei de noite, aprendi a investir...",
+   "ini": 43.333,
+   "fim": 46.389
+  },
+  {
+   "i": 15,
+   "quem": "humilde",
+   "legenda": "e abri a minha própria hamburgueria.",
+   "ini": 46.539,
+   "fim": 49.312
+  },
+  {
+   "i": 16,
+   "quem": "humilde",
+   "legenda": "Hoje são 12 lojas.",
+   "ini": 49.462,
+   "fim": 51.114
+  },
+  {
+   "i": 17,
+   "quem": "humilde",
+   "legenda": "Inclusive essa aqui.",
+   "ini": 51.664,
+   "fim": 53.517
+  },
+  {
+   "i": 18,
+   "quem": "exibido",
+   "legenda": "Então... o meu lanche...",
+   "ini": 53.667,
+   "fim": 55.601
+  },
+  {
+   "i": 19,
+   "quem": "humilde",
+   "legenda": "Já tá saindo. Por conta da casa.",
+   "ini": 55.751,
+   "fim": 57.998
+  },
+  {
+   "i": 20,
+   "quem": "humilde",
+   "legenda": "E relaxa: isso aqui não é pro teu bolso.",
+   "ini": 58.148,
+   "fim": 60.718
+  },
+  {
+   "i": 21,
+   "quem": "exibido",
+   "legenda": "Ô, ô! Peraí, moço! Eu devolvo amanhã, juro!",
+   "ini": 62.868,
+   "fim": 66.756
+  },
+  {
+   "i": 22,
+   "quem": "humilde",
+   "legenda": "Comenta PARTE 2, que eu conto o que aconteceu com ele.",
+   "ini": 67.506,
+   "fim": 71.435
+  }
+ ],
+ "palavras": [
+  {
+   "w": "Ô,",
+   "ini": 0.0,
+   "fim": 0.278,
+   "i": 1,
+   "quem": "exibido"
+  },
+  {
+   "w": "entregador!",
+   "ini": 0.278,
+   "fim": 0.907,
+   "i": 1,
+   "quem": "exibido"
+  },
+  {
+   "w": "Demorou,",
+   "ini": 1.259,
+   "fim": 1.611,
+   "i": 1,
+   "quem": "exibido"
+  },
+  {
+   "w": "hein?",
+   "ini": 1.741,
+   "fim": 1.761,
+   "i": 1,
+   "quem": "exibido"
+  },
+  {
+   "w": "Cadê",
+   "ini": 1.907,
+   "fim": 2.111,
+   "i": 1,
+   "quem": "exibido"
+  },
+  {
+   "w": "o",
+   "ini": 2.111,
+   "fim": 2.131,
+   "i": 1,
+   "quem": "exibido"
+  },
+  {
+   "w": "meu",
+   "ini": 2.13,
+   "fim": 2.222,
+   "i": 1,
+   "quem": "exibido"
+  },
+  {
+   "w": "lanche?",
+   "ini": 2.222,
+   "fim": 2.593,
+   "i": 1,
+   "quem": "exibido"
+  },
+  {
+   "w": "Hoje",
+   "ini": 2.917,
+   "fim": 3.232,
+   "i": 2,
+   "quem": "humilde"
+  },
+  {
+   "w": "eu",
+   "ini": 3.232,
+   "fim": 3.398,
+   "i": 2,
+   "quem": "humilde"
+  },
+  {
+   "w": "não",
+   "ini": 3.398,
+   "fim": 3.528,
+   "i": 2,
+   "quem": "humilde"
+  },
+  {
+   "w": "tô",
+   "ini": 3.528,
+   "fim": 3.732,
+   "i": 2,
+   "quem": "humilde"
+  },
+  {
+   "w": "entregando,",
+   "ini": 3.732,
+   "fim": 4.398,
+   "i": 2,
+   "quem": "humilde"
+  },
+  {
+   "w": "não.",
+   "ini": 4.398,
+   "fim": 4.621,
+   "i": 2,
+   "quem": "humilde"
+  },
+  {
+   "w": "Tô",
+   "ini": 5.028,
+   "fim": 5.232,
+   "i": 2,
+   "quem": "humilde"
+  },
+  {
+   "w": "de",
+   "ini": 5.232,
+   "fim": 5.361,
+   "i": 2,
+   "quem": "humilde"
+  },
+  {
+   "w": "folga.",
+   "ini": 5.361,
+   "fim": 5.843,
+   "i": 2,
+   "quem": "humilde"
+  },
+  {
+   "w": "Folga?",
+   "ini": 6.145,
+   "fim": 6.627,
+   "i": 3,
+   "quem": "exibido"
+  },
+  {
+   "w": "Então",
+   "ini": 6.979,
+   "fim": 7.331,
+   "i": 3,
+   "quem": "exibido"
+  },
+  {
+   "w": "pode",
+   "ini": 7.331,
+   "fim": 7.627,
+   "i": 3,
+   "quem": "exibido"
+  },
+  {
+   "w": "olhar",
+   "ini": 7.627,
+   "fim": 7.868,
+   "i": 3,
+   "quem": "exibido"
+  },
+  {
+   "w": "à",
+   "ini": 7.868,
+   "fim": 8.016,
+   "i": 3,
+   "quem": "exibido"
+  },
+  {
+   "w": "vontade.",
+   "ini": 8.016,
+   "fim": 8.368,
+   "i": 3,
+   "quem": "exibido"
+  },
+  {
+   "w": "Olhar",
+   "ini": 8.905,
+   "fim": 9.145,
+   "i": 3,
+   "quem": "exibido"
+  },
+  {
+   "w": "é",
+   "ini": 9.145,
+   "fim": 9.331,
+   "i": 3,
+   "quem": "exibido"
+  },
+  {
+   "w": "de",
+   "ini": 9.331,
+   "fim": 9.46,
+   "i": 3,
+   "quem": "exibido"
+  },
+  {
+   "w": "graça.",
+   "ini": 9.46,
+   "fim": 9.979,
+   "i": 3,
+   "quem": "exibido"
+  },
+  {
+   "w": "Bonito,",
+   "ini": 10.263,
+   "fim": 10.893,
+   "i": 4,
+   "quem": "humilde"
+  },
+  {
+   "w": "hein.",
+   "ini": 10.893,
+   "fim": 11.412,
+   "i": 4,
+   "quem": "humilde"
+  },
+  {
+   "w": "Parabéns.",
+   "ini": 11.412,
+   "fim": 12.819,
+   "i": 4,
+   "quem": "humilde"
+  },
+  {
+   "w": "Valeu.",
+   "ini": 13.039,
+   "fim": 13.484,
+   "i": 5,
+   "quem": "exibido"
+  },
+  {
+   "w": "Mas",
+   "ini": 13.873,
+   "fim": 14.039,
+   "i": 5,
+   "quem": "exibido"
+  },
+  {
+   "w": "relaxa:",
+   "ini": 14.039,
+   "fim": 14.65,
+   "i": 5,
+   "quem": "exibido"
+  },
+  {
+   "w": "isso",
+   "ini": 14.78,
+   "fim": 14.965,
+   "i": 5,
+   "quem": "exibido"
+  },
+  {
+   "w": "aqui",
+   "ini": 14.965,
+   "fim": 15.206,
+   "i": 5,
+   "quem": "exibido"
+  },
+  {
+   "w": "não",
+   "ini": 15.206,
+   "fim": 15.502,
+   "i": 5,
+   "quem": "exibido"
+  },
+  {
+   "w": "é",
+   "ini": 15.502,
+   "fim": 15.632,
+   "i": 5,
+   "quem": "exibido"
+  },
+  {
+   "w": "pro",
+   "ini": 15.632,
+   "fim": 15.761,
+   "i": 5,
+   "quem": "exibido"
+  },
+  {
+   "w": "teu",
+   "ini": 15.761,
+   "fim": 15.854,
+   "i": 5,
+   "quem": "exibido"
+  },
+  {
+   "w": "bolso.",
+   "ini": 15.854,
+   "fim": 16.224,
+   "i": 5,
+   "quem": "exibido"
+  },
+  {
+   "w": "Aliás,",
+   "ini": 16.463,
+   "fim": 17.13,
+   "i": 6,
+   "quem": "exibido"
+  },
+  {
+   "w": "já",
+   "ini": 17.333,
+   "fim": 17.556,
+   "i": 6,
+   "quem": "exibido"
+  },
+  {
+   "w": "que",
+   "ini": 17.556,
+   "fim": 17.685,
+   "i": 6,
+   "quem": "exibido"
+  },
+  {
+   "w": "tá",
+   "ini": 17.685,
+   "fim": 17.889,
+   "i": 6,
+   "quem": "exibido"
+  },
+  {
+   "w": "aí...",
+   "ini": 17.889,
+   "fim": 18.148,
+   "i": 6,
+   "quem": "exibido"
+  },
+  {
+   "w": "estaciona",
+   "ini": 18.574,
+   "fim": 19.074,
+   "i": 6,
+   "quem": "exibido"
+  },
+  {
+   "w": "pra",
+   "ini": 19.074,
+   "fim": 19.204,
+   "i": 6,
+   "quem": "exibido"
+  },
+  {
+   "w": "mim,",
+   "ini": 19.204,
+   "fim": 19.426,
+   "i": 6,
+   "quem": "exibido"
+  },
+  {
+   "w": "manobrista.",
+   "ini": 19.63,
+   "fim": 20.259,
+   "i": 6,
+   "quem": "exibido"
+  },
+  {
+   "w": "Não",
+   "ini": 20.584,
+   "fim": 20.824,
+   "i": 7,
+   "quem": "humilde"
+  },
+  {
+   "w": "dá.",
+   "ini": 20.824,
+   "fim": 21.084,
+   "i": 7,
+   "quem": "humilde"
+  },
+  {
+   "w": "Eu",
+   "ini": 21.491,
+   "fim": 21.713,
+   "i": 7,
+   "quem": "humilde"
+  },
+  {
+   "w": "vim",
+   "ini": 21.713,
+   "fim": 21.899,
+   "i": 7,
+   "quem": "humilde"
+  },
+  {
+   "w": "buscar",
+   "ini": 21.899,
+   "fim": 22.158,
+   "i": 7,
+   "quem": "humilde"
+  },
+  {
+   "w": "o",
+   "ini": 22.158,
+   "fim": 22.362,
+   "i": 7,
+   "quem": "humilde"
+  },
+  {
+   "w": "meu.",
+   "ini": 22.362,
+   "fim": 22.51,
+   "i": 7,
+   "quem": "humilde"
+  },
+  {
+   "w": "O",
+   "ini": 22.853,
+   "fim": 23.001,
+   "i": 8,
+   "quem": "exibido"
+  },
+  {
+   "w": "teu?",
+   "ini": 23.001,
+   "fim": 23.26,
+   "i": 8,
+   "quem": "exibido"
+  },
+  {
+   "w": "Tá",
+   "ini": 23.26,
+   "fim": 23.927,
+   "i": 8,
+   "quem": "exibido"
+  },
+  {
+   "w": "onde,",
+   "ini": 23.927,
+   "fim": 24.279,
+   "i": 8,
+   "quem": "exibido"
+  },
+  {
+   "w": "no",
+   "ini": 24.279,
+   "fim": 24.575,
+   "i": 8,
+   "quem": "exibido"
+  },
+  {
+   "w": "aplicativo?",
+   "ini": 24.575,
+   "fim": 25.26,
+   "i": 8,
+   "quem": "exibido"
+  },
+  {
+   "w": "Pera...",
+   "ini": 31.28,
+   "fim": 31.688,
+   "i": 9,
+   "quem": "exibido"
+  },
+  {
+   "w": "esse",
+   "ini": 31.891,
+   "fim": 32.021,
+   "i": 9,
+   "quem": "exibido"
+  },
+  {
+   "w": "carro",
+   "ini": 32.021,
+   "fim": 32.41,
+   "i": 9,
+   "quem": "exibido"
+  },
+  {
+   "w": "é",
+   "ini": 32.41,
+   "fim": 32.577,
+   "i": 9,
+   "quem": "exibido"
+  },
+  {
+   "w": "teu?!",
+   "ini": 32.577,
+   "fim": 32.78,
+   "i": 9,
+   "quem": "exibido"
+  },
+  {
+   "w": "É.",
+   "ini": 33.369,
+   "fim": 33.573,
+   "i": 10,
+   "quem": "humilde"
+  },
+  {
+   "w": "Paguei",
+   "ini": 33.906,
+   "fim": 34.295,
+   "i": 10,
+   "quem": "humilde"
+  },
+  {
+   "w": "à",
+   "ini": 34.295,
+   "fim": 34.351,
+   "i": 10,
+   "quem": "humilde"
+  },
+  {
+   "w": "vista.",
+   "ini": 34.351,
+   "fim": 34.684,
+   "i": 10,
+   "quem": "humilde"
+  },
+  {
+   "w": "Mas",
+   "ini": 35.079,
+   "fim": 35.301,
+   "i": 11,
+   "quem": "exibido"
+  },
+  {
+   "w": "como?",
+   "ini": 35.301,
+   "fim": 35.671,
+   "i": 11,
+   "quem": "exibido"
+  },
+  {
+   "w": "Tu",
+   "ini": 36.005,
+   "fim": 36.153,
+   "i": 11,
+   "quem": "exibido"
+  },
+  {
+   "w": "é",
+   "ini": 36.153,
+   "fim": 36.264,
+   "i": 11,
+   "quem": "exibido"
+  },
+  {
+   "w": "entregador!",
+   "ini": 36.264,
+   "fim": 36.782,
+   "i": 11,
+   "quem": "exibido"
+  },
+  {
+   "w": "Cinco",
+   "ini": 37.61,
+   "fim": 37.925,
+   "i": 12,
+   "quem": "humilde"
+  },
+  {
+   "w": "anos",
+   "ini": 37.925,
+   "fim": 38.165,
+   "i": 12,
+   "quem": "humilde"
+  },
+  {
+   "w": "pedalando.",
+   "ini": 38.165,
+   "fim": 38.758,
+   "i": 12,
+   "quem": "humilde"
+  },
+  {
+   "w": "Chuva,",
+   "ini": 38.98,
+   "fim": 39.351,
+   "i": 12,
+   "quem": "humilde"
+  },
+  {
+   "w": "sol,",
+   "ini": 39.462,
+   "fim": 39.702,
+   "i": 12,
+   "quem": "humilde"
+  },
+  {
+   "w": "madrugada.",
+   "ini": 39.962,
+   "fim": 40.48,
+   "i": 12,
+   "quem": "humilde"
+  },
+  {
+   "w": "A",
+   "ini": 40.791,
+   "fim": 40.939,
+   "i": 13,
+   "quem": "humilde"
+  },
+  {
+   "w": "cada",
+   "ini": 40.939,
+   "fim": 41.198,
+   "i": 13,
+   "quem": "humilde"
+  },
+  {
+   "w": "entrega,",
+   "ini": 41.198,
+   "fim": 41.958,
+   "i": 13,
+   "quem": "humilde"
+  },
+  {
+   "w": "eu",
+   "ini": 41.958,
+   "fim": 42.106,
+   "i": 13,
+   "quem": "humilde"
+  },
+  {
+   "w": "guardava",
+   "ini": 42.106,
+   "fim": 42.606,
+   "i": 13,
+   "quem": "humilde"
+  },
+  {
+   "w": "um",
+   "ini": 42.606,
+   "fim": 42.698,
+   "i": 13,
+   "quem": "humilde"
+  },
+  {
+   "w": "pouco.",
+   "ini": 42.698,
+   "fim": 42.958,
+   "i": 13,
+   "quem": "humilde"
+  },
+  {
+   "w": "Estudei",
+   "ini": 43.333,
+   "fim": 43.852,
+   "i": 14,
+   "quem": "humilde"
+  },
+  {
+   "w": "de",
+   "ini": 43.852,
+   "fim": 43.889,
+   "i": 14,
+   "quem": "humilde"
+  },
+  {
+   "w": "noite,",
+   "ini": 43.889,
+   "fim": 44.296,
+   "i": 14,
+   "quem": "humilde"
+  },
+  {
+   "w": "aprendi",
+   "ini": 44.852,
+   "fim": 45.574,
+   "i": 14,
+   "quem": "humilde"
+  },
+  {
+   "w": "a",
+   "ini": 45.574,
+   "fim": 45.667,
+   "i": 14,
+   "quem": "humilde"
+  },
+  {
+   "w": "investir...",
+   "ini": 45.667,
+   "fim": 46.056,
+   "i": 14,
+   "quem": "humilde"
+  },
+  {
+   "w": "e",
+   "ini": 46.539,
+   "fim": 46.687,
+   "i": 15,
+   "quem": "humilde"
+  },
+  {
+   "w": "abri",
+   "ini": 46.687,
+   "fim": 47.02,
+   "i": 15,
+   "quem": "humilde"
+  },
+  {
+   "w": "a",
+   "ini": 47.02,
+   "fim": 47.409,
+   "i": 15,
+   "quem": "humilde"
+  },
+  {
+   "w": "minha",
+   "ini": 47.409,
+   "fim": 47.52,
+   "i": 15,
+   "quem": "humilde"
+  },
+  {
+   "w": "própria",
+   "ini": 47.52,
+   "fim": 47.927,
+   "i": 15,
+   "quem": "humilde"
+  },
+  {
+   "w": "hamburgueria.",
+   "ini": 47.927,
+   "fim": 49.039,
+   "i": 15,
+   "quem": "humilde"
+  },
+  {
+   "w": "Hoje",
+   "ini": 49.462,
+   "fim": 49.74,
+   "i": 16,
+   "quem": "humilde"
+  },
+  {
+   "w": "são",
+   "ini": 49.74,
+   "fim": 49.981,
+   "i": 16,
+   "quem": "humilde"
+  },
+  {
+   "w": "12",
+   "ini": 49.981,
+   "fim": 50.24,
+   "i": 16,
+   "quem": "humilde"
+  },
+  {
+   "w": "lojas.",
+   "ini": 50.24,
+   "fim": 50.74,
+   "i": 16,
+   "quem": "humilde"
+  },
+  {
+   "w": "Inclusive",
+   "ini": 51.664,
+   "fim": 52.404,
+   "i": 17,
+   "quem": "humilde"
+  },
+  {
+   "w": "essa",
+   "ini": 52.404,
+   "fim": 52.886,
+   "i": 17,
+   "quem": "humilde"
+  },
+  {
+   "w": "aqui.",
+   "ini": 52.886,
+   "fim": 53.33,
+   "i": 17,
+   "quem": "humilde"
+  },
+  {
+   "w": "Então...",
+   "ini": 53.667,
+   "fim": 54.056,
+   "i": 18,
+   "quem": "exibido"
+  },
+  {
+   "w": "o",
+   "ini": 54.333,
+   "fim": 54.482,
+   "i": 18,
+   "quem": "exibido"
+  },
+  {
+   "w": "meu",
+   "ini": 54.482,
+   "fim": 54.574,
+   "i": 18,
+   "quem": "exibido"
+  },
+  {
+   "w": "lanche...",
+   "ini": 54.574,
+   "fim": 55.37,
+   "i": 18,
+   "quem": "exibido"
+  },
+  {
+   "w": "Já",
+   "ini": 55.751,
+   "fim": 55.899,
+   "i": 19,
+   "quem": "humilde"
+  },
+  {
+   "w": "tá",
+   "ini": 55.899,
+   "fim": 56.047,
+   "i": 19,
+   "quem": "humilde"
+  },
+  {
+   "w": "saindo.",
+   "ini": 56.047,
+   "fim": 56.529,
+   "i": 19,
+   "quem": "humilde"
+  },
+  {
+   "w": "Por",
+   "ini": 56.529,
+   "fim": 56.973,
+   "i": 19,
+   "quem": "humilde"
+  },
+  {
+   "w": "conta",
+   "ini": 56.973,
+   "fim": 57.214,
+   "i": 19,
+   "quem": "humilde"
+  },
+  {
+   "w": "da",
+   "ini": 57.214,
+   "fim": 57.381,
+   "i": 19,
+   "quem": "humilde"
+  },
+  {
+   "w": "casa.",
+   "ini": 57.381,
+   "fim": 57.658,
+   "i": 19,
+   "quem": "humilde"
+  },
+  {
+   "w": "E",
+   "ini": 58.148,
+   "fim": 58.278,
+   "i": 20,
+   "quem": "humilde"
+  },
+  {
+   "w": "relaxa:",
+   "ini": 58.278,
+   "fim": 58.944,
+   "i": 20,
+   "quem": "humilde"
+  },
+  {
+   "w": "isso",
+   "ini": 59.055,
+   "fim": 59.315,
+   "i": 20,
+   "quem": "humilde"
+  },
+  {
+   "w": "aqui",
+   "ini": 59.315,
+   "fim": 59.574,
+   "i": 20,
+   "quem": "humilde"
+  },
+  {
+   "w": "não",
+   "ini": 59.574,
+   "fim": 59.759,
+   "i": 20,
+   "quem": "humilde"
+  },
+  {
+   "w": "é",
+   "ini": 59.759,
+   "fim": 59.926,
+   "i": 20,
+   "quem": "humilde"
+  },
+  {
+   "w": "pro",
+   "ini": 59.926,
+   "fim": 60.074,
+   "i": 20,
+   "quem": "humilde"
+  },
+  {
+   "w": "teu",
+   "ini": 60.074,
+   "fim": 60.167,
+   "i": 20,
+   "quem": "humilde"
+  },
+  {
+   "w": "bolso.",
+   "ini": 60.167,
+   "fim": 60.555,
+   "i": 20,
+   "quem": "humilde"
+  },
+  {
+   "w": "Ô,",
+   "ini": 62.868,
+   "fim": 63.128,
+   "i": 21,
+   "quem": "exibido"
+  },
+  {
+   "w": "ô!",
+   "ini": 63.276,
+   "fim": 63.405,
+   "i": 21,
+   "quem": "exibido"
+  },
+  {
+   "w": "Peraí,",
+   "ini": 63.609,
+   "fim": 63.998,
+   "i": 21,
+   "quem": "exibido"
+  },
+  {
+   "w": "moço!",
+   "ini": 64.165,
+   "fim": 64.609,
+   "i": 21,
+   "quem": "exibido"
+  },
+  {
+   "w": "Eu",
+   "ini": 65.054,
+   "fim": 65.146,
+   "i": 21,
+   "quem": "exibido"
+  },
+  {
+   "w": "devolvo",
+   "ini": 65.146,
+   "fim": 65.554,
+   "i": 21,
+   "quem": "exibido"
+  },
+  {
+   "w": "amanhã,",
+   "ini": 65.554,
+   "fim": 65.998,
+   "i": 21,
+   "quem": "exibido"
+  },
+  {
+   "w": "juro!",
+   "ini": 66.257,
+   "fim": 66.572,
+   "i": 21,
+   "quem": "exibido"
+  },
+  {
+   "w": "Comenta",
+   "ini": 67.506,
+   "fim": 67.932,
+   "i": 22,
+   "quem": "humilde"
+  },
+  {
+   "w": "PARTE",
+   "ini": 67.932,
+   "fim": 68.246,
+   "i": 22,
+   "quem": "humilde"
+  },
+  {
+   "w": "2,",
+   "ini": 68.246,
+   "fim": 68.654,
+   "i": 22,
+   "quem": "humilde"
+  },
+  {
+   "w": "que",
+   "ini": 69.08,
+   "fim": 69.357,
+   "i": 22,
+   "quem": "humilde"
+  },
+  {
+   "w": "eu",
+   "ini": 69.357,
+   "fim": 69.45,
+   "i": 22,
+   "quem": "humilde"
+  },
+  {
+   "w": "conto",
+   "ini": 69.45,
+   "fim": 70.006,
+   "i": 22,
+   "quem": "humilde"
+  },
+  {
+   "w": "o",
+   "ini": 70.006,
+   "fim": 70.135,
+   "i": 22,
+   "quem": "humilde"
+  },
+  {
+   "w": "que",
+   "ini": 70.135,
+   "fim": 70.209,
+   "i": 22,
+   "quem": "humilde"
+  },
+  {
+   "w": "aconteceu",
+   "ini": 70.209,
+   "fim": 70.765,
+   "i": 22,
+   "quem": "humilde"
+  },
+  {
+   "w": "com",
+   "ini": 70.765,
+   "fim": 70.987,
+   "i": 22,
+   "quem": "humilde"
+  },
+  {
+   "w": "ele.",
+   "ini": 70.987,
+   "fim": 71.265,
+   "i": 22,
+   "quem": "humilde"
+  }
+ ]
+}

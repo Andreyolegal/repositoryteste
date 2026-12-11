@@ -1,0 +1,165 @@
+{
+ "vozes": {
+  "humilde": {
+   "ref": "<gravação da voz da pessoa, ~10 s, 24 kHz mono: fica fora do repositório>",
+   "exag": 0.5,
+   "cfg": 0.5
+  },
+  "exibido": {
+   "ref": null,
+   "exag": 0.7,
+   "cfg": 0.35
+  }
+ },
+ "gap": 0.15,
+ "falas": [
+  {
+   "i": 1,
+   "quem": "exibido",
+   "legenda": "Ô, entregador! Demorou, hein? Cadê o meu lanche?",
+   "falado": "Ô, entregador! Demorou, hein? Cadê o meu lanche?"
+  },
+  {
+   "i": 2,
+   "quem": "humilde",
+   "legenda": "Hoje eu não tô entregando, não. Tô de folga.",
+   "falado": "Hoje eu não tô entregando, não. Tô de folga."
+  },
+  {
+   "i": 3,
+   "quem": "exibido",
+   "legenda": "Folga? Então pode olhar à vontade. Olhar é de graça.",
+   "falado": "Folga? Então pode olhar à vontade. Olhar é de graça."
+  },
+  {
+   "i": 4,
+   "quem": "humilde",
+   "legenda": "Bonito, hein. Parabéns.",
+   "falado": "Bonito, hein. Parabéns."
+  },
+  {
+   "i": 5,
+   "quem": "exibido",
+   "legenda": "Valeu. Mas relaxa: isso aqui não é pro teu bolso.",
+   "falado": "Valeu. Mas relaxa: isso aqui não é pro teu bolso."
+  },
+  {
+   "i": 6,
+   "quem": "exibido",
+   "legenda": "Aliás, já que tá aí... estaciona pra mim, manobrista.",
+   "falado": "Aliás, já que tá aí... estaciona pra mim, manobrista."
+  },
+  {
+   "i": 7,
+   "quem": "humilde",
+   "legenda": "Não dá. Eu vim buscar o meu.",
+   "falado": "Não dá. Eu vim buscar o meu."
+  },
+  {
+   "i": 8,
+   "quem": "exibido",
+   "legenda": "O teu? Tá onde, no aplicativo?",
+   "falado": "O teu? Tá onde, no aplicativo?",
+   "pausa": 5.5
+  },
+  {
+   "i": 9,
+   "quem": "exibido",
+   "legenda": "Pera... esse carro é teu?!",
+   "falado": "Pera... esse carro é teu?!"
+  },
+  {
+   "i": 10,
+   "quem": "humilde",
+   "legenda": "É. Paguei à vista.",
+   "falado": "É. Paguei à vista."
+  },
+  {
+   "i": 11,
+   "quem": "exibido",
+   "legenda": "Mas como? Tu é entregador!",
+   "falado": "Mas como? Tu é entregador!",
+   "pausa": 0.4
+  },
+  {
+   "i": 12,
+   "quem": "humilde",
+   "legenda": "Cinco anos pedalando. Chuva, sol, madrugada.",
+   "falado": "Cinco anos pedalando. Chuva, sol, madrugada.",
+   "exag": 0.55,
+   "cfg": 0.45
+  },
+  {
+   "i": 13,
+   "quem": "humilde",
+   "legenda": "A cada entrega, eu guardava um pouco.",
+   "falado": "A cada entrega, eu guardava um pouco.",
+   "exag": 0.55,
+   "cfg": 0.45
+  },
+  {
+   "i": 14,
+   "quem": "humilde",
+   "legenda": "Estudei de noite, aprendi a investir...",
+   "falado": "Estudei de noite, aprendi a investir...",
+   "exag": 0.55,
+   "cfg": 0.45
+  },
+  {
+   "i": 15,
+   "quem": "humilde",
+   "legenda": "e abri a minha própria hamburgueria.",
+   "falado": "e abri a minha própria hamburgueria.",
+   "exag": 0.55,
+   "cfg": 0.45
+  },
+  {
+   "i": 16,
+   "quem": "humilde",
+   "legenda": "Hoje são 12 lojas.",
+   "falado": "Hoje são doze lojas.",
+   "exag": 0.55,
+   "cfg": 0.45,
+   "pausa": 0.4
+  },
+  {
+   "i": 17,
+   "quem": "humilde",
+   "legenda": "Inclusive essa aqui.",
+   "falado": "Inclusive essa aqui."
+  },
+  {
+   "i": 18,
+   "quem": "exibido",
+   "legenda": "Então... o meu lanche...",
+   "falado": "Então... o meu lanche..."
+  },
+  {
+   "i": 19,
+   "quem": "humilde",
+   "legenda": "Já tá saindo. Por conta da casa.",
+   "falado": "Já tá saindo. Por conta da casa."
+  },
+  {
+   "i": 20,
+   "quem": "humilde",
+   "legenda": "E relaxa: isso aqui não é pro teu bolso.",
+   "falado": "E relaxa: isso aqui não é pro teu bolso.",
+   "pausa": 2.0
+  },
+  {
+   "i": 21,
+   "quem": "exibido",
+   "legenda": "Ô, ô! Peraí, moço! Eu devolvo amanhã, juro!",
+   "falado": "Ô, ô! Peraí, moço! Eu devolvo amanhã, juro!",
+   "pausa": 0.6
+  },
+  {
+   "i": 22,
+   "quem": "humilde",
+   "legenda": "Comenta PARTE 2, que eu conto o que aconteceu com ele.",
+   "falado": "Comenta parte dois, que eu conto o que aconteceu com ele."
+  }
+ ],
+ "_nota": "Config do dialogo.py. Para gerar de novo uma fala, troque o ref pelo caminho da gravação da pessoa e use --so N."
+}

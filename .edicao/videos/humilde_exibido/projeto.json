@@ -10,7 +10,7 @@
  "etapas": {
   "engenhariareversa": "concluido",
   "roteiro": "aguardando_aprovacao",
-  "narracao": "pendente",
+  "narracao": "aguardando_aprovacao",
   "imagens": "pendente",
   "cenas": "pendente",
   "montar": "pendente",
@@ -823,5 +823,183 @@
   ],
   "fatos": "ficção, sem marca, preço ou pessoa real",
   "atualizado": "2026-12-11T15:29:56"
+ },
+ "narracao": {
+  "voz": {
+   "humilde": "Chatterbox Multilingual (pt), cópia da voz da pessoa (gravação dela, autorizada, fora do repositório); exag 0,5 e cfg 0,5 (0,55/0,45 nas falas 12 a 16)",
+   "exibido": "Chatterbox Multilingual (pt), voz padrão do modelo; exag 0,7 e cfg 0,35"
+  },
+  "velocidade": 1.08,
+  "duracao": 71.44,
+  "loudness": "−14,6 LUFS, pico −1,5 dB (a mixagem final acerta os −14)",
+  "falas": [
+   {
+    "i": 1,
+    "quem": "exibido",
+    "legenda": "Ô, entregador! Demorou, hein? Cadê o meu lanche?",
+    "ini": 0.0,
+    "fim": 2.767
+   },
+   {
+    "i": 2,
+    "quem": "humilde",
+    "legenda": "Hoje eu não tô entregando, não. Tô de folga.",
+    "ini": 2.917,
+    "fim": 5.995
+   },
+   {
+    "i": 3,
+    "quem": "exibido",
+    "legenda": "Folga? Então pode olhar à vontade. Olhar é de graça.",
+    "ini": 6.145,
+    "fim": 10.113
+   },
+   {
+    "i": 4,
+    "quem": "humilde",
+    "legenda": "Bonito, hein. Parabéns.",
+    "ini": 10.263,
+    "fim": 12.889
+   },
+   {
+    "i": 5,
+    "quem": "exibido",
+    "legenda": "Valeu. Mas relaxa: isso aqui não é pro teu bolso.",
+    "ini": 13.039,
+    "fim": 16.313
+   },
+   {
+    "i": 6,
+    "quem": "exibido",
+    "legenda": "Aliás, já que tá aí... estaciona pra mim, manobrista.",
+    "ini": 16.463,
+    "fim": 20.434
+   },
+   {
+    "i": 7,
+    "quem": "humilde",
+    "legenda": "Não dá. Eu vim buscar o meu.",
+    "ini": 20.584,
+    "fim": 22.703
+   },
+   {
+    "i": 8,
+    "quem": "exibido",
+    "legenda": "O teu? Tá onde, no aplicativo?",
+    "ini": 22.853,
+    "fim": 25.63
+   },
+   {
+    "i": 9,
+    "quem": "exibido",
+    "legenda": "Pera... esse carro é teu?!",
+    "ini": 31.28,
+    "fim": 33.219
+   },
+   {
+    "i": 10,
+    "quem": "humilde",
+    "legenda": "É. Paguei à vista.",
+    "ini": 33.369,
+    "fim": 34.929
+   },
+   {
+    "i": 11,
+    "quem": "exibido",
+    "legenda": "Mas como? Tu é entregador!",
+    "ini": 35.079,
+    "fim": 37.06
+   },
+   {
+    "i": 12,
+    "quem": "humilde",
+    "legenda": "Cinco anos pedalando. Chuva, sol, madrugada.",
+    "ini": 37.61,
+    "fim": 40.641
+   },
+   {
+    "i": 13,
+    "quem": "humilde",
+    "legenda": "A cada entrega, eu guardava um pouco.",
+    "ini": 40.791,
+    "fim": 43.183
+   },
+   {
+    "i": 14,
+    "quem": "humilde",
+    "legenda": "Estudei de noite, aprendi a investir...",
+    "ini": 43.333,
+    "fim": 46.389
+   },
+   {
+    "i": 15,
+    "quem": "humilde",
+    "legenda": "e abri a minha própria hamburgueria.",
+    "ini": 46.539,
+    "fim": 49.312
+   },
+   {
+    "i": 16,
+    "quem": "humilde",
+    "legenda": "Hoje são 12 lojas.",
+    "ini": 49.462,
+    "fim": 51.114
+   },
+   {
+    "i": 17,
+    "quem": "humilde",
+    "legenda": "Inclusive essa aqui.",
+    "ini": 51.664,
+    "fim": 53.517
+   },
+   {
+    "i": 18,
+    "quem": "exibido",
+    "legenda": "Então... o meu lanche...",
+    "ini": 53.667,
+    "fim": 55.601
+   },
+   {
+    "i": 19,
+    "quem": "humilde",
+    "legenda": "Já tá saindo. Por conta da casa.",
+    "ini": 55.751,
+    "fim": 57.998
+   },
+   {
+    "i": 20,
+    "quem": "humilde",
+    "legenda": "E relaxa: isso aqui não é pro teu bolso.",
+    "ini": 58.148,
+    "fim": 60.718
+   },
+   {
+    "i": 21,
+    "quem": "exibido",
+    "legenda": "Ô, ô! Peraí, moço! Eu devolvo amanhã, juro!",
+    "ini": 62.868,
+    "fim": 66.756
+   },
+   {
+    "i": 22,
+    "quem": "humilde",
+    "legenda": "Comenta PARTE 2, que eu conto o que aconteceu com ele.",
+    "ini": 67.506,
+    "fim": 71.435
+   }
+  ],
+  "ajustes": [
+   "sobra de som cortada no fim de 8 falas (a maior: 2,3 s na fala 7)",
+   "volume das duas vozes nivelado fala por fala",
+   "o Whisper escreve \"Pera\" como \"Espera\": conferido no espectro (sem o som de s), a voz diz \"Pera\""
+  ],
+  "marca_dagua": "Perth (inaudível, marca o áudio como gerado por IA) em todas as falas",
+  "arquivos": {
+   "narracao": "/tmp/claude-0/-home-user-repositoryteste/03509a63-df58-5237-aac4-1e19e7fca250/scratchpad/humilde_exibido/voz/narracao.wav",
+   "flac": ".edicao/roteiros/humilde_exibido-narracao.flac",
+   "tempos": ".edicao/roteiros/humilde_exibido-tempos.json",
+   "falas": ".edicao/roteiros/humilde_exibido-falas.json"
+  },
+  "atualizado": "2026-12-11T15:47:12"
  }
 }
