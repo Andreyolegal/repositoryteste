@@ -1,0 +1,270 @@
+{
+ "projeto": "manobrista",
+ "perfil": "cidade-neon",
+ "criado": "2026-12-12",
+ "origem": {
+  "exemplo": "upload 12/12/2026: animação estilo Pixar (@HelloTinyOllie, Instagram), 31 s",
+  "tema": "Superação: jovem trocado pela namorada volta rico de Lamborghini, e o namorado dela é o manobrista",
+  "imagem": "ia"
+ },
+ "etapas": {
+  "engenhariareversa": "aguardando_aprovacao",
+  "roteiro": "pendente",
+  "narracao": "pendente",
+  "imagens": "pendente",
+  "cenas": "pendente",
+  "montar": "pendente",
+  "som": "pendente",
+  "entrega": "pendente"
+ },
+ "pendencias": [],
+ "ficha": {
+  "exemplo": {
+   "arquivo": "/root/.claude/uploads/03509a63-df58-5237-aac4-1e19e7fca250/1326ea25-32eb30ac439f4b4b9c2e0f502eade3b7.mp4",
+   "criador": "@HelloTinyOllie (Instagram)",
+   "duracao": 31.07,
+   "formato": "720x1280, 24 fps variável, AAC estéreo",
+   "idioma": "pt-BR dublado",
+   "lufs": -13.4
+  },
+  "tipo": "animação 3D estilo Pixar por IA (não é gameplay; nada é aproveitado)",
+  "estrutura": [
+   {
+    "parte": "começo",
+    "ini": 0.0,
+    "fim": 5.5
+   },
+   {
+    "parte": "meio (bronca ao telefone)",
+    "ini": 6.7,
+    "fim": 18.6
+   },
+   {
+    "parte": "pausa",
+    "ini": 18.6,
+    "fim": 20.2
+   },
+   {
+    "parte": "reação da mãe",
+    "ini": 20.2,
+    "fim": 24.8
+   },
+   {
+    "parte": "virada",
+    "ini": 22.7,
+    "fim": 26.2
+   },
+   {
+    "parte": "fim satisfeito + cartão",
+    "ini": 24.8,
+    "fim": 31.07
+   }
+  ],
+  "cortes_s": [
+   2.867,
+   4.367,
+   5.467,
+   6.7,
+   11.467,
+   13.167,
+   13.867,
+   14.867,
+   16.267,
+   16.667,
+   17.2,
+   17.433,
+   18.267,
+   18.6,
+   20.167,
+   24.833,
+   27.067
+  ],
+  "trechos": [
+   {
+    "id": "t01",
+    "ini": 0.0,
+    "fim": 2.867,
+    "mostra": "bebê na cadeirinha, celular tocando, mãe de costas",
+    "usar": "nao (referência de estilo)"
+   },
+   {
+    "id": "t02",
+    "ini": 2.867,
+    "fim": 4.367,
+    "mostra": "mãe lavando louça (costas)",
+    "usar": "nao (referência de estilo)"
+   },
+   {
+    "id": "t03",
+    "ini": 4.367,
+    "fim": 5.467,
+    "mostra": "bebê sorrindo com o celular",
+    "usar": "nao (referência de estilo)"
+   },
+   {
+    "id": "t04",
+    "ini": 5.467,
+    "fim": 6.7,
+    "mostra": "mãe lavando louça",
+    "usar": "nao (referência de estilo)"
+   },
+   {
+    "id": "t05",
+    "ini": 6.7,
+    "fim": 11.367,
+    "mostra": "bebê bravo segurando o celular",
+    "usar": "nao (referência de estilo)"
+   },
+   {
+    "id": "t06",
+    "ini": 11.467,
+    "fim": 13.1,
+    "mostra": "bebê bravo ao telefone",
+    "usar": "nao (referência de estilo)"
+   },
+   {
+    "id": "t07",
+    "ini": 13.167,
+    "fim": 13.833,
+    "mostra": "bebê aponta o dedo",
+    "usar": "nao (referência de estilo)"
+   },
+   {
+    "id": "t08",
+    "ini": 13.867,
+    "fim": 14.867,
+    "mostra": "bebê grita",
+    "usar": "nao (referência de estilo)"
+   },
+   {
+    "id": "t09",
+    "ini": 14.867,
+    "fim": 16.2,
+    "mostra": "bebê olhando de lado",
+    "usar": "nao (referência de estilo)"
+   },
+   {
+    "id": "t10",
+    "ini": 16.267,
+    "fim": 16.667,
+    "mostra": "bebê grita e aponta",
+    "usar": "nao (referência de estilo)"
+   },
+   {
+    "id": "t11",
+    "ini": 16.667,
+    "fim": 17.133,
+    "mostra": "bebê grita e aponta",
+    "usar": "nao (referência de estilo)"
+   },
+   {
+    "id": "t12",
+    "ini": 17.2,
+    "fim": 17.433,
+    "mostra": "bebê faz bico",
+    "usar": "nao (referência de estilo)"
+   },
+   {
+    "id": "t13",
+    "ini": 17.433,
+    "fim": 18.033,
+    "mostra": "bebê grita",
+    "usar": "nao (referência de estilo)"
+   },
+   {
+    "id": "t14",
+    "ini": 18.267,
+    "fim": 18.533,
+    "mostra": "bebê olha para cima, braços cruzados",
+    "usar": "nao (referência de estilo)"
+   },
+   {
+    "id": "t15",
+    "ini": 18.6,
+    "fim": 20.167,
+    "mostra": "bebê de braços cruzados, revira os olhos",
+    "usar": "nao (referência de estilo)"
+   },
+   {
+    "id": "t16",
+    "ini": 20.167,
+    "fim": 24.833,
+    "mostra": "mãe se vira, chocada",
+    "usar": "nao (referência de estilo)"
+   },
+   {
+    "id": "t17",
+    "ini": 24.833,
+    "fim": 27.033,
+    "mostra": "bebê sorri de olhos fechados",
+    "usar": "nao (referência de estilo)"
+   },
+   {
+    "id": "t18",
+    "ini": 27.067,
+    "fim": 31.067,
+    "mostra": "escurece com o cartão do Instagram",
+    "usar": "nao (referência de estilo)"
+   }
+  ],
+  "falas": [
+   {
+    "ini": 1.24,
+    "fim": 2.88,
+    "texto": "Mãe, seu marido está te chamando."
+   },
+   {
+    "ini": 3.28,
+    "fim": 4.2,
+    "texto": "Me responda, bebê."
+   },
+   {
+    "ini": 4.52,
+    "fim": 5.14,
+    "texto": "O que eu digo?"
+   },
+   {
+    "ini": 5.52,
+    "fim": 6.52,
+    "texto": "Dê o que eu sempre digo."
+   },
+   {
+    "ini": 11.08,
+    "fim": 12.26,
+    "texto": "Onde você está agora?"
+   },
+   {
+    "ini": 12.84,
+    "fim": 14.34,
+    "texto": "Vá para casa imediatamente!"
+   },
+   {
+    "ini": 14.64,
+    "fim": 15.68,
+    "texto": "Você tem 10 minutos!"
+   },
+   {
+    "ini": 16.06,
+    "fim": 17.56,
+    "texto": "10 minutos! Você me ouvirá?"
+   },
+   {
+    "ini": 22.66,
+    "fim": 24.32,
+    "texto": "Isso não é o que eu digo?"
+   },
+   {
+    "ini": 25.42,
+    "fim": 26.22,
+    "texto": "Sim, é."
+   }
+  ],
+  "estilo": "Pixar 3D, luz dourada de janela, fundo desfocado, closes com expressões exageradas, câmera parada, 1,7 s por plano",
+  "decisoes_pendentes": [
+   "duração: ~30 s (igual ao exemplo) ou >60 s (padrão do canal)",
+   "geração: Higgsfield (saldo 0,25) ou Colab grátis"
+  ],
+  "ficha_md": ".edicao/videos/manobrista/ficha.md",
+  "atualizado": "2026-12-12T14:12:59"
+ }
+}
