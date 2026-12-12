@@ -8,8 +8,8 @@
   "imagem": "ia"
  },
  "etapas": {
-  "engenhariareversa": "aguardando_aprovacao",
-  "roteiro": "pendente",
+  "engenhariareversa": "concluido",
+  "roteiro": "aguardando_aprovacao",
   "narracao": "pendente",
   "imagens": "pendente",
   "cenas": "pendente",
@@ -17,7 +17,14 @@
   "som": "pendente",
   "entrega": "pendente"
  },
- "pendencias": [],
+ "pendencias": [
+  {
+   "id": "p01",
+   "etapa": "imagens",
+   "texto": "Receber a imagem do avatar da pessoa (não está no Higgsfield conectado nem em marca/)",
+   "criada": "2026-12-12T14:43:38"
+  }
+ ],
  "ficha": {
   "exemplo": {
    "arquivo": "/root/.claude/uploads/03509a63-df58-5237-aac4-1e19e7fca250/1326ea25-32eb30ac439f4b4b9c2e0f502eade3b7.mp4",
@@ -266,5 +273,204 @@
   ],
   "ficha_md": ".edicao/videos/manobrista/ficha.md",
   "atualizado": "2026-12-12T14:12:59"
+ },
+ "roteiro": {
+  "titulo": "A moeda do busão",
+  "formato": "animação 3D estilo Pixar por IA, 9:16, diálogo com legenda; protagonista = avatar da pessoa",
+  "vozes": {
+   "colfter": "a definir na /narracao (sugestão: cópia da voz da pessoa, Chatterbox)",
+   "bia": "voz feminina (a definir)",
+   "thiago": "voz debochada (a definir)"
+  },
+  "frases": [
+   {
+    "i": 1,
+    "quem": "bia",
+    "legenda": "Desculpa, Colfter... mas eu vou ficar com o Thiago.",
+    "falado": "Desculpa, Cólfter... mas eu vou ficar com o Thiago.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 2,
+    "quem": "colfter",
+    "legenda": "O Thiago? Mas por quê?",
+    "falado": "O Thiago? Mas por quê?",
+    "pausa_depois": 0
+   },
+   {
+    "i": 3,
+    "quem": "bia",
+    "legenda": "Ele tem carro. E você anda de ônibus.",
+    "falado": "Ele tem carro. E você anda de ônibus.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 4,
+    "quem": "thiago",
+    "legenda": "Bora, gata! Deixa o pobre aí no ponto.",
+    "falado": "Bora, gata! Deixa o pobre aí no ponto.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 5,
+    "quem": "thiago",
+    "legenda": "Toma. Pro busão.",
+    "falado": "Toma. Pro busão.",
+    "pausa_depois": 2.0
+   },
+   {
+    "i": 6,
+    "quem": "colfter",
+    "legenda": "Naquele dia, eu guardei essa moeda.",
+    "falado": "Naquele dia, eu guardei essa moeda.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 7,
+    "quem": "colfter",
+    "legenda": "Trabalhei de dia. Estudei de madrugada.",
+    "falado": "Trabalhei de dia. Estudei de madrugada.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 8,
+    "quem": "colfter",
+    "legenda": "Vendi brigadeiro, consertei celular, aprendi a programar.",
+    "falado": "Vendi brigadeiro, consertei celular, aprendi a programar.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 9,
+    "quem": "colfter",
+    "legenda": "Caí, levantei... e abri a minha própria empresa.",
+    "falado": "Caí, levantei... e abri a minha própria empresa.",
+    "pausa_depois": 4.5
+   },
+   {
+    "i": 10,
+    "quem": "bia",
+    "legenda": "Meu Deus... uma Lamborghini!",
+    "falado": "Meu Deus... uma Lamborguíni!",
+    "pausa_depois": 2.0
+   },
+   {
+    "i": 11,
+    "quem": "bia",
+    "legenda": "Colfter?! É você?",
+    "falado": "Cólfter?! É você?",
+    "pausa_depois": 0
+   },
+   {
+    "i": 12,
+    "quem": "colfter",
+    "legenda": "Oi, Bia. Quanto tempo.",
+    "falado": "Oi, Bia. Quanto tempo.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 13,
+    "quem": "bia",
+    "legenda": "Nossa, você tá diferente... A gente podia conversar, né?",
+    "falado": "Nossa, você tá diferente... A gente podia conversar, né?",
+    "pausa_depois": 0
+   },
+   {
+    "i": 14,
+    "quem": "colfter",
+    "legenda": "Agora não dá. Tô esperando o manobrista.",
+    "falado": "Agora não dá. Tô esperando o manobrista.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 15,
+    "quem": "thiago",
+    "legenda": "Boa noite, senhor! Posso estacionar pro senhor?",
+    "falado": "Boa noite, senhor! Posso estacionar pro senhor?",
+    "pausa_depois": 2.0
+   },
+   {
+    "i": 16,
+    "quem": "bia",
+    "legenda": "Thiago?! Você é manobrista?",
+    "falado": "Thiago?! Você é manobrista?",
+    "pausa_depois": 0
+   },
+   {
+    "i": 17,
+    "quem": "bia",
+    "legenda": "E aquele carro amarelo?",
+    "falado": "E aquele carro amarelo?",
+    "pausa_depois": 0
+   },
+   {
+    "i": 18,
+    "quem": "thiago",
+    "legenda": "Era... de um cliente.",
+    "falado": "Era... de um cliente.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 19,
+    "quem": "colfter",
+    "legenda": "Toma. Pro busão.",
+    "falado": "Toma. Pro busão.",
+    "pausa_depois": 0
+   },
+   {
+    "i": 20,
+    "quem": "colfter",
+    "legenda": "E cuidado com o carro, que esse aqui é meu.",
+    "falado": "E cuidado com o carro, que esse aqui é meu.",
+    "pausa_depois": 2.0
+   },
+   {
+    "i": 21,
+    "quem": "colfter",
+    "legenda": "Comenta MOEDA se você já foi trocado... e segue pra mais histórias.",
+    "falado": "Comenta moeda se você já foi trocado... e segue pra mais histórias.",
+    "pausa_depois": 0
+   }
+  ],
+  "palavras": 131,
+  "duracao_estimada_s": 68.6,
+  "versao_curta": {
+   "frases": [
+    1,
+    3,
+    4,
+    5,
+    10,
+    11,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20
+   ],
+   "tomadas": [
+    "A01",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "CARD",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B08",
+    "B09",
+    "B11",
+    "B12",
+    "B13",
+    "B14"
+   ]
+  },
+  "tomadas": 30,
+  "pendente": "imagem do avatar da pessoa (não está no Higgsfield conectado nem em marca/)",
+  "md": ".edicao/roteiros/manobrista.md",
+  "atualizado": "2026-12-12T14:43:38"
  }
 }
