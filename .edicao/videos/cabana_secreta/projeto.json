@@ -1,0 +1,1248 @@
+{
+ "projeto": "cabana_secreta",
+ "perfil": "cidade-neon",
+ "criado": "2026-12-12",
+ "origem": {
+  "exemplo": "pesquisa (sem vídeo de exemplo); gameplay: https://www.tiktok.com/@mislead/video/7712732130987560205",
+  "tema": "Cabana secreta do lago Tallaloko: 2 e-mails, 4 monumentos, código 7304, faca Tallaloko e ~67 mil em joias",
+  "imagem": "exemplo"
+ },
+ "etapas": {
+  "engenhariareversa": "aguardando_aprovacao",
+  "roteiro": "pendente",
+  "narracao": "pendente",
+  "imagens": "nao_precisa",
+  "cenas": "pendente",
+  "montar": "pendente",
+  "som": "pendente",
+  "entrega": "pendente"
+ },
+ "pendencias": [],
+ "ficha": {
+  "tipo": "pesquisa (sem vídeo de exemplo); gameplay de um guia do TikTok",
+  "tema": "Cabana secreta do lago Tallaloko: estações da BURG (cofre 80085), e-mail da Poppers, código 7304, faca Tallaloko e ~67 mil em joias",
+  "fontes_gameplay": {
+   "a": {
+    "link": "https://www.tiktok.com/@mislead/video/7712732130987560205",
+    "criador": "@mislead (Misleading)",
+    "data": "2026-11-27",
+    "duracao": 173.08,
+    "formato": "720x1280, 30 fps, AAC",
+    "idioma": "en, narrado",
+    "textos": "legenda queimada palavra por palavra em y≈1010–1070; logo do GTA VI em 0–5,5 s; selo \"Misleading · Following\" de ~80 a 85,7 s; composições com fundo borrado (gameplay na faixa y≈360–770)"
+   },
+   "b": {
+    "link": "https://www.tiktok.com/@jjax_yt/video/7709978126754876705",
+    "criador": "@jjax_yt",
+    "data": "2026-11-19",
+    "duracao": 61.53,
+    "formato": "576x1024",
+    "idioma": "de",
+    "textos": "tela dividida: rosto do criador em cima (não usar) e mergulho embaixo, com a legenda dele no topo da faixa e legendas do jogo embaixo; usar só o meio da faixa de baixo (y≈0,50–0,90)"
+   }
+  },
+  "cortes_a_s": [
+   0.1,
+   5.533,
+   11.9,
+   17.1,
+   19.9,
+   22.733,
+   25.2,
+   26.533,
+   34.833,
+   36.633,
+   38.0,
+   39.7,
+   43.3,
+   43.733,
+   47.367,
+   49.233,
+   55.067,
+   58.733,
+   60.6,
+   63.267,
+   63.567,
+   65.967,
+   70.7,
+   71.6,
+   73.933,
+   77.933,
+   82.567,
+   83.933,
+   85.733,
+   88.733,
+   91.667,
+   95.433,
+   96.567,
+   96.9,
+   98.5,
+   99.067,
+   100.233,
+   100.733,
+   109.567,
+   110.667,
+   112.167,
+   113.067,
+   118.0,
+   125.5,
+   129.267,
+   130.533,
+   133.8,
+   135.2,
+   141.0,
+   142.367,
+   143.767,
+   145.933,
+   150.833,
+   157.2,
+   162.033,
+   163.2,
+   166.667,
+   168.433,
+   169.067
+  ],
+  "trechos_a": [
+   {
+    "id": "t01",
+    "ini": 0.0,
+    "fim": 0.033,
+    "mostra": "quadro solto",
+    "usar": "nao",
+    "area_y": null,
+    "nitidez": 26.6,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t02",
+    "ini": 0.1,
+    "fim": 5.5,
+    "mostra": "cabana escura com o logo do GTA VI do criador por cima",
+    "usar": "nao",
+    "area_y": null,
+    "nitidez": 52.3,
+    "borrados": [],
+    "escuros": [
+     [
+      3,
+      58
+     ],
+     [
+      80,
+      164
+     ]
+    ]
+   },
+   {
+    "id": "t03",
+    "ini": 5.533,
+    "fim": 11.9,
+    "mostra": "roda de armas com a Tallaloko Knife (fundo e caixas borrados pelo criador)",
+    "usar": "recortar",
+    "area_y": [
+     380,
+     760
+    ],
+    "nitidez": 27.9,
+    "borrados": [],
+    "escuros": [
+     [
+      166,
+      356
+     ]
+    ]
+   },
+   {
+    "id": "t04",
+    "ini": 11.9,
+    "fim": 17.1,
+    "mostra": "Jason no barco do Kenton, mar",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 84.3,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t05",
+    "ini": 17.1,
+    "fim": 19.9,
+    "mostra": "pegando o equipamento de mergulho no barco",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 75.0,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t06",
+    "ini": 19.9,
+    "fim": 22.733,
+    "mostra": "mapa: a estação amarela no mar",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 224.8,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t07",
+    "ini": 22.733,
+    "fim": 25.0,
+    "mostra": "barco parado no mar",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 83.1,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t08",
+    "ini": 25.2,
+    "fim": 26.533,
+    "mostra": "com o cilindro de mergulho, pronto para pular",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 61.4,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t09",
+    "ini": 26.533,
+    "fim": 34.833,
+    "mostra": "mergulho até a estação da BURG",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 34.5,
+    "borrados": [
+     [
+      796,
+      797
+     ],
+     [
+      843,
+      846
+     ],
+     [
+      956,
+      959
+     ],
+     [
+      1003,
+      1006
+     ],
+     [
+      1035,
+      1035
+     ],
+     [
+      1037,
+      1044
+     ]
+    ],
+    "escuros": []
+   },
+   {
+    "id": "t10",
+    "ini": 34.833,
+    "fim": 36.633,
+    "mostra": "estação da BURG Industries vista de baixo, a escotilha",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 29.4,
+    "borrados": [
+     [
+      1045,
+      1048
+     ]
+    ],
+    "escuros": []
+   },
+   {
+    "id": "t11",
+    "ini": 36.633,
+    "fim": 37.867,
+    "mostra": "dentro da estação (escuro)",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 26.6,
+    "borrados": [],
+    "escuros": [
+     [
+      1100,
+      1135
+     ]
+    ]
+   },
+   {
+    "id": "t12",
+    "ini": 38.0,
+    "fim": 39.7,
+    "mostra": "o computador da estação",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 63.1,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t13",
+    "ini": 39.7,
+    "fim": 43.3,
+    "mostra": "chat da \"Facility\" com \"New safe code 80085\"",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 38.7,
+    "borrados": [
+     [
+      1255,
+      1261
+     ]
+    ],
+    "escuros": []
+   },
+   {
+    "id": "t14",
+    "ini": 43.3,
+    "fim": 43.733,
+    "mostra": "porta da estação (curto)",
+    "usar": "nao",
+    "area_y": null,
+    "nitidez": 33.5,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t15",
+    "ini": 43.733,
+    "fim": 47.367,
+    "mostra": "missão \"Locate underwater meteorite\"",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 454.5,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t16",
+    "ini": 47.367,
+    "fim": 49.233,
+    "mostra": "missão \"Locate underwater meteorite\"",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 515.6,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t17",
+    "ini": 49.233,
+    "fim": 55.067,
+    "mostra": "mapa: 2ª estação, perto da Mile Zero Air Station",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 253.1,
+    "borrados": [],
+    "escuros": [
+     [
+      1479,
+      1481
+     ]
+    ]
+   },
+   {
+    "id": "t18",
+    "ini": 55.067,
+    "fim": 58.467,
+    "mostra": "mapa ampliado da 2ª estação",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 262.7,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t19",
+    "ini": 58.733,
+    "fim": 60.6,
+    "mostra": "computador da 2ª estação",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 50.4,
+    "borrados": [
+     [
+      1771,
+      1775
+     ]
+    ],
+    "escuros": [
+     [
+      1769,
+      1769
+     ]
+    ]
+   },
+   {
+    "id": "t20",
+    "ini": 60.6,
+    "fim": 63.267,
+    "mostra": "e-mails: \"Any update on the extraction?\"",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 27.3,
+    "borrados": [
+     [
+      1896,
+      1897
+     ]
+    ],
+    "escuros": []
+   },
+   {
+    "id": "t21",
+    "ini": 63.267,
+    "fim": 63.5,
+    "mostra": "quadro solto",
+    "usar": "nao",
+    "area_y": null,
+    "nitidez": 8.0,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t22",
+    "ini": 63.567,
+    "fim": 65.9,
+    "mostra": "o cofre",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 37.9,
+    "borrados": [],
+    "escuros": [
+     [
+      1907,
+      1911
+     ],
+     [
+      1915,
+      1939
+     ]
+    ]
+   },
+   {
+    "id": "t23",
+    "ini": 65.967,
+    "fim": 70.7,
+    "mostra": "digitando o código no cofre",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 220.0,
+    "borrados": [],
+    "escuros": [
+     [
+      1979,
+      1988
+     ]
+    ]
+   },
+   {
+    "id": "t24",
+    "ini": 70.7,
+    "fim": 71.6,
+    "mostra": "digitando o código no cofre",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 211.0,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t25",
+    "ini": 71.6,
+    "fim": 73.867,
+    "mostra": "o meteorito",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 234.2,
+    "borrados": [],
+    "escuros": [
+     [
+      2148,
+      2215
+     ]
+    ]
+   },
+   {
+    "id": "t26",
+    "ini": 73.933,
+    "fim": 77.933,
+    "mostra": "subindo no barco (\"…T CHARTERS\")",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 42.2,
+    "borrados": [
+     [
+      2233,
+      2240
+     ],
+     [
+      2258,
+      2259
+     ]
+    ],
+    "escuros": []
+   },
+   {
+    "id": "t27",
+    "ini": 77.933,
+    "fim": 82.567,
+    "mostra": "no barco (o selo \"Follow\" do criador entra perto de 80 s)",
+    "usar": "sim até 80,0",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 75.5,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t28",
+    "ini": 82.567,
+    "fim": 83.933,
+    "mostra": "barco com o selo do criador \"Misleading · Following\"",
+    "usar": "nao",
+    "area_y": null,
+    "nitidez": 261.9,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t29",
+    "ini": 83.933,
+    "fim": 85.733,
+    "mostra": "barco com o selo do criador",
+    "usar": "nao",
+    "area_y": null,
+    "nitidez": 241.6,
+    "borrados": [
+     [
+      2567,
+      2571
+     ]
+    ],
+    "escuros": []
+   },
+   {
+    "id": "t30",
+    "ini": 85.733,
+    "fim": 88.733,
+    "mostra": "barco no mar visto de longe",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 64.1,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t31",
+    "ini": 88.733,
+    "fim": 91.667,
+    "mostra": "mapa de Watson Bay",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 271.3,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t32",
+    "ini": 91.667,
+    "fim": 95.433,
+    "mostra": "mapa: Poppers",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 291.5,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t33",
+    "ini": 95.433,
+    "fim": 96.567,
+    "mostra": "mapa de Watson Bay",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 293.4,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t34",
+    "ini": 96.567,
+    "fim": 96.9,
+    "mostra": "quadro solto",
+    "usar": "nao",
+    "area_y": null,
+    "nitidez": 205.0,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t35",
+    "ini": 96.9,
+    "fim": 98.5,
+    "mostra": "escritório da Poppers",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 231.6,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t36",
+    "ini": 98.5,
+    "fim": 99.067,
+    "mostra": "escritório da Poppers, no computador",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 218.9,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t37",
+    "ini": 99.067,
+    "fim": 100.233,
+    "mostra": "tela \"Down a rabbit hole\"",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 254.7,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t38",
+    "ini": 100.233,
+    "fim": 100.733,
+    "mostra": "quadro solto",
+    "usar": "nao",
+    "area_y": null,
+    "nitidez": 270.4,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t39",
+    "ini": 100.733,
+    "fim": 109.567,
+    "mostra": "e-mail do Marcus Fielding (texto pequeno)",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 524.1,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t40",
+    "ini": 109.567,
+    "fim": 110.533,
+    "mostra": "e-mail com a tabela de símbolos",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 289.5,
+    "borrados": [
+     [
+      3287,
+      3288
+     ]
+    ],
+    "escuros": []
+   },
+   {
+    "id": "t41",
+    "ini": 110.667,
+    "fim": 111.9,
+    "mostra": "escritório da Poppers",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 257.9,
+    "borrados": [],
+    "escuros": [
+     [
+      3320,
+      3321
+     ]
+    ]
+   },
+   {
+    "id": "t42",
+    "ini": 112.167,
+    "fim": 112.9,
+    "mostra": "escritório da Poppers",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 227.2,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t43",
+    "ini": 113.067,
+    "fim": 118.0,
+    "mostra": "mapa: lago Tallaloko, East Lummox County",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 414.2,
+    "borrados": [
+     [
+      3392,
+      3394
+     ]
+    ],
+    "escuros": []
+   },
+   {
+    "id": "t44",
+    "ini": 118.0,
+    "fim": 125.5,
+    "mostra": "mapa: a cabana no lago",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 291.2,
+    "borrados": [],
+    "escuros": [
+     [
+      3719,
+      3764
+     ]
+    ]
+   },
+   {
+    "id": "t45",
+    "ini": 125.5,
+    "fim": 129.267,
+    "mostra": "roda de armas no escuro",
+    "usar": "nao",
+    "area_y": null,
+    "nitidez": 245.6,
+    "borrados": [],
+    "escuros": [
+     [
+      3765,
+      3877
+     ]
+    ]
+   },
+   {
+    "id": "t46",
+    "ini": 129.267,
+    "fim": 130.367,
+    "mostra": "guardas no escuro",
+    "usar": "nao",
+    "area_y": null,
+    "nitidez": 237.4,
+    "borrados": [],
+    "escuros": [
+     [
+      3878,
+      3910
+     ]
+    ]
+   },
+   {
+    "id": "t47",
+    "ini": 130.533,
+    "fim": 133.8,
+    "mostra": "o muro da cabana à noite",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 45.3,
+    "borrados": [],
+    "escuros": [
+     [
+      3973,
+      3974
+     ],
+     [
+      3985,
+      3994
+     ],
+     [
+      4001,
+      4013
+     ]
+    ]
+   },
+   {
+    "id": "t48",
+    "ini": 133.8,
+    "fim": 135.167,
+    "mostra": "contornando pelo mato",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 74.0,
+    "borrados": [],
+    "escuros": [
+     [
+      4014,
+      4015
+     ],
+     [
+      4031,
+      4035
+     ]
+    ]
+   },
+   {
+    "id": "t49",
+    "ini": 135.2,
+    "fim": 141.0,
+    "mostra": "porta de vidro com grade da cabana",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 68.3,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t50",
+    "ini": 141.0,
+    "fim": 142.367,
+    "mostra": "escada da cabana",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 34.1,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t51",
+    "ini": 142.367,
+    "fim": 143.667,
+    "mostra": "subindo para o andar de cima",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 22.1,
+    "borrados": [
+     [
+      4306,
+      4309
+     ]
+    ],
+    "escuros": []
+   },
+   {
+    "id": "t52",
+    "ini": 143.767,
+    "fim": 145.933,
+    "mostra": "corredor com a porta do teclado",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 169.2,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t53",
+    "ini": 145.933,
+    "fim": 150.833,
+    "mostra": "digitando 7304 no teclado",
+    "usar": "recortar",
+    "area_y": [
+     360,
+     770
+    ],
+    "nitidez": 182.4,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t54",
+    "ini": 150.833,
+    "fim": 157.2,
+    "mostra": "sala do ritual com velas, aviso \"TALLALOKO KNIFE\"",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 30.9,
+    "borrados": [
+     [
+      4557,
+      4558
+     ],
+     [
+      4563,
+      4563
+     ]
+    ],
+    "escuros": [
+     [
+      4525,
+      4546
+     ],
+     [
+      4570,
+      4696
+     ],
+     [
+      4698,
+      4700
+     ],
+     [
+      4706,
+      4715
+     ]
+    ]
+   },
+   {
+    "id": "t55",
+    "ini": 157.2,
+    "fim": 162.033,
+    "mostra": "sala do ritual",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 25.5,
+    "borrados": [],
+    "escuros": [
+     [
+      4759,
+      4860
+     ]
+    ]
+   },
+   {
+    "id": "t56",
+    "ini": 162.033,
+    "fim": 163.2,
+    "mostra": "a caixa de joias",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 24.7,
+    "borrados": [],
+    "escuros": [
+     [
+      4861,
+      4895
+     ]
+    ]
+   },
+   {
+    "id": "t57",
+    "ini": 163.2,
+    "fim": 166.667,
+    "mostra": "sala do ritual",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 32.1,
+    "borrados": [],
+    "escuros": [
+     [
+      4896,
+      4999
+     ]
+    ]
+   },
+   {
+    "id": "t58",
+    "ini": 166.667,
+    "fim": 168.433,
+    "mostra": "pegando as joias",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 34.5,
+    "borrados": [
+     [
+      5042,
+      5045
+     ]
+    ],
+    "escuros": []
+   },
+   {
+    "id": "t59",
+    "ini": 168.433,
+    "fim": 168.733,
+    "mostra": "quadro solto",
+    "usar": "nao",
+    "area_y": null,
+    "nitidez": 60.5,
+    "borrados": [],
+    "escuros": []
+   },
+   {
+    "id": "t60",
+    "ini": 169.067,
+    "fim": 173.067,
+    "mostra": "a carta colecionável no térreo",
+    "usar": "sim",
+    "area_y": [
+     60,
+     990
+    ],
+    "nitidez": 26.1,
+    "borrados": [
+     [
+      5182,
+      5191
+     ]
+    ],
+    "escuros": []
+   }
+  ],
+  "fatos": [
+   {
+    "fato": "Kenton, em Key Lento, tem os barcos e o equipamento de mergulho",
+    "fontes": [
+     "clipe A",
+     "GamesFuze",
+     "intoindiegames"
+    ],
+    "status": "confirmado"
+   },
+   {
+    "fato": "As estações submarinas da BURG Industries ficam embaixo de boias/estações amarelas; entra pela escotilha de baixo",
+    "fontes": [
+     "clipe A",
+     "gta6.house",
+     "games.gg"
+    ],
+    "status": "confirmado"
+   },
+   {
+    "fato": "O código do cofre é 80085 (aparece no chat da estação) e o cofre tem um meteorito",
+    "fontes": [
+     "clipe A (na tela)",
+     "magicgameworld",
+     "xboxplay.games"
+    ],
+    "status": "confirmado"
+   },
+   {
+    "fato": "E-mail da Zanda Burg com um poema; o lugar exato do poema varia entre guias",
+    "fontes": [
+     "GameSpot",
+     "games.gg",
+     "gta6.house"
+    ],
+    "status": "detalhe incerto: não citar o poema"
+   },
+   {
+    "fato": "E-mail do Marcus Fielding no escritório da Poppers, em Watson Bay, com a tabela dos símbolos; é preciso TIRAR FOTO, ler não basta",
+    "fontes": [
+     "clipe A",
+     "gta6.house",
+     "GameSpot"
+    ],
+    "status": "confirmado"
+   },
+   {
+    "fato": "Os símbolos de 4 monumentos (app WAiNK) dão o código 7304; o dos 4 cavalos, em Manifest Canyon, dá o 4",
+    "fontes": [
+     "GameSpot",
+     "GamesFuze",
+     "games.gg"
+    ],
+    "status": "código confirmado; lista dos monumentos diverge: não nomear todos"
+   },
+   {
+    "fato": "Precisa ter terminado o Capítulo 2",
+    "fontes": [
+     "gta6.house",
+     "u7buy",
+     "rosenberryrooms"
+    ],
+    "status": "várias fontes"
+   },
+   {
+    "fato": "A porta fica na Evergreen Cabin, a última cabana do lago Tallaloko (East Lummox County), no andar de cima",
+    "fontes": [
+     "clipe A",
+     "GameSpot",
+     "gta6.house"
+    ],
+    "status": "confirmado"
+   },
+   {
+    "fato": "Guardas armados em volta; dá para contornar o muro pela água",
+    "fontes": [
+     "clipe A"
+    ],
+    "status": "uma fonte: dizer com cuidado"
+   },
+   {
+    "fato": "Dentro: sala de ritual (círculo, velas, projetor), a faca Tallaloko (fica no inventário) e uma caixa de joias",
+    "fontes": [
+     "clipe A",
+     "GameSpot",
+     "GamesFuze"
+    ],
+    "status": "confirmado"
+   },
+   {
+    "fato": "As joias valem 67.200 dólares (GamesFuze, clipe A) ou 67 mil (GameSpot)",
+    "fontes": [
+     "clipe A",
+     "GamesFuze",
+     "GameSpot"
+    ],
+    "status": "falar \"quase 70 mil\" ou \"67 mil\""
+   },
+   {
+    "fato": "No térreo tem uma carta colecionável que só sai assim",
+    "fontes": [
+     "clipe A",
+     "GameSpot (cartas de Lummox)"
+    ],
+    "status": "confirmado"
+   },
+   {
+    "fato": "O mistério ainda tem partes sem solução (porta e túneis em Dalton Island, globo em chamas)",
+    "fontes": [
+     "clipe A",
+     "conquestcapped"
+    ],
+    "status": "contar como \"ainda não resolvido\""
+   }
+  ],
+  "ficha_md": ".edicao/videos/cabana_secreta/ficha.md",
+  "arquivos_pesados": "<scratchpad>/cabana_secreta/exemplo/{a,b}/ (quadros, cortes.json, nitidez.json, transcricao.json, folhas)",
+  "atualizado": "2026-12-12T04:12:22"
+ }
+}

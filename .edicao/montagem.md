@@ -8,6 +8,7 @@ Fase atual: 6 (teste do fluxo num vídeo de verdade) · Atualizado em 2026-12-09
 - Sistema: Linux (sessão na nuvem, temporária) · Python: 3.13 · FFmpeg: 6.1 · Node.js: 22 · Git: 2.43 · GPU: não
 - Instalado nesta montagem: Piper (voz grátis pt-BR), faster-whisper (transcrição local), OpenCV, onnxruntime + LaMa (remoção de legenda queimada), fonte Anton
 - Rede liberada no ambiente `repositoryteste`: Higgsfield (download/upload), Hugging Face (modelos), TikTok (baixar o vídeo de exemplo pelo link, com yt-dlp), ElevenLabs (baixar a narração gerada)
+- TikTok (12/12/2026): só o servidor de vídeo `v16-webapp-prime` está liberado. Os formatos do yt-dlp que terminam em `-0` vêm dele: baixar com `-f "best[format_id$=-0][vcodec^=h264]/best[format_id$=-0]/download"`. Sem isso, o yt-dlp tenta o `v19` e dá erro 403.
 
 ## Decisões (confirmadas na prática, em 4 vídeos)
 - Revisão: **vídeo pronto (MP4)**, ajustes pelo chat
@@ -59,6 +60,7 @@ Fase atual: 6 (teste do fluxo num vídeo de verdade) · Atualizado em 2026-12-09
 - Série "Antes do fim do capítulo 3" (4K, um vídeo para cada item do vídeo acima, com o roteiro em `.edicao/roteiros/serie-capitulo3.md`): parte 1, a missão do Halifax (67 s); parte 2, a garagem com a Porsche (65 s); parte 3, a corrida do Yago (61 s). O final de cada parte chama a próxima. A narração é a voz grátis.
 
 ## Em andamento
+- **cabana_secreta** (12/12): vídeo de curiosidade feito a partir de uma pesquisa de temas novos, com a gameplay de um guia do TikTok (@mislead). O tema é a cabana secreta do lago Tallaloko: as estações da BURG (cofre 80085), o e-mail da Poppers, o código 7304, a faca Tallaloko e cerca de 67 mil em joias. A ficha (`.edicao/videos/cabana_secreta/ficha.md`) aguarda aprovação. Ela traz também outros temas novos para os próximos vídeos (pistas de Liberty City, a mensagem da rádio, Tenebrae Lux).
 - **Teste do Chatterbox** (11/12, a skill `/voiceover`, voz grátis e aberta, que copia uma voz a partir de uma gravação curta): por enquanto **só teste**, sem mudar a `/narracao` nem a `/engenhariareversa`. A ideia é que a voz fixa do canal seja **a da própria pessoa**: ela grava de 10 a 15 s e o Chatterbox copia. O teste roda num ambiente separado (PyTorch + Chatterbox, cerca de 9 GB na pasta temporária, sem mexer no que já funciona). Depois do teste da cópia da voz, a pessoa decide se ele entra no fluxo.
   - Resultado do teste (11/12): a cópia ficou 0,91 a 0,95 parecida com a gravação, e o Whisper entendeu todas as palavras. Na CPU, gera 1 s de voz em 6 a 7 s.
   - Para instalar de novo: o ambiente usa Python 3.12, `chatterbox-tts==0.1.7` e `setuptools<81`. Sem esse `setuptools`, a marca d'água não carrega. O modelo baixa com `HF_HUB_DISABLE_XET=1`, porque o servidor Xet do Hugging Face não está liberado na rede.
