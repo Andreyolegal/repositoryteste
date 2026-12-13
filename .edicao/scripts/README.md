@@ -24,6 +24,9 @@ Estes são scripts que já funcionaram em vídeos de verdade. Antes, ficavam só
 | `limpeza/bordas.py` | Mede as bordas das barras borradas e a nitidez quadro a quadro, e grava `bordas.json`. | /engenhariareversa |
 | `limpeza/limpa_aj.py` + `temporal_aj.py` | Apagam a legenda queimada com o fundo real de quadros vizinhos (alinhados por homografia). Só o que nunca aparece limpo vai para inpainting. | /cenas |
 | `limpeza/lama_clean.py` | Apaga com o LaMa (IA), sem borrão. O modelo fica em `LAMA_ONNX`. | /cenas |
+| `anima/baloes.py` | Tira balões de fala queimados numa imagem (máscara pela cor creme e LaMa num recorte de 512 px, sem redimensionar). As caudas dos balões têm contorno escuro fora do creme: marque à mão. | /cenas (imagem parada) |
+| `anima/amplia.py` | Amplia a imagem 4x com o Real-ESRGAN x4plus e tira a profundidade com o Depth Anything V2 Small. Tudo em CPU (cerca de 2 min), no ambiente do Chatterbox (tem PyTorch e transformers). Os pesos ficam em `<scratchpad>/modelos/`; o modelo de profundidade baixa com `HF_HUB_DISABLE_XET=1`. | /cenas (imagem parada) |
+| `anima/anima.py` | Anima uma imagem parada em 2.5D, sem IA de vídeo e sem GPU, a partir de um JSON (exemplo: `anima/exemplo-cena-termino.json`): tomadas com cortes secos, paralaxe pela profundidade, deformações locais (soluço, respiração, braço, flores, queixo falando), lágrimas, moeda, poeira no ar, balões no estilo da imagem e cartões. `SO_TESTE=1` grava só os `quadros_teste` em JPG. Prévia de 1080x1920 e 26 s em cerca de 1,5 min. | /cenas, /montar |
 | `limpeza/limpa_hulk.py` + `limpa_hulk2.py` | Limpeza fina: máscara justa só nas letras, com o LaMa em janelas de 512 px na resolução nativa. | /cenas |
 | `reversa/transcreve.py` | Transcrição com tempo por palavra, como o `tw_v.py`, mas com `--idioma` e `--prompt` como parâmetros (o `tw_v.py` tem o português e os nomes do GTA fixos no código). Grava também a confiança de cada palavra. Escrito em 09/12/2026 (panela_pressao). | /engenhariareversa |
 | `reversa/cortes.py` | Cortes do original pela diferença entre quadros vizinhos (HSV), com limiar relativo aos vizinhos. Separa flash, corte com transição e transição gradual, e lista os "quase" para conferir. Grava `cortes.json` com os cortes, os trechos, os quadros "não usar" e o score de cada quadro. Escrito em 09/12/2026: 54 cortes conferidos na folha, nenhum corte de cena perdido. | /engenhariareversa, /cenas |
@@ -66,6 +69,8 @@ Tempos no vídeo da panela (132 s, 720p, 3.961 quadros):
 O `nitidez.py` dá o mesmo resultado quando roda de novo.
 
 ## Armadilhas conhecidas
+
+- **Animação 2.5D (`anima.py`):** os balões ficam abaixo do rosto, com o rabicho subindo até a boca; acima da cabeça eles cobrem os olhos nos closes. As máscaras do corpo levam `prof_min` (só o que está na frente), senão a parede atrás balança junto. Os mapas do `cv2.remap` precisam ser `float32`.
 - **Âncoras:** `wt('palavra')` devolve `None` quando a palavra mudou no roteiro. Um `None` quebra o tempo de um card ou o filtro de som. Confira todas depois de cada narração nova.
 - **Tempos das palavras:** saem do áudio, mas o texto da legenda sai sempre do roteiro (difflib). Palavra que a transcrição não pegou ganha tempo interpolado. Use `EXP` para palavras que a transcrição junta ou separa ("para" → "pra").
 - **Duração:** `DUR` = voz + 3,2 s de final. A voz precisa de pelo menos ~58 s para o vídeo passar de 60 s.

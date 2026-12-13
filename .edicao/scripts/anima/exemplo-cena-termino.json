@@ -1,0 +1,63 @@
+{
+ "imagem_x4": "<pasta-da-cena>/src/limpa_x4.png", "profundidade": "<pasta-da-cena>/src/prof.npy", "tam_original": [1376, 768],
+ "saida": [1080, 1920], "fps": 30, "duracao": 26.0, "tremor": 1.0,
+ "fonte_balao": "<scratchpad>/fontes/ComicNeue-Bold.ttf", "fonte_cartao": "<scratchpad>/tts/Anton.ttf",
+ "mascaras": {
+  "colfter_corpo": {"tipo": "elipse", "c": [590, 400], "eixos": [175, 190], "pena": 0.4, "corte_y": [470, 570], "prof_min": 0.40},
+  "colfter_queixo": {"tipo": "elipse", "c": [655, 383], "eixos": [21, 12], "pena": 0.7},
+  "bia_corpo": {"tipo": "elipse", "c": [850, 330], "eixos": [115, 265], "pena": 0.4, "corte_y": [520, 640], "prof_min": 0.40},
+  "bia_braco": {"tipo": "capsula", "p0": [792, 238], "p1": [616, 196], "raio": 15, "pena": 8},
+  "bia_queixo": {"tipo": "elipse", "c": [817, 192], "eixos": [15, 10], "pena": 0.7},
+  "thiago_corpo": {"tipo": "elipse", "c": [1060, 260], "eixos": [135, 245], "pena": 0.4, "corte_y": [480, 600], "prof_min": 0.40},
+  "thiago_flores": {"tipo": "elipse", "c": [1012, 300], "eixos": [64, 62], "pena": 0.5},
+  "thiago_queixo": {"tipo": "elipse", "c": [983, 170], "eixos": [15, 10], "pena": 0.7},
+  "thiago_mao": {"tipo": "elipse", "c": [972, 437], "eixos": [20, 24], "pena": 0.6}
+ },
+ "movimentos": [
+  {"tipo": "soluco", "mascara": "colfter_corpo", "dx": 0, "dy": 1.8, "freq": 2.6, "quando": [[0, 26]], "fraco_depois": 17.4},
+  {"tipo": "respira", "mascara": "bia_corpo", "dx": 0, "dy": 0.8, "periodo": 3.4},
+  {"tipo": "respira", "mascara": "thiago_corpo", "dx": 0, "dy": 0.7, "periodo": 3.9, "fase": 1.0},
+  {"tipo": "golpe", "mascara": "bia_braco", "dx": -4.9, "dy": -1.2, "quando": [0.5, 9.75]},
+  {"tipo": "risada", "mascara": "bia_corpo", "dx": 0, "dy": -1.4, "freq": 4.0, "quando": [[6.6, 9.0]]},
+  {"tipo": "inclina", "mascara": "bia_corpo", "dx": 2.5, "dy": 0, "quando": [[10.4, 11.4]]},
+  {"tipo": "balanco", "mascara": "thiago_flores", "dx": 1.2, "dy": 0.4, "periodo": 2.2},
+  {"tipo": "inclina", "mascara": "thiago_corpo", "dx": -2.0, "dy": 0.5, "quando": [[11.8, 14.4]]},
+  {"tipo": "golpe", "mascara": "thiago_mao", "dx": 1.0, "dy": -4.0, "quando": [15.0]},
+  {"tipo": "queixo", "mascara": "colfter_queixo", "quem": "colfter", "dx": 0, "dy": 1.5},
+  {"tipo": "queixo", "mascara": "bia_queixo", "quem": "bia", "dx": 0, "dy": 1.3},
+  {"tipo": "queixo", "mascara": "thiago_queixo", "quem": "thiago", "dx": 0, "dy": 1.2}
+ ],
+ "bocas": {"bia": [816, 181], "colfter": [659, 368], "thiago": [981, 159]},
+ "falas": [
+  {"quem": "bia", "ini": 0.4, "fim": 2.3, "legenda": "Não te quero mais, Colfter."},
+  {"quem": "colfter", "ini": 2.8, "fim": 6.1, "legenda": "Bia... por favor. Eu faço qualquer coisa."},
+  {"quem": "bia", "ini": 6.6, "fim": 9.0, "legenda": "Olha pra você. Chinelo, roupa rasgada..."},
+  {"quem": "bia", "ini": 9.5, "fim": 11.3, "legenda": "Eu troquei você por ele!"},
+  {"quem": "thiago", "ini": 11.8, "fim": 14.3, "legenda": "Foi mal, parceiro. Ela merece coisa melhor."},
+  {"quem": "thiago", "ini": 14.75, "fim": 16.3, "legenda": "Toma. Pro busão."},
+  {"quem": "colfter", "ini": 17.3, "fim": 20.6, "legenda": "Pode rir. Um dia vocês vão lembrar desse dia."}
+ ],
+ "tomadas": [
+  {"ini": 0.0, "fim": 2.6, "de": [800, 384, 768], "ate": [805, 330, 610], "paralaxe": 6, "foco_prof": 0.5},
+  {"ini": 2.6, "fim": 6.4, "de": [634, 362, 440], "ate": [640, 350, 380], "paralaxe": -4, "foco_prof": 0.56},
+  {"ini": 6.4, "fim": 9.3, "de": [828, 225, 420], "ate": [822, 212, 370], "paralaxe": 4, "foco_prof": 0.49},
+  {"ini": 9.3, "fim": 11.6, "de": [820, 384, 768], "ate": [830, 372, 700], "paralaxe": -6, "foco_prof": 0.5},
+  {"ini": 11.6, "fim": 14.6, "de": [1000, 215, 430], "ate": [995, 200, 380], "paralaxe": 4, "foco_prof": 0.5},
+  {"ini": 14.6, "fim": 16.4, "de": [930, 440, 640], "ate": [740, 448, 640], "paralaxe": 0, "foco_prof": 0.55},
+  {"ini": 16.4, "fim": 17.0, "de": [740, 448, 640], "ate": [742, 448, 630], "paralaxe": 0, "foco_prof": 0.55},
+  {"ini": 17.0, "fim": 21.0, "de": [640, 345, 400], "ate": [646, 332, 300], "paralaxe": -3, "foco_prof": 0.56},
+  {"ini": 21.0, "fim": 26.0, "de": [600, 384, 768], "ate": [612, 384, 700], "paralaxe": 5, "foco_prof": 0.56}
+ ],
+ "moeda": {"t0": 15.05, "de": [968, 430], "ate": [712, 742], "voo": 0.75, "altura": 120, "raio": 8.5},
+ "lagrimas": [
+  {"caminho": [[641, 337], [638, 350], [635, 365], [632, 380]], "raio": 2.1, "periodo": 1.7, "fase": 0.0, "quando": [[0, 17.8]]},
+  {"caminho": [[652, 339], [649, 350], [645, 362], [641, 374]], "raio": 1.8, "periodo": 2.1, "fase": 0.9, "quando": [[0, 17.2]]}
+ ],
+ "cartoes": [
+  {"ini": 21.2, "fim": 26.0, "escurece": 0.45},
+  {"ini": 21.3, "fim": 23.8, "linhas": [{"txt": "E eles lembraram...", "y": 820, "tam": 96, "cor": [255, 255, 255]}]},
+  {"ini": 22.4, "fim": 23.8, "linhas": [{"txt": "...três anos depois.", "y": 950, "tam": 96, "cor": [255, 255, 255]}]},
+  {"ini": 23.8, "fim": 26.0, "escurece": 0.6, "linhas": [{"txt": "PARTE 2", "y": 740, "tam": 200, "cor": [255, 214, 0]}, {"txt": "Comenta MOEDA", "y": 1010, "tam": 92, "cor": [255, 255, 255]}]}
+ ],
+ "quadros_teste": [1.0, 2.0, 4.3, 5.0, 7.7, 10.0, 13.0, 15.4, 16.2, 19.0, 22.9, 25.0]
+}
