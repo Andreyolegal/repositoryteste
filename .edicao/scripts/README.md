@@ -27,6 +27,7 @@ Estes são scripts que já funcionaram em vídeos de verdade. Antes, ficavam só
 | `anima/baloes.py` | Tira balões de fala queimados numa imagem (máscara pela cor creme e LaMa num recorte de 512 px, sem redimensionar). As caudas dos balões têm contorno escuro fora do creme: marque à mão. | /cenas (imagem parada) |
 | `anima/amplia.py` | Amplia a imagem 4x com o Real-ESRGAN x4plus e tira a profundidade com o Depth Anything V2 Small. Tudo em CPU (cerca de 2 min), no ambiente do Chatterbox (tem PyTorch e transformers). Os pesos ficam em `<scratchpad>/modelos/`; o modelo de profundidade baixa com `HF_HUB_DISABLE_XET=1`. | /cenas (imagem parada) |
 | `anima/anima.py` | Anima uma imagem parada em 2.5D, sem IA de vídeo e sem GPU, a partir de um JSON (exemplo: `anima/exemplo-cena-termino.json`): tomadas com cortes secos, paralaxe pela profundidade, deformações locais (soluço, respiração, braço, flores, queixo falando), lágrimas, moeda, poeira no ar, balões no estilo da imagem e cartões. `SO_TESTE=1` grava só os `quadros_teste` em JPG. Prévia de 1080x1920 e 26 s em cerca de 1,5 min. | /cenas, /montar |
+| `flux/gera.py` (+ `flux/exemplo-plano.json`) | Gera imagens de IA aqui mesmo, na CPU, sem placa de vídeo e sem créditos, com o FLUX.2 Klein 4B (Apache 2.0, uso comercial liberado; o 9B não é comercial). Roda em duas fases, em processos separados, para caber em 15 GB: `texto` (só o codificador Qwen3) e `imagem` (transformer e VAE), com recortes de referência dos personagens ("image 1", "image 2" no prompt). Testado em 13/12 com 768×1344, 4 passos e 2 referências de ~0,3 MP: ~44 s por passo e 3,3 min por imagem. Roda no ambiente do Chatterbox, com `FLUX_PKGS` apontando para a pasta com diffusers 0.43, accelerate, psutil e pyyaml. | /imagens |
 | `limpeza/limpa_hulk.py` + `limpa_hulk2.py` | Limpeza fina: máscara justa só nas letras, com o LaMa em janelas de 512 px na resolução nativa. | /cenas |
 | `reversa/transcreve.py` | Transcrição com tempo por palavra, como o `tw_v.py`, mas com `--idioma` e `--prompt` como parâmetros (o `tw_v.py` tem o português e os nomes do GTA fixos no código). Grava também a confiança de cada palavra. Escrito em 09/12/2026 (panela_pressao). | /engenhariareversa |
 | `reversa/cortes.py` | Cortes do original pela diferença entre quadros vizinhos (HSV), com limiar relativo aos vizinhos. Separa flash, corte com transição e transição gradual, e lista os "quase" para conferir. Grava `cortes.json` com os cortes, os trechos, os quadros "não usar" e o score de cada quadro. Escrito em 09/12/2026: 54 cortes conferidos na folha, nenhum corte de cena perdido. | /engenhariareversa, /cenas |
@@ -71,6 +72,7 @@ O `nitidez.py` dá o mesmo resultado quando roda de novo.
 ## Armadilhas conhecidas
 
 - **Animação 2.5D (`anima.py`):** os balões ficam abaixo do rosto, com o rabicho subindo até a boca; acima da cabeça eles cobrem os olhos nos closes. As máscaras do corpo levam `prof_min` (só o que está na frente), senão a parede atrás balança junto. Os mapas do `cv2.remap` precisam ser `float32`.
+- **FLUX na CPU (`flux/gera.py`):** sem o `accelerate`, o diffusers monta o modelo em float32 (~16 GB) antes de carregar os pesos e estoura a RAM. Uma vez o `snapshot_download` deixou o VAE sem o link na pasta do snapshot (o arquivo estava em `blobs/`): confira `vae/diffusion_pytorch_model.safetensors` antes de rodar. Cada referência entra na conta de todos os passos: recorte de ~0,3 MP por personagem. Placa ou letreiro no cenário sai com letras falsas: peça "sem texto" e confira.
 - **Âncoras:** `wt('palavra')` devolve `None` quando a palavra mudou no roteiro. Um `None` quebra o tempo de um card ou o filtro de som. Confira todas depois de cada narração nova.
 - **Tempos das palavras:** saem do áudio, mas o texto da legenda sai sempre do roteiro (difflib). Palavra que a transcrição não pegou ganha tempo interpolado. Use `EXP` para palavras que a transcrição junta ou separa ("para" → "pra").
 - **Duração:** `DUR` = voz + 3,2 s de final. A voz precisa de pelo menos ~58 s para o vídeo passar de 60 s.
@@ -91,6 +93,7 @@ O `nitidez.py` dá o mesmo resultado quando roda de novo.
   - a voz do Piper `pt_BR-faber-medium` (`.onnx` + `.onnx.json`), do Hugging Face;
   - o faster-whisper `small`, que baixa sozinho;
   - o LaMa em ONNX (~200 MB), com o caminho em `LAMA_ONNX`.
+- O FLUX.2 Klein 4B (~16 GB: transformer 7,75 GB, Qwen3 8 GB, VAE 0,17 GB), baixado com `HF_HUB_DISABLE_XET=1` e `allow_patterns` só nas subpastas (o arquivo único `flux-2-klein-4b.safetensors` repete o transformer). Os pacotes extras vão numa pasta à parte (`pip install --no-deps --target`), sem mexer no ambiente do Chatterbox.
 - A fonte Anton fica em `.edicao/fontes/`.
 
 ## Scripts que ainda faltam (escrever na primeira vez que a etapa rodar)

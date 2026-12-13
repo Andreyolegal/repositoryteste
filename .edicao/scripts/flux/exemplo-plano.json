@@ -1,0 +1,18 @@
+{
+ "modelo": "<scratchpad>/hf_cache/hub/models--black-forest-labs--FLUX.2-klein-4B/snapshots/<versão>",
+ "pasta": "<pasta-do-video>/imagens_ia",
+ "imagens": [
+  {
+   "nome": "z_chegada_s7",
+   "refs": [
+    "<pasta-do-video>/refs/zion.png",
+    "<pasta-do-video>/refs/bia.png"
+   ],
+   "largura": 768,
+   "altura": 1344,
+   "passos": 4,
+   "semente": 7,
+   "prompt": "A still from a Pixar-style 3D animated movie, vertical 9:16 frame, cinematic. Night scene at the entrance of an upscale restaurant: warm golden lights, a red carpet, potted plants and a valet podium with no text. A lime-green supercar with no logo and no badges is parked at the curb, with its scissor doors raised. The young man from image 1 has just stepped out of the car. Keep his face, his messy black hair and his brown skin exactly as in image 1, but he is now rich and elegant: a tailored navy-blue suit, white shirt open at the collar, no tie, a discreet silver watch, polished black shoes. He stands tall, calm and confident, with a slight half-smile; his eyes are dry, no tears. Behind him, at the restaurant door, stands the young woman from image 2, with the same face, long dark wavy hair, gold earrings and the same red dress as in image 2. She is frozen in shock: wide eyes, mouth wide open, one hand on her chest and a smartphone in the other hand. Low camera angle, the man in the foreground and the woman in the middle ground, warm rim light, soft bokeh lights in the background, expressive cartoon faces, smooth 3D render in the same art style as the reference images. No text, no letters, no logos."
+  }
+ ]
+}
