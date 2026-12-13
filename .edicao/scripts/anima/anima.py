@@ -2,6 +2,8 @@
 # câmera por tomada (cortes secos), paralaxe pela profundidade, deformações locais
 # (soluço, respiração, braço, flores, queixo falando), lágrimas, moeda, poeira no ar,
 # balões no estilo da imagem e cartão final. Saída: 1080x1920 (prévia) ou 2160x3840.
+# Opcionais no JSON (o padrão mantém o comportamento antigo): "baloes": false (sem balões; o queixo
+# continua mexendo pelas "falas"), "poeira": false, "chuva": {"ini", "fim", "gotas", "vel", "inclina"}.
 import json, math, subprocess, sys, os
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
@@ -27,7 +29,7 @@ def capsula(p0, p1, raio, pena=10):
 
 # ---------- máscaras das deformações (coordenadas da imagem original) ----------
 M = {}
-for nome, m in cena['mascaras'].items():
+for nome, m in cena.get('mascaras', {}).items():
     if m['tipo'] == 'elipse': M[nome] = elipse(*m['c'], *m['eixos'], m.get('pena', 0.35))
     elif m['tipo'] == 'capsula': M[nome] = capsula(m['p0'], m['p1'], m['raio'], m.get('pena', 10))
     if 'corte_y' in m:  # some abaixo dessa altura (joelhos e chão ficam parados)
@@ -44,7 +46,7 @@ def janela(t):
     s = cena['tomadas'][-1]; return s, s['ate']
 
 def falando(quem, t):
-    for f in cena['falas']:
+    for f in cena.get('falas', []):
         if f['quem'] == quem and f['ini'] <= t <= f['fim']: return f
     return None
 
@@ -55,7 +57,7 @@ def mov_queixo(t, f):  # abre e fecha em ritmo de sílaba, com envelope na fala
 
 def deslocamento(t):
     dx = np.zeros((H0, W0), np.float32); dy = np.zeros((H0, W0), np.float32)
-    for mv in cena['movimentos']:
+    for mv in cena.get('movimentos', []):
         a = 0.0
         tp = mv['tipo']
         if tp == 'respira': a = math.sin(2 * math.pi * t / mv['periodo'] + mv.get('fase', 0))
@@ -85,7 +87,8 @@ def deslocamento(t):
     return dx, dy
 
 # ---------- balões no estilo da imagem (creme, contorno escuro, letra de quadrinho) ----------
-FONTE = ImageFont.truetype(cena['fonte_balao'], int(64 * OW / 1080))
+BALOES = cena.get('baloes', True)
+FONTE = ImageFont.truetype(cena['fonte_balao'], int(64 * OW / 1080)) if BALOES else None
 def quebra(txt, n=17):
     pal, lin, cur = txt.split(), [], ''
     for p in pal:
@@ -191,7 +194,23 @@ def poeira(fr, t):
     ov = cv2.GaussianBlur(ov, (0, 0), 2.2 * OW / 1080)
     cv2.add(fr, (ov * 0.55).astype(np.uint8), fr)
 
-FONTE_CARD = cena['fonte_cartao']
+FONTE_CARD = cena.get('fonte_cartao')
+
+# ---------- chuva fina (riscos inclinados caindo, mais claros na frente) ----------
+def chuva(fr, t):
+    c = cena['chuva']
+    if not (c.get('ini', 0) <= t <= c.get('fim', 1e9)): return
+    a = min(1, (t - c.get('ini', 0)) / 0.6)
+    n = c.get('gotas', 260); vel = c.get('vel', 2600) * OW / 1080; inc = c.get('inclina', 0.18)
+    r = np.random.default_rng(11); X0 = r.uniform(-0.2 * OW, 1.2 * OW, n); Y0 = r.uniform(0, OH, n)
+    L = r.uniform(26, 60, n) * OW / 1080; br = r.uniform(0.35, 1.0, n)
+    ov = np.zeros_like(fr)
+    for x0, y0, l, b in zip(X0, Y0, L, br):
+        y = (y0 + vel * b * t) % (OH + l); x = x0 + inc * (y - y0)
+        g = int(170 * b * a)
+        cv2.line(ov, (int(x), int(y - l)), (int(x + inc * l), int(y)), (g, g, int(g * 0.92)), max(1, int(1.6 * OW / 1080)), cv2.LINE_AA)
+    cv2.add(fr, (ov * 0.6).astype(np.uint8), fr)
+    fr[:] = (fr.astype(np.float32) * (1 - 0.10 * a) + np.array([28, 18, 8], np.float32) * 0.10 * a).astype(np.uint8)
 def texto_centro(fr, txt, y, tam, cor, alfa=1.0, fonte=None):
     f = ImageFont.truetype(fonte or FONTE_CARD, int(tam * OW / 1080))
     bb = f.getbbox(txt); w, h = bb[2] - bb[0], bb[3] - bb[1]
@@ -228,10 +247,12 @@ for n in range(NF):
     fr = cv2.remap(img4, ((u - Dx) * K).astype(np.float32), ((v - Dy) * K).astype(np.float32), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
     para_tela = lambda px, py: ((px - x0) / sc, (py - y0) / sc)
     esc = 1 / sc
-    lagrimas(fr, t, para_tela, esc); moeda(fr, t, para_tela, esc); poeira(fr, t)
+    lagrimas(fr, t, para_tela, esc); moeda(fr, t, para_tela, esc)
+    if cena.get('poeira', True): poeira(fr, t)
+    if cena.get('chuva'): chuva(fr, t)
     fr = np.clip(fr.astype(np.float32) * VIN * np.array([0.97, 1.0, 1.04], np.float32), 0, 255).astype(np.uint8)
-    for f in cena['falas']:
-        if f['ini'] <= t <= f['fim'] + 0.25 and f['quem'] in cena['bocas']:
+    for f in (cena.get('falas', []) if BALOES else []):
+        if f['ini'] <= t <= f['fim'] + 0.25 and f['quem'] in cena.get('bocas', {}):
             desenha_balao(fr, f, t, para_tela(*cena['bocas'][f['quem']]))
     for c in cena.get('cartoes', []):
         if c['ini'] <= t <= c['fim']:

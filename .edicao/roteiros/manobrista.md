@@ -10,6 +10,44 @@
   - Thiago: uma voz debochada.
 - **Duração estimada:** 141 palavras faladas (~59 s) mais ~10 s de cenas sem fala, ou seja, **~68 s**. Passa de 60 s. Há também uma versão curta de ~30 s, igual ao exemplo (veja no fim).
 
+## Versão final em diálogo (13/12): é esta que vale
+Pedido da pessoa: **sem balões e sem legenda**, animação 3D no estilo Pixar e as falas com voz.
+- **Vozes (Chatterbox, licença MIT, uso comercial liberado):**
+  - Zion: a cópia da voz da pessoa;
+  - Thiago: a voz padrão do Chatterbox, masculina;
+  - Bia: a voz "Dora" do Kokoro (Apache 2.0), que não copia ninguém, usada como base no Chatterbox e afinada 2,5 semitons para cima.
+- **"Zion" se fala "Záion"** (resposta da pessoa em 13/12).
+- **Começo:** a cena do término vem da imagem que a pessoa mandou, animada em 2.5D, e substitui as falas 1 a 5 da versão antiga.
+- **"Três anos depois":** o Zion fala depois da montagem. Não tem cartão escrito.
+- **Fim:** o carro amarelo não existe mais na história, então as falas 17 e 18 viraram "E aquele terno chique?" e "Era... alugado.", porque o Thiago aparece de terno no término.
+- **Imagens:** FLUX.2 Klein 4B, aqui na CPU, com recortes da imagem de exemplo como referência dos personagens (plano em `.edicao/scripts/flux/`). São 24 cenas: s08_moeda, m01_trabalho, m02_estudo, m03_brigadeiro, m04_celular, m05_programa, m06_levanta, m07_empresa, b01_bia_porta, b02_carro, b03_bia_uau, b05_bia_evoce, b06_zion_oi, b07_bia_flerte, b08_zion_relogio, b09_thiago_corre, b10_thiago_congela, b11_bia_aponta, b12_bia_bracos, b13_thiago_alugado, b14_chave_moeda, b15_zion_entra, b16_zion_satisfeito, b17_zion_cta.
+- **Arquivos:** o texto falado está em `manobrista-texto-voz.txt` e as vozes e emoções de cada fala em `manobrista-falas.json`.
+
+1. **BIA:** Não te quero mais, Zion.
+2. **ZION:** Bia... por favor. Eu faço qualquer coisa.
+3. **BIA:** Olha pra você. Chinelo, roupa rasgada...
+4. **BIA:** Eu troquei você por ele!
+5. **THIAGO:** Foi mal, parceiro. Ela merece coisa melhor.
+6. **THIAGO:** Toma. Pro busão.
+7. **ZION:** Pode rir. Um dia vocês vão lembrar desse dia.
+8. **ZION:** Naquele dia, eu guardei essa moeda.
+9. **ZION:** Trabalhei de dia. Estudei de madrugada.
+10. **ZION:** Vendi brigadeiro, consertei celular, aprendi a programar.
+11. **ZION:** Caí, levantei... e abri a minha própria empresa.
+12. **ZION:** E eles lembraram... três anos depois.
+13. **BIA:** Meu Deus... uma Lamborghini!
+14. **BIA:** Zion?! É você?
+15. **ZION:** Oi, Bia. Quanto tempo.
+16. **BIA:** Nossa, você tá diferente... A gente podia conversar, né?
+17. **ZION:** Agora não dá. Tô esperando o manobrista.
+18. **THIAGO:** Boa noite, senhor! Posso estacionar pro senhor?
+19. **BIA:** Thiago?! Você é manobrista?
+20. **BIA:** E aquele terno chique?
+21. **THIAGO:** Era... alugado.
+22. **ZION:** Toma. Pro busão.
+23. **ZION:** E cuidado com o carro, que esse aqui é meu.
+24. **ZION:** Comenta MOEDA se você já foi trocado... e segue pra mais histórias.
+
 ## Personagens e lugares
 - **ZION:** o avatar da pessoa. No começo: moletom cinza com capuz, mochila velha, segurando dois sorvetes de palito. No fim: terno azul-marinho, sem gravata, relógio discreto, calmo, com meio sorriso.
 - **BIA:** moça de uns 22 anos, cabelo castanho comprido e ondulado, vestido rosa claro. É simpática, mas interesseira.
@@ -66,7 +104,7 @@
 É ficção: o vídeo não cita preço nem pessoa real. A marca "Lamborghini" aparece só na fala. Na imagem, o carro não tem logo.
 
 ## Notas de pronúncia
-- "Zion" se fala "Záion" (a confirmar com a pessoa) e "Lamborghini" se fala "Lamborguíni".
+- "Zion" se fala "Záion" (confirmado pela pessoa em 13/12) e "Lamborghini" se fala "Lamborguíni".
 - "busão" e "MOEDA" ficam normais.
 - As falas são conferidas pelo Whisper depois da geração (`voz/confere_falas.py`).
 

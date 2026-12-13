@@ -1,0 +1,240 @@
+{
+ "vozes": {
+  "zion": {
+   "ref": "<gravação da voz da pessoa, ~10 s, 24 kHz mono: fica fora do repositório>",
+   "exag": 0.5,
+   "cfg": 0.5
+  },
+  "bia": {
+   "ref": "<kokoro_fala.py pf_dora (texto neutro de 12 s) com +2,5 semitons: bia_ref_mais2.5.wav>",
+   "exag": 0.6,
+   "cfg": 0.4
+  },
+  "thiago": {
+   "ref": null,
+   "exag": 0.65,
+   "cfg": 0.4
+  }
+ },
+ "gap": 0.15,
+ "falas": [
+  {
+   "i": 1,
+   "quem": "bia",
+   "legenda": "Não te quero mais, Zion.",
+   "falado": "Não te quero mais, Záion.",
+   "exag": 0.6,
+   "cfg": 0.4,
+   "pausa": 0.3,
+   "seed": 1
+  },
+  {
+   "i": 2,
+   "quem": "zion",
+   "legenda": "Bia... por favor. Eu faço qualquer coisa.",
+   "falado": "Bia... por favor. Eu faço qualquer coisa.",
+   "exag": 0.8,
+   "cfg": 0.3,
+   "pausa": 0.3
+  },
+  {
+   "i": 3,
+   "quem": "bia",
+   "legenda": "Olha pra você. Chinelo, roupa rasgada...",
+   "falado": "Olha pra você. Chinelo, roupa rasgada...",
+   "exag": 0.7,
+   "cfg": 0.35,
+   "pausa": 0.2
+  },
+  {
+   "i": 4,
+   "quem": "bia",
+   "legenda": "Eu troquei você por ele!",
+   "falado": "Eu troquei você por ele!",
+   "exag": 0.75,
+   "cfg": 0.35,
+   "pausa": 0.3,
+   "seed": 1
+  },
+  {
+   "i": 5,
+   "quem": "thiago",
+   "legenda": "Foi mal, parceiro. Ela merece coisa melhor.",
+   "falado": "Foi mal, parceiro. Ela merece coisa melhor.",
+   "exag": 0.65,
+   "cfg": 0.4,
+   "pausa": 0.2
+  },
+  {
+   "i": 6,
+   "quem": "thiago",
+   "legenda": "Toma. Pro busão.",
+   "falado": "Toma. Pro busão.",
+   "exag": 0.7,
+   "cfg": 0.35,
+   "pausa": 1.2
+  },
+  {
+   "i": 7,
+   "quem": "zion",
+   "legenda": "Pode rir. Um dia vocês vão lembrar desse dia.",
+   "falado": "Pode rir. Um dia vocês vão lembrar desse dia.",
+   "exag": 0.5,
+   "cfg": 0.5,
+   "pausa": 1.0
+  },
+  {
+   "i": 8,
+   "quem": "zion",
+   "legenda": "Naquele dia, eu guardei essa moeda.",
+   "falado": "Naquele dia, eu guardei essa moeda.",
+   "exag": 0.45,
+   "cfg": 0.5,
+   "pausa": 0.5
+  },
+  {
+   "i": 9,
+   "quem": "zion",
+   "legenda": "Trabalhei de dia. Estudei de madrugada.",
+   "falado": "Trabalhei de dia. Estudei de madrugada.",
+   "exag": 0.45,
+   "cfg": 0.5,
+   "pausa": 0.3
+  },
+  {
+   "i": 10,
+   "quem": "zion",
+   "legenda": "Vendi brigadeiro, consertei celular, aprendi a programar.",
+   "falado": "Vendi brigadeiro, consertei celular, aprendi a programar.",
+   "exag": 0.45,
+   "cfg": 0.5,
+   "pausa": 0.3,
+   "seed": 1
+  },
+  {
+   "i": 11,
+   "quem": "zion",
+   "legenda": "Caí, levantei... e abri a minha própria empresa.",
+   "falado": "Caí, levantei... e abri a minha própria empresa.",
+   "exag": 0.45,
+   "cfg": 0.5,
+   "pausa": 0.6
+  },
+  {
+   "i": 12,
+   "quem": "zion",
+   "legenda": "E eles lembraram... três anos depois.",
+   "falado": "E eles lembraram... três anos depois.",
+   "exag": 0.45,
+   "cfg": 0.5,
+   "pausa": 2.0
+  },
+  {
+   "i": 13,
+   "quem": "bia",
+   "legenda": "Meu Deus... uma Lamborghini!",
+   "falado": "Meu Deus, uma Lamborguíni!",
+   "exag": 0.8,
+   "cfg": 0.35,
+   "pausa": 2.0
+  },
+  {
+   "i": 14,
+   "quem": "bia",
+   "legenda": "Zion?! É você?",
+   "falado": "Záion?! É você?",
+   "exag": 0.75,
+   "cfg": 0.35,
+   "pausa": 0.3
+  },
+  {
+   "i": 15,
+   "quem": "zion",
+   "legenda": "Oi, Bia. Quanto tempo.",
+   "falado": "Oi, Bia. Quanto tempo.",
+   "exag": 0.45,
+   "cfg": 0.5,
+   "pausa": 0.3
+  },
+  {
+   "i": 16,
+   "quem": "bia",
+   "legenda": "Nossa, você tá diferente... A gente podia conversar, né?",
+   "falado": "Nossa, você tá diferente... A gente podia conversar, né?",
+   "exag": 0.6,
+   "cfg": 0.4,
+   "pausa": 0.3
+  },
+  {
+   "i": 17,
+   "quem": "zion",
+   "legenda": "Agora não dá. Tô esperando o manobrista.",
+   "falado": "Agora não dá. Tô esperando o manobrista.",
+   "exag": 0.45,
+   "cfg": 0.5,
+   "pausa": 0.5
+  },
+  {
+   "i": 18,
+   "quem": "thiago",
+   "legenda": "Boa noite, senhor! Posso estacionar pro senhor?",
+   "falado": "Boa noite, senhor! Posso estacionar pro senhor?",
+   "exag": 0.6,
+   "cfg": 0.45,
+   "pausa": 1.5
+  },
+  {
+   "i": 19,
+   "quem": "bia",
+   "legenda": "Thiago?! Você é manobrista?",
+   "falado": "Thiago?! Você é manobrista?",
+   "exag": 0.75,
+   "cfg": 0.35,
+   "pausa": 0.3
+  },
+  {
+   "i": 20,
+   "quem": "bia",
+   "legenda": "E aquele terno chique?",
+   "falado": "E aquele terno chique?",
+   "exag": 0.65,
+   "cfg": 0.4,
+   "pausa": 0.3
+  },
+  {
+   "i": 21,
+   "quem": "thiago",
+   "legenda": "Era... alugado.",
+   "falado": "Era... alugado.",
+   "exag": 0.5,
+   "cfg": 0.5,
+   "pausa": 0.6
+  },
+  {
+   "i": 22,
+   "quem": "zion",
+   "legenda": "Toma. Pro busão.",
+   "falado": "Toma. Pro busão.",
+   "exag": 0.5,
+   "cfg": 0.5,
+   "pausa": 0.4
+  },
+  {
+   "i": 23,
+   "quem": "zion",
+   "legenda": "E cuidado com o carro, que esse aqui é meu.",
+   "falado": "E cuidado com o carro, que esse aqui é meu.",
+   "exag": 0.5,
+   "cfg": 0.5,
+   "pausa": 1.5
+  },
+  {
+   "i": 24,
+   "quem": "zion",
+   "legenda": "Comenta MOEDA se você já foi trocado... e segue pra mais histórias.",
+   "falado": "Comenta moeda se você já foi trocado... e segue pra mais histórias.",
+   "exag": 0.55,
+   "cfg": 0.45
+  }
+ ]
+}
