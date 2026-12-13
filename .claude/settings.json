@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "voice-studio": {
+      "source": {
+        "source": "github",
+        "repo": "nathanramorim/voice-studio"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "voice-studio@voice-studio": true
+  }
+}
