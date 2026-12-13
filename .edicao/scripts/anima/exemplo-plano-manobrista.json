@@ -1,0 +1,1469 @@
+{
+ "fps": 30,
+ "trabalho": "<scratchpad>/manobrista/montagem/trab",
+ "imagens": "<scratchpad>/manobrista/imagens_ia",
+ "anima": "<scratchpad>/manobrista/anima/anima.py",
+ "narr": "<scratchpad>/manobrista/voz/saida/narr.json",
+ "voz": "<scratchpad>/manobrista/voz/saida/narracao.wav",
+ "tomadas": [
+  {
+   "nome": "termino",
+   "q0": 0,
+   "q1": 677,
+   "json": "<scratchpad>/manobrista/cena_termino/cena_v03.json"
+  },
+  {
+   "nome": "s08_moeda",
+   "q0": 677,
+   "q1": 783,
+   "img": "s08_moeda",
+   "de": [
+    384,
+    672,
+    1344
+   ],
+   "ate": [
+    378,
+    640,
+    900
+   ],
+   "paralaxe": 5,
+   "foco": 0.58,
+   "chuva": {
+    "ini": 0,
+    "fim": 99,
+    "gotas": 220,
+    "vel": 2400,
+    "inclina": 0.12
+   },
+   "corpo": [
+    {
+     "c": [
+      400,
+      650
+     ],
+     "eixos": [
+      190,
+      270
+     ],
+     "prof_min": 0.45,
+     "dy": 1.2,
+     "periodo": 3.0
+    }
+   ]
+  },
+  {
+   "nome": "m01_trabalho",
+   "q0": 783,
+   "q1": 822,
+   "img": "m01_trabalho",
+   "de": [
+    384,
+    700,
+    1344
+   ],
+   "ate": [
+    384,
+    640,
+    1150
+   ],
+   "paralaxe": 6,
+   "foco": 0.85,
+   "corpo": [
+    {
+     "c": [
+      384,
+      760
+     ],
+     "eixos": [
+      300,
+      600
+     ],
+     "prof_min": 0.7,
+     "dy": 3.0,
+     "periodo": 0.9
+    }
+   ]
+  },
+  {
+   "nome": "m02_estudo",
+   "q0": 822,
+   "q1": 874,
+   "img": "m02_estudo",
+   "de": [
+    384,
+    700,
+    1344
+   ],
+   "ate": [
+    420,
+    720,
+    1050
+   ],
+   "paralaxe": 4,
+   "foco": 0.5,
+   "corpo": [
+    {
+     "c": [
+      470,
+      700
+     ],
+     "eixos": [
+      170,
+      200
+     ],
+     "prof_min": 0.4,
+     "dy": 0.8,
+     "periodo": 3.4
+    },
+    {
+     "nome": "mao_escreve",
+     "tipo": "balanco",
+     "c": [
+      330,
+      870
+     ],
+     "eixos": [
+      40,
+      30
+     ],
+     "dx": 1.5,
+     "dy": 0.8,
+     "periodo": 0.3
+    }
+   ]
+  },
+  {
+   "nome": "m03_brigadeiro",
+   "q0": 874,
+   "q1": 926,
+   "img": "m03_brigadeiro",
+   "de": [
+    384,
+    672,
+    1344
+   ],
+   "ate": [
+    390,
+    560,
+    1100
+   ],
+   "paralaxe": 6,
+   "foco": 0.85,
+   "corpo": [
+    {
+     "c": [
+      384,
+      760
+     ],
+     "eixos": [
+      300,
+      500
+     ],
+     "prof_min": 0.6,
+     "dy": 1.0,
+     "periodo": 2.4
+    }
+   ],
+   "mascaras": {
+    "mao_doce": {
+     "tipo": "elipse",
+     "c": [
+      330,
+      790
+     ],
+     "eixos": [
+      60,
+      60
+     ],
+     "pena": 0.5
+    }
+   },
+   "movimentos": [
+    {
+     "tipo": "golpe",
+     "mascara": "mao_doce",
+     "dx": 2,
+     "dy": -3,
+     "quando": [
+      0.25
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "m04_celular",
+   "q0": 926,
+   "q1": 974,
+   "img": "m04_celular",
+   "de": [
+    384,
+    700,
+    1344
+   ],
+   "ate": [
+    400,
+    760,
+    1000
+   ],
+   "paralaxe": 4,
+   "foco": 0.36,
+   "corpo": [
+    {
+     "c": [
+      520,
+      760
+     ],
+     "eixos": [
+      230,
+      270
+     ],
+     "prof_min": 0.25,
+     "dy": 0.8,
+     "periodo": 3.2
+    },
+    {
+     "nome": "maos_conserta",
+     "tipo": "balanco",
+     "c": [
+      300,
+      870
+     ],
+     "eixos": [
+      70,
+      50
+     ],
+     "dx": 1.2,
+     "dy": 0.6,
+     "periodo": 0.45
+    }
+   ]
+  },
+  {
+   "nome": "m05_programa",
+   "q0": 974,
+   "q1": 1040,
+   "img": "m05_programa",
+   "de": [
+    384,
+    680,
+    1344
+   ],
+   "ate": [
+    392,
+    610,
+    1000
+   ],
+   "paralaxe": 4,
+   "foco": 0.38,
+   "corpo": [
+    {
+     "c": [
+      480,
+      820
+     ],
+     "eixos": [
+      240,
+      260
+     ],
+     "prof_min": 0.2,
+     "dy": 0.9,
+     "periodo": 2.8
+    },
+    {
+     "nome": "maos_digitam",
+     "tipo": "balanco",
+     "c": [
+      320,
+      1030
+     ],
+     "eixos": [
+      110,
+      50
+     ],
+     "dx": 0.6,
+     "dy": 1.2,
+     "periodo": 0.22
+    }
+   ]
+  },
+  {
+   "nome": "m06_levanta",
+   "q0": 1040,
+   "q1": 1100,
+   "img": "m06_levanta",
+   "de": [
+    384,
+    760,
+    1344
+   ],
+   "ate": [
+    420,
+    560,
+    1050
+   ],
+   "paralaxe": 5,
+   "foco": 0.48,
+   "chuva": {
+    "ini": 0,
+    "fim": 99,
+    "gotas": 260,
+    "vel": 2600,
+    "inclina": 0.1
+   },
+   "mascaras": {
+    "tronco_sobe": {
+     "tipo": "elipse",
+     "c": [
+      400,
+      520
+     ],
+     "eixos": [
+      270,
+      400
+     ],
+     "pena": 0.45,
+     "prof_min": 0.3,
+     "corte_y": [
+      800,
+      960
+     ]
+    },
+    "moeda_ar": {
+     "tipo": "elipse",
+     "c": [
+      633,
+      455
+     ],
+     "eixos": [
+      42,
+      42
+     ],
+     "pena": 0.5
+    }
+   },
+   "movimentos": [
+    {
+     "tipo": "inclina",
+     "mascara": "tronco_sobe",
+     "dx": 0,
+     "dy": -6,
+     "quando": [
+      [
+       0.15,
+       9
+      ]
+     ]
+    },
+    {
+     "tipo": "respira",
+     "mascara": "moeda_ar",
+     "dx": 0,
+     "dy": 2.5,
+     "periodo": 1.1
+    }
+   ]
+  },
+  {
+   "nome": "m07_empresa",
+   "q0": 1100,
+   "q1": 1177,
+   "img": "m07_empresa",
+   "de": [
+    384,
+    760,
+    1344
+   ],
+   "ate": [
+    392,
+    650,
+    1060
+   ],
+   "paralaxe": 6,
+   "foco": 0.8,
+   "corpo": [
+    {
+     "c": [
+      384,
+      820
+     ],
+     "eixos": [
+      230,
+      430
+     ],
+     "prof_min": 0.55,
+     "dy": 1.1,
+     "periodo": 3.0
+    }
+   ]
+  },
+  {
+   "nome": "b01_bia_porta",
+   "q0": 1177,
+   "q1": 1263,
+   "img": "b01_bia_porta",
+   "de": [
+    384,
+    672,
+    1344
+   ],
+   "ate": [
+    310,
+    700,
+    1120
+   ],
+   "paralaxe": 6,
+   "foco": 0.6,
+   "poeira": true,
+   "corpo": [
+    {
+     "c": [
+      205,
+      790
+     ],
+     "eixos": [
+      95,
+      240
+     ],
+     "prof_min": 0.45,
+     "dy": 0.8,
+     "periodo": 3.6
+    }
+   ]
+  },
+  {
+   "nome": "b02_carro",
+   "q0": 1263,
+   "q1": 1327,
+   "img": "b02_carro_limpo",
+   "de": [
+    384,
+    760,
+    1344
+   ],
+   "ate": [
+    330,
+    790,
+    1000
+   ],
+   "paralaxe": 7,
+   "foco": 0.32,
+   "poeira": true,
+   "mascaras": {
+    "carro": {
+     "tipo": "elipse",
+     "c": [
+      290,
+      800
+     ],
+     "eixos": [
+      300,
+      140
+     ],
+     "pena": 0.35,
+     "prof_min": 0.22
+    }
+   },
+   "movimentos": [
+    {
+     "tipo": "golpe",
+     "mascara": "carro",
+     "dx": -2,
+     "dy": 3,
+     "quando": [
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "b03_bia_uau",
+   "q0": 1327,
+   "q1": 1395,
+   "img": "b03_bia_uau",
+   "de": [
+    384,
+    700,
+    1344
+   ],
+   "ate": [
+    382,
+    610,
+    1000
+   ],
+   "paralaxe": 5,
+   "foco": 0.75,
+   "fala": [
+    {
+     "quem": "bia",
+     "boca": [
+      378,
+      603
+     ],
+     "larg": 80,
+     "dy": 5.0
+    }
+   ],
+   "corpo": [
+    {
+     "c": [
+      384,
+      860
+     ],
+     "eixos": [
+      230,
+      330
+     ],
+     "prof_min": 0.5,
+     "dy": 1.2,
+     "periodo": 2.6
+    }
+   ],
+   "quadros_teste": [
+    0.3,
+    0.42,
+    0.55,
+    1.4,
+    1.62
+   ]
+  },
+  {
+   "nome": "b04_chegada",
+   "q0": 1395,
+   "q1": 1453,
+   "img": "z_chegada_limpo",
+   "de": [
+    384,
+    700,
+    1344
+   ],
+   "ate": [
+    430,
+    580,
+    1060
+   ],
+   "paralaxe": 6,
+   "foco": 0.6,
+   "corpo": [
+    {
+     "c": [
+      380,
+      660
+     ],
+     "eixos": [
+      160,
+      330
+     ],
+     "prof_min": 0.45,
+     "dy": 1.0,
+     "periodo": 3.4
+    },
+    {
+     "nome": "bia_fundo",
+     "tipo": "respira",
+     "c": [
+      580,
+      640
+     ],
+     "eixos": [
+      70,
+      160
+     ],
+     "dy": 1.2,
+     "periodo": 1.3
+    }
+   ]
+  },
+  {
+   "nome": "b05_bia_evoce",
+   "q0": 1453,
+   "q1": 1515,
+   "img": "b05_bia_evoce",
+   "de": [
+    330,
+    640,
+    1100
+   ],
+   "ate": [
+    420,
+    570,
+    960
+   ],
+   "paralaxe": 6,
+   "foco": 0.8,
+   "corpo": [
+    {
+     "c": [
+      290,
+      900
+     ],
+     "eixos": [
+      230,
+      360
+     ],
+     "prof_min": 0.55,
+     "dy": 1.0,
+     "periodo": 2.2
+    }
+   ],
+   "mascaras": {
+    "cabeca_b05": {
+     "tipo": "elipse",
+     "c": [
+      300,
+      560
+     ],
+     "eixos": [
+      150,
+      170
+     ],
+     "pena": 0.5,
+     "prof_min": 0.55
+    }
+   },
+   "movimentos": [
+    {
+     "tipo": "risada",
+     "mascara": "cabeca_b05",
+     "dx": 0,
+     "dy": -1.4,
+     "freq": 3.0,
+     "quando": [
+      [
+       0.17,
+       1.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "b06_zion_oi",
+   "q0": 1515,
+   "q1": 1598,
+   "img": "b06_zion_oi",
+   "de": [
+    384,
+    720,
+    1344
+   ],
+   "ate": [
+    372,
+    430,
+    760
+   ],
+   "paralaxe": 5,
+   "foco": 0.6,
+   "fala": [
+    {
+     "quem": "zion",
+     "boca": [
+      368,
+      360
+     ],
+     "larg": 48
+    }
+   ],
+   "corpo": [
+    {
+     "c": [
+      380,
+      640
+     ],
+     "eixos": [
+      160,
+      330
+     ],
+     "prof_min": 0.45,
+     "dy": 1.0,
+     "periodo": 3.4
+    }
+   ],
+   "quadros_teste": [
+    0.4,
+    0.6,
+    1.0
+   ]
+  },
+  {
+   "nome": "b07_bia_flerte",
+   "q0": 1598,
+   "q1": 1725,
+   "img": "b07_bia_flerte",
+   "de": [
+    384,
+    640,
+    1200
+   ],
+   "ate": [
+    362,
+    460,
+    780
+   ],
+   "paralaxe": 5,
+   "foco": 0.7,
+   "fala": [
+    {
+     "quem": "bia",
+     "boca": [
+      348,
+      410
+     ],
+     "larg": 54
+    }
+   ],
+   "corpo": [
+    {
+     "nome": "quadril",
+     "tipo": "balanco",
+     "c": [
+      370,
+      780
+     ],
+     "eixos": [
+      180,
+      380
+     ],
+     "prof_min": 0.45,
+     "dx": 2.0,
+     "dy": 0,
+     "periodo": 2.4
+    },
+    {
+     "nome": "mao_cabelo",
+     "tipo": "balanco",
+     "c": [
+      575,
+      420
+     ],
+     "eixos": [
+      55,
+      65
+     ],
+     "dx": 1.8,
+     "dy": 1.2,
+     "periodo": 0.9
+    }
+   ],
+   "quadros_teste": [
+    0.5,
+    1.2,
+    2.5
+   ]
+  },
+  {
+   "nome": "b08_zion_relogio",
+   "q0": 1725,
+   "q1": 1883,
+   "img": "b08_zion_relogio",
+   "paralaxe": 5,
+   "foco": 0.2,
+   "tomadas": [
+    {
+     "ini": 0,
+     "fim": 2.1,
+     "de": [
+      384,
+      600,
+      1080
+     ],
+     "ate": [
+      380,
+      500,
+      860
+     ]
+    },
+    {
+     "ini": 2.1,
+     "fim": 3.4,
+     "de": [
+      415,
+      800,
+      520
+     ],
+     "ate": [
+      418,
+      790,
+      470
+     ],
+     "paralaxe": 3
+    },
+    {
+     "ini": 3.4,
+     "fim": 5.2667,
+     "de": [
+      385,
+      560,
+      900
+     ],
+     "ate": [
+      380,
+      520,
+      780
+     ]
+    }
+   ],
+   "fala": [
+    {
+     "quem": "zion",
+     "boca": [
+      378,
+      455
+     ],
+     "larg": 55
+    }
+   ],
+   "corpo": [
+    {
+     "c": [
+      380,
+      700
+     ],
+     "eixos": [
+      200,
+      360
+     ],
+     "prof_min": 0.16,
+     "dy": 1.0,
+     "periodo": 3.4
+    }
+   ],
+   "quadros_teste": [
+    1.0,
+    2.5,
+    4.2
+   ]
+  },
+  {
+   "nome": "b09_thiago_corre",
+   "q0": 1883,
+   "q1": 1980,
+   "img": "b09_thiago_corre",
+   "de": [
+    384,
+    740,
+    1344
+   ],
+   "ate": [
+    384,
+    580,
+    920
+   ],
+   "paralaxe": 7,
+   "foco": 0.6,
+   "fala": [
+    {
+     "quem": "thiago",
+     "boca": [
+      381,
+      538
+     ],
+     "larg": 60
+    }
+   ],
+   "corpo": [
+    {
+     "nome": "corre",
+     "c": [
+      380,
+      780
+     ],
+     "eixos": [
+      270,
+      580
+     ],
+     "prof_min": 0.4,
+     "dy": 3.5,
+     "periodo": 0.55
+    },
+    {
+     "nome": "mao_aberta",
+     "tipo": "balanco",
+     "c": [
+      570,
+      700
+     ],
+     "eixos": [
+      60,
+      60
+     ],
+     "dx": 2.5,
+     "dy": -1.5,
+     "periodo": 1.1
+    }
+   ],
+   "quadros_teste": [
+    0.6,
+    1.5,
+    2.4
+   ]
+  },
+  {
+   "nome": "b10_thiago_congela",
+   "q0": 1980,
+   "q1": 2033,
+   "img": "b10_thiago_congela",
+   "de": [
+    330,
+    600,
+    1180
+   ],
+   "ate": [
+    262,
+    470,
+    760
+   ],
+   "paralaxe": 4,
+   "foco": 0.74,
+   "corpo": [
+    {
+     "nome": "bia_susto",
+     "tipo": "respira",
+     "c": [
+      540,
+      700
+     ],
+     "eixos": [
+      110,
+      300
+     ],
+     "prof_min": 0.45,
+     "dy": 1.0,
+     "periodo": 1.0
+    }
+   ],
+   "mascaras": {
+    "thiago_treme": {
+     "tipo": "elipse",
+     "c": [
+      250,
+      640
+     ],
+     "eixos": [
+      190,
+      430
+     ],
+     "pena": 0.4,
+     "prof_min": 0.6
+    }
+   },
+   "movimentos": [
+    {
+     "tipo": "risada",
+     "mascara": "thiago_treme",
+     "dx": 1.2,
+     "dy": 0,
+     "freq": 5.0,
+     "quando": [
+      [
+       0.1,
+       9
+      ]
+     ]
+    }
+   ],
+   "lagrimas": [
+    {
+     "caminho": [
+      [
+       219,
+       425
+      ],
+      [
+       218,
+       445
+      ],
+      [
+       217,
+       465
+      ],
+      [
+       216,
+       487
+      ]
+     ],
+     "raio": 3.2,
+     "periodo": 1.5,
+     "fase": 0.0,
+     "quando": [
+      [
+       0,
+       9
+      ]
+     ]
+    },
+    {
+     "caminho": [
+      [
+       330,
+       440
+      ],
+      [
+       330,
+       456
+      ],
+      [
+       329,
+       471
+      ],
+      [
+       328,
+       487
+      ]
+     ],
+     "raio": 2.6,
+     "periodo": 1.9,
+     "fase": 0.6,
+     "quando": [
+      [
+       0,
+       9
+      ]
+     ]
+    }
+   ],
+   "quadros_teste": [
+    0.6,
+    1.2
+   ]
+  },
+  {
+   "nome": "b11_bia_aponta",
+   "q0": 2033,
+   "q1": 2115,
+   "img": "b11_bia_aponta",
+   "de": [
+    384,
+    650,
+    1160
+   ],
+   "ate": [
+    372,
+    570,
+    900
+   ],
+   "paralaxe": 5,
+   "foco": 0.38,
+   "fala": [
+    {
+     "quem": "bia",
+     "boca": [
+      378,
+      540
+     ],
+     "larg": 64,
+     "dy": 4.5
+    }
+   ],
+   "corpo": [
+    {
+     "c": [
+      380,
+      880
+     ],
+     "eixos": [
+      240,
+      380
+     ],
+     "prof_min": 0.25,
+     "dy": 1.2,
+     "periodo": 1.8
+    }
+   ],
+   "mascaras": {
+    "dedo_aponta": {
+     "tipo": "elipse",
+     "c": [
+      212,
+      700
+     ],
+     "eixos": [
+      75,
+      85
+     ],
+     "pena": 0.5
+    }
+   },
+   "movimentos": [
+    {
+     "tipo": "golpe",
+     "mascara": "dedo_aponta",
+     "dx": -3,
+     "dy": 2,
+     "quando": [
+      0.15,
+      1.45
+     ]
+    }
+   ],
+   "quadros_teste": [
+    0.3,
+    0.9,
+    1.6
+   ]
+  },
+  {
+   "nome": "b12_bia_bracos",
+   "q0": 2115,
+   "q1": 2177,
+   "img": "b12_bia_bracos",
+   "de": [
+    384,
+    650,
+    1150
+   ],
+   "ate": [
+    390,
+    530,
+    860
+   ],
+   "paralaxe": 5,
+   "foco": 0.86,
+   "fala": [
+    {
+     "quem": "bia",
+     "boca": [
+      390,
+      510
+     ],
+     "larg": 60
+    }
+   ],
+   "corpo": [
+    {
+     "c": [
+      390,
+      820
+     ],
+     "eixos": [
+      220,
+      360
+     ],
+     "prof_min": 0.55,
+     "dy": 1.4,
+     "periodo": 2.6
+    }
+   ],
+   "mascaras": {
+    "cabeca_b12": {
+     "tipo": "elipse",
+     "c": [
+      390,
+      430
+     ],
+     "eixos": [
+      140,
+      170
+     ],
+     "pena": 0.5,
+     "prof_min": 0.55
+    }
+   },
+   "movimentos": [
+    {
+     "tipo": "inclina",
+     "mascara": "cabeca_b12",
+     "dx": 2.5,
+     "dy": 0.5,
+     "quando": [
+      [
+       0.9,
+       9
+      ]
+     ]
+    }
+   ],
+   "quadros_teste": [
+    0.5,
+    1.2
+   ]
+  },
+  {
+   "nome": "b13_thiago_alugado",
+   "q0": 2177,
+   "q1": 2238,
+   "img": "b13_thiago_alugado",
+   "de": [
+    384,
+    640,
+    1150
+   ],
+   "ate": [
+    352,
+    530,
+    860
+   ],
+   "paralaxe": 5,
+   "foco": 0.78,
+   "fala": [
+    {
+     "quem": "thiago",
+     "boca": [
+      338,
+      512
+     ],
+     "larg": 60
+    }
+   ],
+   "corpo": [
+    {
+     "c": [
+      380,
+      820
+     ],
+     "eixos": [
+      230,
+      380
+     ],
+     "prof_min": 0.5,
+     "dy": 1.0,
+     "periodo": 2.8
+    },
+    {
+     "nome": "coca_cabeca",
+     "tipo": "balanco",
+     "c": [
+      520,
+      390
+     ],
+     "eixos": [
+      60,
+      60
+     ],
+     "dx": 2.0,
+     "dy": 1.0,
+     "periodo": 0.35
+    }
+   ],
+   "quadros_teste": [
+    0.4,
+    1.0
+   ]
+  },
+  {
+   "nome": "b14_chave_moeda",
+   "q0": 2238,
+   "q1": 2300,
+   "img": "b14_chave_moeda",
+   "de": [
+    384,
+    700,
+    1344
+   ],
+   "ate": [
+    405,
+    760,
+    900
+   ],
+   "paralaxe": 6,
+   "foco": 0.45,
+   "mascaras": {
+    "mao_chave": {
+     "tipo": "elipse",
+     "c": [
+      350,
+      600
+     ],
+     "eixos": [
+      130,
+      110
+     ],
+     "pena": 0.45
+    }
+   },
+   "movimentos": [
+    {
+     "tipo": "inclina",
+     "mascara": "mao_chave",
+     "dx": 1.5,
+     "dy": 7,
+     "quando": [
+      [
+       0.25,
+       9
+      ]
+     ]
+    }
+   ],
+   "corpo": [
+    {
+     "nome": "palma",
+     "tipo": "respira",
+     "c": [
+      430,
+      810
+     ],
+     "eixos": [
+      130,
+      70
+     ],
+     "dy": 0.8,
+     "periodo": 2.0
+    }
+   ],
+   "quadros_teste": [
+    0.5,
+    1.2
+   ]
+  },
+  {
+   "nome": "b15_zion_entra",
+   "q0": 2300,
+   "q1": 2409,
+   "img": "b15_zion_entra",
+   "de": [
+    384,
+    700,
+    1344
+   ],
+   "ate": [
+    398,
+    440,
+    820
+   ],
+   "paralaxe": 8,
+   "foco": 0.32,
+   "fala": [
+    {
+     "quem": "zion",
+     "boca": [
+      370,
+      340
+     ],
+     "larg": 48
+    }
+   ],
+   "corpo": [
+    {
+     "nome": "anda",
+     "c": [
+      420,
+      660
+     ],
+     "eixos": [
+      120,
+      360
+     ],
+     "prof_min": 0.28,
+     "dy": 1.8,
+     "periodo": 0.95
+    }
+   ],
+   "quadros_teste": [
+    0.5,
+    1.8,
+    3.0
+   ]
+  },
+  {
+   "nome": "b16_zion_satisfeito",
+   "q0": 2409,
+   "q1": 2446,
+   "img": "b16_zion_satisfeito",
+   "de": [
+    384,
+    700,
+    1344
+   ],
+   "ate": [
+    392,
+    640,
+    1160
+   ],
+   "paralaxe": 5,
+   "foco": 0.4,
+   "poeira": true,
+   "corpo": [
+    {
+     "nome": "suspiro",
+     "c": [
+      400,
+      760
+     ],
+     "eixos": [
+      240,
+      360
+     ],
+     "prof_min": 0.25,
+     "dy": -2.2,
+     "periodo": 2.6,
+     "fase": -1.57
+    }
+   ]
+  },
+  {
+   "nome": "b17_zion_cta",
+   "q0": 2446,
+   "q1": 2655,
+   "img": "b17_zion_cta",
+   "de": [
+    384,
+    690,
+    1344
+   ],
+   "ate": [
+    392,
+    560,
+    920
+   ],
+   "paralaxe": 5,
+   "foco": 0.48,
+   "poeira": true,
+   "fala": [
+    {
+     "quem": "zion",
+     "boca": [
+      395,
+      545
+     ],
+     "larg": 90,
+     "dy": 5.5
+    }
+   ],
+   "corpo": [
+    {
+     "c": [
+      420,
+      860
+     ],
+     "eixos": [
+      300,
+      420
+     ],
+     "prof_min": 0.3,
+     "dy": 1.2,
+     "periodo": 3.2
+    },
+    {
+     "nome": "mao_moeda",
+     "tipo": "balanco",
+     "c": [
+      210,
+      590
+     ],
+     "eixos": [
+      70,
+      80
+     ],
+     "dx": 1.6,
+     "dy": -1.2,
+     "periodo": 1.6
+    }
+   ],
+   "cartoes": [
+    {
+     "ini": 6.35,
+     "fim": 6.9667,
+     "escurece": 1.0
+    }
+   ],
+   "quadros_teste": [
+    0.5,
+    2.0,
+    4.0,
+    6.2,
+    6.6
+   ]
+  }
+ ]
+}
