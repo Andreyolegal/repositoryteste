@@ -9,10 +9,10 @@
  },
  "etapas": {
   "engenhariareversa": "concluido",
-  "roteiro": "aguardando_aprovacao",
-  "narracao": "pendente",
-  "imagens": "pendente",
-  "cenas": "pendente",
+  "roteiro": "concluido",
+  "narracao": "aguardando_aprovacao",
+  "imagens": "em_andamento",
+  "cenas": "em_andamento",
   "montar": "pendente",
   "som": "pendente",
   "entrega": "pendente"
