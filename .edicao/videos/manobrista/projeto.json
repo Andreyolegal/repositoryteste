@@ -278,7 +278,7 @@
   "titulo": "A moeda do busão",
   "formato": "animação 3D estilo Pixar por IA, 9:16, diálogo com legenda; protagonista = avatar da pessoa",
   "vozes": {
-   "colfter": "a definir na /narracao (sugestão: cópia da voz da pessoa, Chatterbox)",
+   "zion": "a definir na /narracao (sugestão: cópia da voz da pessoa, Chatterbox)",
    "bia": "voz feminina (a definir)",
    "thiago": "voz debochada (a definir)"
   },
@@ -286,13 +286,13 @@
    {
     "i": 1,
     "quem": "bia",
-    "legenda": "Desculpa, Colfter... mas eu vou ficar com o Thiago.",
-    "falado": "Desculpa, Cólfter... mas eu vou ficar com o Thiago.",
+    "legenda": "Desculpa, Zion... mas eu vou ficar com o Thiago.",
+    "falado": "Desculpa, Záion... mas eu vou ficar com o Thiago.",
     "pausa_depois": 0
    },
    {
     "i": 2,
-    "quem": "colfter",
+    "quem": "zion",
     "legenda": "O Thiago? Mas por quê?",
     "falado": "O Thiago? Mas por quê?",
     "pausa_depois": 0
@@ -320,28 +320,28 @@
    },
    {
     "i": 6,
-    "quem": "colfter",
+    "quem": "zion",
     "legenda": "Naquele dia, eu guardei essa moeda.",
     "falado": "Naquele dia, eu guardei essa moeda.",
     "pausa_depois": 0
    },
    {
     "i": 7,
-    "quem": "colfter",
+    "quem": "zion",
     "legenda": "Trabalhei de dia. Estudei de madrugada.",
     "falado": "Trabalhei de dia. Estudei de madrugada.",
     "pausa_depois": 0
    },
    {
     "i": 8,
-    "quem": "colfter",
+    "quem": "zion",
     "legenda": "Vendi brigadeiro, consertei celular, aprendi a programar.",
     "falado": "Vendi brigadeiro, consertei celular, aprendi a programar.",
     "pausa_depois": 0
    },
    {
     "i": 9,
-    "quem": "colfter",
+    "quem": "zion",
     "legenda": "Caí, levantei... e abri a minha própria empresa.",
     "falado": "Caí, levantei... e abri a minha própria empresa.",
     "pausa_depois": 4.5
@@ -356,13 +356,13 @@
    {
     "i": 11,
     "quem": "bia",
-    "legenda": "Colfter?! É você?",
-    "falado": "Cólfter?! É você?",
+    "legenda": "Zion?! É você?",
+    "falado": "Záion?! É você?",
     "pausa_depois": 0
    },
    {
     "i": 12,
-    "quem": "colfter",
+    "quem": "zion",
     "legenda": "Oi, Bia. Quanto tempo.",
     "falado": "Oi, Bia. Quanto tempo.",
     "pausa_depois": 0
@@ -376,7 +376,7 @@
    },
    {
     "i": 14,
-    "quem": "colfter",
+    "quem": "zion",
     "legenda": "Agora não dá. Tô esperando o manobrista.",
     "falado": "Agora não dá. Tô esperando o manobrista.",
     "pausa_depois": 0
@@ -411,21 +411,21 @@
    },
    {
     "i": 19,
-    "quem": "colfter",
+    "quem": "zion",
     "legenda": "Toma. Pro busão.",
     "falado": "Toma. Pro busão.",
     "pausa_depois": 0
    },
    {
     "i": 20,
-    "quem": "colfter",
+    "quem": "zion",
     "legenda": "E cuidado com o carro, que esse aqui é meu.",
     "falado": "E cuidado com o carro, que esse aqui é meu.",
     "pausa_depois": 2.0
    },
    {
     "i": 21,
-    "quem": "colfter",
+    "quem": "zion",
     "legenda": "Comenta MOEDA se você já foi trocado... e segue pra mais histórias.",
     "falado": "Comenta moeda se você já foi trocado... e segue pra mais histórias.",
     "pausa_depois": 0
@@ -471,6 +471,7 @@
   "tomadas": 30,
   "pendente": "imagem do avatar da pessoa (não está no Higgsfield conectado nem em marca/)",
   "md": ".edicao/roteiros/manobrista.md",
-  "atualizado": "2026-12-12T14:43:38"
+  "protagonista": "Zion (nome dado pela pessoa em 13/12; antes \"Colfter\")",
+  "atualizado": "2026-12-13T04:34:08"
  }
 }
